@@ -1,5 +1,5 @@
 ---
-title: "Data Breach Terbaru 2026-11-30: Bromcom dan 25 Breach Terkini / Latest Data Breaches"
+title: "Data Breach Terbaru 2026-11-30: Decathlon dan 25 Breach Terkini / Latest Data Breaches"
 description: "Ringkasan data breach terbaru dari katalog Have I Been Pwned per 2026-11-30 dalam Bahasa Indonesia: jumlah akun terdampak, jenis data yang bocor, breach terkait Indonesia, dan berita breach — lengkap dengan credit sumber."
 author: "Isekai ID"
 date: "2026-11-30"
@@ -11,12 +11,13 @@ slug: "data-breach-terbaru-2026-11-30"
 
 # Data Breach Terbaru — 2026-11-30 / Latest Data Breaches
 
-**Bahasa Indonesia:** Katalog yang terpantau saat ini berisi **1.039 breach** (di luar spam list), **10 di antaranya terkait Indonesia**. Tabel berikut adalah breach terbaru yang masuk katalog, diterjemahkan jenis datanya ke Bahasa Indonesia. Angka dan fakta berasal dari sumber tercantum — halaman ini adalah ringkasan/olahan, bukan salinan artikel sumber.
+**Bahasa Indonesia:** Katalog yang terpantau saat ini berisi **1.040 breach** (di luar spam list), **10 di antaranya terkait Indonesia**. Tabel berikut adalah breach terbaru yang masuk katalog, diterjemahkan jenis datanya ke Bahasa Indonesia. Angka dan fakta berasal dari sumber tercantum — halaman ini adalah ringkasan/olahan, bukan salinan artikel sumber.
 
 **English summary:** Latest entries added to the Have I Been Pwned catalog, with affected-account counts and data classes translated into Indonesian. All facts are credited to the sources below; this page is a summary, not a copy of source articles.
 
 | Masuk Katalog | Breach | Domain | Akun Terdampak | Jenis Data yang Bocor (ID) | Data Classes (EN, original) |
 |---|---|---|---:|---|---|
+| 2026-11-29 | Decathlon | decathlon.fr | 137.535 | Alamat email, Nama, Nomor telepon, Alamat fisik, +1 jenis lain | Email addresses, Names, Phone numbers, Physical addresses, +1 jenis lain |
 | 2026-11-23 | Bromcom | bromcom.com | 355.051 | Alamat email | Email addresses |
 | 2026-11-20 | Too Lost | toolost.com | 724.323 | Tanggal lahir, Driver's licenses, Alamat email, ID resmi pemerintah, +10 jenis lain | Dates of birth, Driver's licenses, Email addresses, Government issued IDs, +10 jenis lain |
 | 2026-11-20 | Careers360 | careers360.com | 3.609.421 | Academic records, Castes, Alamat email, Jenis kelamin, +2 jenis lain | Academic records, Castes, Email addresses, Genders, +2 jenis lain |
@@ -41,7 +42,6 @@ slug: "data-breach-terbaru-2026-11-30"
 | 2026-09-02 | Manchester Airports Group | magairports.com | 8.849.657 | Browser user agent details, Alamat email, Lokasi geografis, Alamat IP, +4 jenis lain | Browser user agent details, Email addresses, Geographic locations, IP addresses, +4 jenis lain |
 | 2026-09-01 | Questel | questel.com | 1.226.209 | Alamat email, Employers, Job titles, Nama, +3 jenis lain | Email addresses, Employers, Job titles, Names, +3 jenis lain |
 | 2026-08-25 | Carhartt | carhartt.com | 12.933.413 | Alamat email, Nama, Nomor telepon, Alamat fisik | Email addresses, Names, Phone numbers, Physical addresses |
-| 2026-08-23 | NIUS | nius.de | 6.090 | Nomor rekening bank, Alamat email, Nama, Data kartu kredit parsial, +2 jenis lain | Bank account numbers, Email addresses, Names, Partial credit card data, +2 jenis lain |
 
 ## Breach Terkait Indonesia / Indonesia-related Breaches
 
@@ -60,13 +60,13 @@ slug: "data-breach-terbaru-2026-11-30"
 
 Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs penerbit.
 
+- **DataBreaches.net** — [New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack](https://databreaches.net/2026/11/29/new-balance-japan-data-breach-exposes-3-74-million-customer-records-after-karte-cyberattack/)
 - **DataBreaches.net** — [Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot](https://databreaches.net/2026/11/28/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot/)
 - **DataBreaches.net** — [Hong Kong’s SmartPLAY data breach potentially exposes 90K users](https://databreaches.net/2026/11/28/hong-kongs-smartplay-data-breach-potentially-exposes-90k-users/)
 - **DataBreaches.net** — [Korea Post’s mobile service hacked, with personal data of at least 113,000 customers leaked](https://databreaches.net/2026/11/28/korea-posts-mobile-service-hacked-with-personal-data-of-at-least-113000-customers-leaked/)
 - **DataBreaches.net** — [HK: App breach may expose 500,000 construction workers](https://databreaches.net/2026/11/28/hk-app-breach-may-expose-500000-construction-workers/)
 - **DataBreaches.net** — [Boston Scientific Data Breach – Hackers Steal Personal Information via Voice Phishing Attack](https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/)
-- **DataBreaches.net** — [The Biggest Data Breach Settlements of 2026](https://databreaches.net/2026/11/27/the-biggest-data-breach-settlements-of-2026/)
-- **DataBreaches.net** — [Hackers breach US Air Force Cloud One platform, putting military data at risk](https://databreaches.net/2026/11/27/hackers-breach-us-air-force-cloud-one-platform-putting-military-data-at-risk/)
+- **BleepingComputer** — [easyDNS data breach exposes customer personal info, AWS keys](https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/)
 - **BleepingComputer** — [New Balance Japan suffers breach exposing 3.7 million customer records](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)
 - **BleepingComputer** — [College Board confirms data breach after unauthorized password changes](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)
 - **BleepingComputer** — [Q-Dir and DesktopOK Windows utilities compromised to push Python RAT](https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/)

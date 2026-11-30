@@ -1,7 +1,14 @@
 {
-  "generated": "2026-11-30 05:59:40 WITA",
-  "total": 1039,
+  "generated": "2026-12-01 05:59:35 WITA",
+  "total": 1040,
   "items": [
+    {
+      "name": "Decathlon",
+      "title": "Decathlon",
+      "domain": "decathlon.fr",
+      "added_date": "2026-11-29",
+      "pwn_count": 137535
+    },
     {
       "name": "Bromcom",
       "title": "Bromcom",
@@ -169,50 +176,53 @@
       "domain": "carhartt.com",
       "added_date": "2026-08-25",
       "pwn_count": 12933413
-    },
-    {
-      "name": "NIUS",
-      "title": "NIUS",
-      "domain": "nius.de",
-      "added_date": "2026-08-23",
-      "pwn_count": 6090
     }
   ],
   "news": [
+    {
+      "source": "DataBreaches.net",
+      "title": "A transcription firm used by police, prosecutors, and tech giants exposed customer data online",
+      "url": "https://databreaches.net/2026/11/30/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "Ransomware Hackers Use AI Assistant to Target Hospitals and Schools, Steal Data and Lock Files",
+      "url": "https://databreaches.net/2026/11/30/ransomware-hackers-use-ai-assistant-to-target-hospitals-and-schools-steal-data-and-lock-files/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack",
+      "url": "https://databreaches.net/2026/11/29/new-balance-japan-data-breach-exposes-3-74-million-customer-records-after-karte-cyberattack/"
+    },
     {
       "source": "DataBreaches.net",
       "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
       "url": "https://databreaches.net/2026/11/28/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "Hong Kong’s SmartPLAY data breach potentially exposes 90K users",
-      "url": "https://databreaches.net/2026/11/28/hong-kongs-smartplay-data-breach-potentially-exposes-90k-users/"
+      "source": "BleepingComputer",
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "Korea Post’s mobile service hacked, with personal data of at least 113,000 customers leaked",
-      "url": "https://databreaches.net/2026/11/28/korea-posts-mobile-service-hacked-with-personal-data-of-at-least-113000-customers-leaked/"
+      "source": "BleepingComputer",
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "HK: App breach may expose 500,000 construction workers",
-      "url": "https://databreaches.net/2026/11/28/hk-app-breach-may-expose-500000-construction-workers/"
+      "source": "BleepingComputer",
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "Boston Scientific Data Breach – Hackers Steal Personal Information via Voice Phishing Attack",
-      "url": "https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/"
+      "source": "BleepingComputer",
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "The Biggest Data Breach Settlements of 2026",
-      "url": "https://databreaches.net/2026/11/27/the-biggest-data-breach-settlements-of-2026/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "Hackers breach US Air Force Cloud One platform, putting military data at risk",
-      "url": "https://databreaches.net/2026/11/27/hackers-breach-us-air-force-cloud-one-platform-putting-military-data-at-risk/"
+      "source": "BleepingComputer",
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
     },
     {
       "source": "BleepingComputer",
@@ -233,11 +243,6 @@
       "source": "BleepingComputer",
       "title": "New Boston Scientific data breach exposes personal, medical info",
       "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"
     }
   ]
 }
