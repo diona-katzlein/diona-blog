@@ -1,6 +1,49 @@
 {
-  "generated": "2026-12-01 18:14 WITA",
+  "generated": "2026-12-02 06:24 WITA",
   "items": [
+    {
+      "id": "CVE-2026-137286",
+      "published": "2026-12-01T20:18:50.263",
+      "lastModified": "2026-12-01T20:18:50.263",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "description": "A vulnerability exists due to the use of hard-coded credentials in HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to obtain and/or modify sensitive information from the affected system.",
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+      ],
+      "cve_id": "CVE-2026-137286"
+    },
+    {
+      "id": "CVE-2026-137285",
+      "published": "2026-12-01T20:18:50.147",
+      "lastModified": "2026-12-01T20:18:50.147",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "Hard-coded credentials in HPE Networking Central On-Premises (COP) could allow an unauthenticated attacker with network access to log in to the appliance over SSH. Successful exploitation could allow an attacker to gain full administrative control of the affected appliance.",
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+      ],
+      "cve_id": "CVE-2026-137285"
+    },
+    {
+      "id": "CVE-2026-140263",
+      "published": "2026-12-01T11:18:56.213",
+      "lastModified": "2026-12-01T14:18:21.313",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This affects the function sub_4151C0 of the file cstecgi.cgi of the component shttpd. The manipulation of the argument action leads to missing authentication. Remote exploitation of the attack is possible. The exploit has been disclosed publicly and may be used.",
+      "references": [
+        "https://github.com/reinon-meing/TOTOlink",
+        "https://vuldb.com/cve/CVE-2026-140263",
+        "https://vuldb.com/submit/1090157",
+        "https://vuldb.com/vuln/446856",
+        "https://vuldb.com/vuln/446856/cti"
+      ],
+      "cve_id": "CVE-2026-140263"
+    },
     {
       "id": "CVE-2026-138424",
       "published": "2026-11-30T13:17:48.490",
@@ -489,14 +532,15 @@
     {
       "id": "CVE-2026-137498",
       "published": "2026-11-26T16:18:01.000",
-      "lastModified": "2026-11-26T16:18:01.000",
+      "lastModified": "2026-12-01T18:17:24.127",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
       "description": "Budibase Server from 3.39.18 before 4.0.0 contains a prototype pollution vulnerability that allows unauthenticated attackers to erase MongoDB query filters by supplying __proto__ as a dynamic JSON key in PUBLIC queries. Attackers can send a single request to the query execution endpoint, reducing the filter to {} to read, update, or delete every document in the collection.",
       "references": [
         "https://github.com/Budibase/budibase/security/advisories/GHSA-x4w8-596q-fmh7",
-        "https://www.vulncheck.com/advisories/budibase-server-3.39.18-before-4.0.0-mongodb-filter-erasure-via-proto-keys"
+        "https://www.vulncheck.com/advisories/budibase-server-3.39.18-before-4.0.0-mongodb-filter-erasure-via-proto-keys",
+        "https://github.com/Budibase/budibase/security/advisories/GHSA-x4w8-596q-fmh7"
       ],
       "cve_id": "CVE-2026-137498"
     },
@@ -571,7 +615,7 @@
     {
       "id": "CVE-2026-136549",
       "published": "2026-11-25T06:17:15.597",
-      "lastModified": "2026-11-25T06:17:15.763",
+      "lastModified": "2026-12-01T16:18:15.693",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -769,55 +813,6 @@
         "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1588"
       ],
       "cve_id": "CVE-2026-14914"
-    },
-    {
-      "id": "CVE-2026-133493",
-      "published": "2026-11-20T07:17:10.853",
-      "lastModified": "2026-11-20T18:18:49.200",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability was identified in D-Link DIR-600L 2.17b02. Affected is the function genacgi_main of the file gena.cgi of the component GENA Handler. Such manipulation leads to os command injection. The attack can be launched remotely. The exploit is publicly available and might be used.",
-      "references": [
-        "https://github.com/ruanyi101/router-firmware-security-advisories/blob/main/router-firmware-GitHub-advisories/related-findings/D-Link-DIR-600L-gena-cgi-command-injection-affected-model.md",
-        "https://vuldb.com/cve/CVE-2026-133493",
-        "https://vuldb.com/submit/1049874",
-        "https://vuldb.com/vuln/440913",
-        "https://vuldb.com/vuln/440913/cti"
-      ],
-      "cve_id": "CVE-2026-133493"
-    },
-    {
-      "id": "CVE-2026-77312",
-      "published": "2026-11-19T22:18:44.013",
-      "lastModified": "2026-11-24T04:17:35.447",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
-      "description": "Flyto2 Core is an execution kernel for automation and AI-agent workflows. Prior to 2.26.8, the earlier CVE-2026-67429 remediation applied validate_path_with_env_config() to only a hand-picked set of file-writing modules, leaving data.csv.write in src/core/modules/atomic/data/csv_write.py, data.json_to_csv in src/core/modules/atomic/data/json_to_csv.py, file.copy in src/core/modules/atomic/file/copy.py, and file.move in src/core/modules/atomic/file/move.py outside the FLYTO_SANDBOX_DIR confinement boundary. The advisory also identifies unguarded modules across the broader data.*, file.*, and re",
-      "references": [
-        "https://github.com/advisories/GHSA-h9f9-h6gm-wc85",
-        "https://github.com/flytohub/flyto-core/commit/bbb6f1cfec22fee1ea0e6ecf1129d7103c85e09f",
-        "https://github.com/flytohub/flyto-core/releases/tag/v2.26.8",
-        "https://github.com/flytohub/flyto-core/security/advisories/GHSA-p34x-fmph-9fjx",
-        "https://github.com/flytohub/flyto-core/security/advisories/GHSA-p34x-fmph-9fjx"
-      ],
-      "cve_id": "CVE-2026-77312"
-    },
-    {
-      "id": "CVE-2026-133323",
-      "published": "2026-11-19T17:18:52.880",
-      "lastModified": "2026-11-27T13:33:49.180",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
-      "description": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct a blind command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1864.",
-      "references": [
-        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
-        "https://accenture.github.io/cyber-intelligence/micollab-exploitation/",
-        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133323"
-      ],
-      "cve_id": "CVE-2026-133323"
     }
   ]
 }

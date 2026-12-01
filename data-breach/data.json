@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01 17:59:28 WITA",
+  "generated": "2026-12-02 06:01:28 WITA",
   "total": 1040,
   "items": [
     {
@@ -181,6 +181,21 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "UK:  Home care supplier allegedly hacked, patient data leaked",
+      "url": "https://databreaches.net/2026/12/01/uk-home-care-supplier-allegedly-hacked-patient-data-leaked/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "In: Shivam Medisoft confirms extortion demand amid alleged breach of 13.6M patient records",
+      "url": "https://databreaches.net/2026/12/01/in-shivam-medisoft-confirms-extortion-demand-amid-alleged-breach-of-13-6m-patient-records/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "HK: Privacy Commissioner urges mandatory data breach reporting after criticising large firms",
+      "url": "https://databreaches.net/2026/12/01/hk-privacy-commissioner-urges-mandatory-data-breach-reporting-after-criticising-large-firms/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "A transcription firm used by police, prosecutors, and tech giants exposed customer data online",
       "url": "https://databreaches.net/2026/11/30/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online/"
     },
@@ -190,14 +205,19 @@
       "url": "https://databreaches.net/2026/11/30/ransomware-hackers-use-ai-assistant-to-target-hospitals-and-schools-steal-data-and-lock-files/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack",
-      "url": "https://databreaches.net/2026/11/29/new-balance-japan-data-breach-exposes-3-74-million-customer-records-after-karte-cyberattack/"
+      "source": "BleepingComputer",
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
-      "url": "https://databreaches.net/2026/11/28/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot/"
+      "source": "BleepingComputer",
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Japan's largest power company JERA hacked, operations unaffected",
+      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
     },
     {
       "source": "BleepingComputer",
@@ -208,36 +228,6 @@
       "source": "BleepingComputer",
       "title": "German drugstore dm discloses Bazaarvoice customer data breach",
       "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
     }
   ]
 }
