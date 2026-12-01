@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01 05:59:35 WITA",
+  "generated": "2026-12-01 17:59:28 WITA",
   "total": 1040,
   "items": [
     {
@@ -238,11 +238,6 @@
       "source": "BleepingComputer",
       "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
       "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
     }
   ]
 }
