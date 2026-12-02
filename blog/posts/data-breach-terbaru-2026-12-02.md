@@ -1,5 +1,5 @@
 ---
-title: "Data Breach Terbaru 2026-12-02: Decathlon dan 25 Breach Terkini / Latest Data Breaches"
+title: "Data Breach Terbaru 2026-12-02: BreachForums (2026) dan 25 Breach Terkini / Latest Data Breaches"
 description: "Ringkasan data breach terbaru dari katalog Have I Been Pwned per 2026-12-02 dalam Bahasa Indonesia: jumlah akun terdampak, jenis data yang bocor, breach terkait Indonesia, dan berita breach — lengkap dengan credit sumber."
 author: "Isekai ID"
 date: "2026-12-02"
@@ -11,12 +11,14 @@ slug: "data-breach-terbaru-2026-12-02"
 
 # Data Breach Terbaru — 2026-12-02 / Latest Data Breaches
 
-**Bahasa Indonesia:** Katalog yang terpantau saat ini berisi **1.040 breach** (di luar spam list), **10 di antaranya terkait Indonesia**. Tabel berikut adalah breach terbaru yang masuk katalog, diterjemahkan jenis datanya ke Bahasa Indonesia. Angka dan fakta berasal dari sumber tercantum — halaman ini adalah ringkasan/olahan, bukan salinan artikel sumber.
+**Bahasa Indonesia:** Katalog yang terpantau saat ini berisi **1.042 breach** (di luar spam list), **10 di antaranya terkait Indonesia**. Tabel berikut adalah breach terbaru yang masuk katalog, diterjemahkan jenis datanya ke Bahasa Indonesia. Angka dan fakta berasal dari sumber tercantum — halaman ini adalah ringkasan/olahan, bukan salinan artikel sumber.
 
 **English summary:** Latest entries added to the Have I Been Pwned catalog, with affected-account counts and data classes translated into Indonesian. All facts are credited to the sources below; this page is a summary, not a copy of source articles.
 
 | Masuk Katalog | Breach | Domain | Akun Terdampak | Jenis Data yang Bocor (ID) | Data Classes (EN, original) |
 |---|---|---|---:|---|---|
+| 2026-12-02 | BreachForums (2026) | bf.st | 711.462 | Alamat email, Forum posts, Kata sandi, Private messages, +1 jenis lain | Email addresses, Forum posts, Passwords, Private messages, +1 jenis lain |
+| 2026-12-02 | ARTE | arte.tv | 576.724 | Alamat email, Nama | Email addresses, Names |
 | 2026-11-29 | Decathlon | decathlon.fr | 137.535 | Alamat email, Nama, Nomor telepon, Alamat fisik, +1 jenis lain | Email addresses, Names, Phone numbers, Physical addresses, +1 jenis lain |
 | 2026-11-23 | Bromcom | bromcom.com | 355.051 | Alamat email | Email addresses |
 | 2026-11-20 | Too Lost | toolost.com | 724.323 | Tanggal lahir, Driver's licenses, Alamat email, ID resmi pemerintah, +10 jenis lain | Dates of birth, Driver's licenses, Email addresses, Government issued IDs, +10 jenis lain |
@@ -40,8 +42,6 @@ slug: "data-breach-terbaru-2026-12-02"
 | 2026-09-13 | Chess.com (2026) | chess.com | 4.653.212 | Alamat email, Lokasi geografis, Nama, Nama pengguna | Email addresses, Geographic locations, Names, Usernames |
 | 2026-09-10 | McKesson | mckesson.com | 6.404.340 | Tanggal lahir, Alamat email, Employers, Jenis kelamin, +4 jenis lain | Dates of birth, Email addresses, Employers, Genders, +4 jenis lain |
 | 2026-09-02 | Manchester Airports Group | magairports.com | 8.849.657 | Browser user agent details, Alamat email, Lokasi geografis, Alamat IP, +4 jenis lain | Browser user agent details, Email addresses, Geographic locations, IP addresses, +4 jenis lain |
-| 2026-09-01 | Questel | questel.com | 1.226.209 | Alamat email, Employers, Job titles, Nama, +3 jenis lain | Email addresses, Employers, Job titles, Names, +3 jenis lain |
-| 2026-08-25 | Carhartt | carhartt.com | 12.933.413 | Alamat email, Nama, Nomor telepon, Alamat fisik | Email addresses, Names, Phone numbers, Physical addresses |
 
 ## Breach Terkait Indonesia / Indonesia-related Breaches
 
@@ -69,7 +69,6 @@ Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs pene
 - **BleepingComputer** — [Canada says AI-driven attack breached its export permit system](https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/)
 - **BleepingComputer** — [Japan's largest power company JERA hacked, operations unaffected](https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/)
 - **BleepingComputer** — [Turnitin confirms student data exposed in education platform breach](https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/)
-- **BleepingComputer** — [German drugstore dm discloses Bazaarvoice customer data breach](https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/)
 
 ## Sumber & Credit / Sources & Credit
 

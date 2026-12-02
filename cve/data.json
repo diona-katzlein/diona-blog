@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02 06:24 WITA",
+  "generated": "2026-12-02 18:14 WITA",
   "items": [
     {
       "id": "CVE-2026-137286",
@@ -727,19 +727,6 @@
       "cve_id": "CVE-2026-109484"
     },
     {
-      "id": "CVE-2026-59415",
-      "published": "2026-11-24T11:17:20.753",
-      "lastModified": "2026-11-25T14:17:09.333",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "TypesenseVectorStore is vulnerable to a document ID injection in its delete operation that can cause unintended documents to be deleted.\n\n\n\n TypesenseVectorStore.doDelete(List<String>) builds a Typesense filter_by expression by raw string concatenation of caller-supplied document IDs into the form id: [id1,id2,...] . The Typesense id field uses bare (unquoted) values in this list form with no escaping mechanism. An ID containing characters with syntactic meaning in the Typesense filter grammar — such as a comma ( , ), a closing bracket ( ] ), or operator tokens ( || , && ) — can break out of t",
-      "references": [
-        "https://spring.io/security/cve-2026-59415"
-      ],
-      "cve_id": "CVE-2026-59415"
-    },
-    {
       "id": "CVE-2026-130169",
       "published": "2026-11-23T23:17:04.220",
       "lastModified": "2026-11-24T17:18:15.190",
@@ -813,6 +800,23 @@
         "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1588"
       ],
       "cve_id": "CVE-2026-14914"
+    },
+    {
+      "id": "CVE-2026-133493",
+      "published": "2026-11-20T07:17:10.853",
+      "lastModified": "2026-11-20T18:18:49.200",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A vulnerability was identified in D-Link DIR-600L 2.17b02. Affected is the function genacgi_main of the file gena.cgi of the component GENA Handler. Such manipulation leads to os command injection. The attack can be launched remotely. The exploit is publicly available and might be used.",
+      "references": [
+        "https://github.com/ruanyi101/router-firmware-security-advisories/blob/main/router-firmware-GitHub-advisories/related-findings/D-Link-DIR-600L-gena-cgi-command-injection-affected-model.md",
+        "https://vuldb.com/cve/CVE-2026-133493",
+        "https://vuldb.com/submit/1049874",
+        "https://vuldb.com/vuln/440913",
+        "https://vuldb.com/vuln/440913/cti"
+      ],
+      "cve_id": "CVE-2026-133493"
     }
   ]
 }

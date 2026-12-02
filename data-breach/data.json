@@ -1,7 +1,21 @@
 {
-  "generated": "2026-12-02 06:01:28 WITA",
-  "total": 1040,
+  "generated": "2026-12-02 17:59:29 WITA",
+  "total": 1042,
   "items": [
+    {
+      "name": "BreachForums2026",
+      "title": "BreachForums (2026)",
+      "domain": "bf.st",
+      "added_date": "2026-12-02",
+      "pwn_count": 711462
+    },
+    {
+      "name": "ARTE",
+      "title": "ARTE",
+      "domain": "arte.tv",
+      "added_date": "2026-12-02",
+      "pwn_count": 576724
+    },
     {
       "name": "Decathlon",
       "title": "Decathlon",
@@ -162,20 +176,6 @@
       "domain": "magairports.com",
       "added_date": "2026-09-02",
       "pwn_count": 8849657
-    },
-    {
-      "name": "Questel",
-      "title": "Questel",
-      "domain": "questel.com",
-      "added_date": "2026-09-01",
-      "pwn_count": 1226209
-    },
-    {
-      "name": "Carhartt",
-      "title": "Carhartt",
-      "domain": "carhartt.com",
-      "added_date": "2026-08-25",
-      "pwn_count": 12933413
     }
   ],
   "news": [
@@ -223,11 +223,6 @@
       "source": "BleepingComputer",
       "title": "Turnitin confirms student data exposed in education platform breach",
       "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
     }
   ]
 }
