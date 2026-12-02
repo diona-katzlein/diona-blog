@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02 17:59:29 WITA",
+  "generated": "2026-12-03 05:59:30 WITA",
   "total": 1042,
   "items": [
     {
@@ -181,28 +181,33 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "d6 breach hits South African school parent portal, company says",
+      "url": "https://databreaches.net/2026/12/02/d6-breach-hits-south-african-school-parent-portal-company-says/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "pCloud says last week’s breach exposed encrypted password vaults",
+      "url": "https://databreaches.net/2026/12/02/pcloud-says-last-weeks-breach-exposed-encrypted-password-vaults/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "PowerSchool Data Breach Lawsuit: Where the Student Data MDL Stands",
+      "url": "https://databreaches.net/2026/12/02/powerschool-data-breach-lawsuit-where-the-student-data-mdl-stands/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "UK:  Home care supplier allegedly hacked, patient data leaked",
       "url": "https://databreaches.net/2026/12/01/uk-home-care-supplier-allegedly-hacked-patient-data-leaked/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "In: Shivam Medisoft confirms extortion demand amid alleged breach of 13.6M patient records",
-      "url": "https://databreaches.net/2026/12/01/in-shivam-medisoft-confirms-extortion-demand-amid-alleged-breach-of-13-6m-patient-records/"
+      "source": "BleepingComputer",
+      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "HK: Privacy Commissioner urges mandatory data breach reporting after criticising large firms",
-      "url": "https://databreaches.net/2026/12/01/hk-privacy-commissioner-urges-mandatory-data-breach-reporting-after-criticising-large-firms/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "A transcription firm used by police, prosecutors, and tech giants exposed customer data online",
-      "url": "https://databreaches.net/2026/11/30/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "Ransomware Hackers Use AI Assistant to Target Hospitals and Schools, Steal Data and Lock Files",
-      "url": "https://databreaches.net/2026/11/30/ransomware-hackers-use-ai-assistant-to-target-hospitals-and-schools-steal-data-and-lock-files/"
+      "source": "BleepingComputer",
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
     },
     {
       "source": "BleepingComputer",
@@ -213,16 +218,6 @@
       "source": "BleepingComputer",
       "title": "Canada says AI-driven attack breached its export permit system",
       "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Japan's largest power company JERA hacked, operations unaffected",
-      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Turnitin confirms student data exposed in education platform breach",
-      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
     }
   ]
 }
