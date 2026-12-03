@@ -60,14 +60,15 @@ slug: "data-breach-terbaru-2026-12-03"
 
 Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs penerbit.
 
+- **DataBreaches.net** — [Daixin starts to leak data from Florida hospice and home health care network breach](https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/)
 - **DataBreaches.net** — [d6 breach hits South African school parent portal, company says](https://databreaches.net/2026/12/02/d6-breach-hits-south-african-school-parent-portal-company-says/)
 - **DataBreaches.net** — [pCloud says last week’s breach exposed encrypted password vaults](https://databreaches.net/2026/12/02/pcloud-says-last-weeks-breach-exposed-encrypted-password-vaults/)
 - **DataBreaches.net** — [PowerSchool Data Breach Lawsuit: Where the Student Data MDL Stands](https://databreaches.net/2026/12/02/powerschool-data-breach-lawsuit-where-the-student-data-mdl-stands/)
-- **DataBreaches.net** — [UK:  Home care supplier allegedly hacked, patient data leaked](https://databreaches.net/2026/12/01/uk-home-care-supplier-allegedly-hacked-patient-data-leaked/)
+- **BleepingComputer** — [Port of Rotterdam Authority discloses data breach after cyberattack](https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/)
+- **BleepingComputer** — [Osaic Wealth data breach impacts personal info of 3.3 million people](https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/)
 - **BleepingComputer** — [AI pentest tool used to breach ISP’s Linux servers, steal customer data](https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/)
 - **BleepingComputer** — [Foxconn confirms security breach after hackers demand $15 million](https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/)
 - **BleepingComputer** — [Docker Sandboxes bug could leak AI API keys via malicious updates](https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/)
-- **BleepingComputer** — [Canada says AI-driven attack breached its export permit system](https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/)
 
 ## Sumber & Credit / Sources & Credit
 

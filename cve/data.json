@@ -1,10 +1,23 @@
 {
-  "generated": "2026-12-03 06:24 WITA",
+  "generated": "2026-12-03 18:14 WITA",
   "items": [
+    {
+      "id": "CVE-2026-13136",
+      "published": "2026-12-03T02:18:53.950",
+      "lastModified": "2026-12-03T02:18:54.060",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "An incorrect authorization in the remote service of Synology MailPlus Server before 4.0.1-21663 and 4.0.1-31663 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks in DSM.",
+      "references": [
+        "https://www.synology.com/en-global/security/advisory/Synology_SA_26_11"
+      ],
+      "cve_id": "CVE-2026-13136"
+    },
     {
       "id": "CVE-2026-141353",
       "published": "2026-12-02T21:18:08.280",
-      "lastModified": "2026-12-02T21:18:08.280",
+      "lastModified": "2026-12-02T23:18:34.713",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -804,19 +817,6 @@
         "https://vuldb.com/vuln/441598/cti"
       ],
       "cve_id": "CVE-2026-133993"
-    },
-    {
-      "id": "CVE-2026-14914",
-      "published": "2026-11-20T14:17:53.043",
-      "lastModified": "2026-11-23T15:08:56.100",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "Unrestricted upload of file with dangerous type vulnerability in Tegsoft Yönetim ve Bilişim Hizmetleri Tic. Ltd. Şti. Tegsoft Contact Center allows Upload a Web Shell to a Web Server.\n\nThis issue affects Tegsoft Contact Center: before latest-202611161510.",
-      "references": [
-        "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1588"
-      ],
-      "cve_id": "CVE-2026-14914"
     }
   ]
 }

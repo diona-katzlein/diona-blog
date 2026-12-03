@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03 05:59:30 WITA",
+  "generated": "2026-12-03 17:59:31 WITA",
   "total": 1042,
   "items": [
     {
@@ -181,6 +181,11 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "Daixin starts to leak data from Florida hospice and home health care network breach",
+      "url": "https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "d6 breach hits South African school parent portal, company says",
       "url": "https://databreaches.net/2026/12/02/d6-breach-hits-south-african-school-parent-portal-company-says/"
     },
@@ -195,9 +200,14 @@
       "url": "https://databreaches.net/2026/12/02/powerschool-data-breach-lawsuit-where-the-student-data-mdl-stands/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "UK:  Home care supplier allegedly hacked, patient data leaked",
-      "url": "https://databreaches.net/2026/12/01/uk-home-care-supplier-allegedly-hacked-patient-data-leaked/"
+      "source": "BleepingComputer",
+      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
     },
     {
       "source": "BleepingComputer",
@@ -213,11 +223,6 @@
       "source": "BleepingComputer",
       "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
       "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Canada says AI-driven attack breached its export permit system",
-      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
     }
   ]
 }
