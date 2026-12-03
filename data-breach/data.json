@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03 17:59:31 WITA",
+  "generated": "2026-12-04 05:59:34 WITA",
   "total": 1042,
   "items": [
     {
@@ -181,7 +181,22 @@
   "news": [
     {
       "source": "DataBreaches.net",
-      "title": "Daixin starts to leak data from Florida hospice and home health care network breach",
+      "title": "HHS’ Office for Civil Rights Settles Ransomware Investigation of Electrostim Medical Services, Inc.",
+      "url": "https://databreaches.net/2026/12/03/hhs-office-for-civil-rights-settles-ransomware-investigation-of-electrostim-medical-services-inc/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "UK to Ban Schools, Hospitals from Paying Ransomware Demands",
+      "url": "https://databreaches.net/2026/12/03/uk-to-ban-schools-hospitals-from-paying-ransomware-demands/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "ZA: Information Regulator hits Shoprite with POPIA notice over RansomHouse 2022 data breach",
+      "url": "https://databreaches.net/2026/12/03/za-information-regulator-hits-shoprite-with-popia-notice-over-ransomhouse-2022-data-breach/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "Daixin starts to leak data from Florida hospice and home health care network breach (1)",
       "url": "https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/"
     },
     {
@@ -190,14 +205,14 @@
       "url": "https://databreaches.net/2026/12/02/d6-breach-hits-south-african-school-parent-portal-company-says/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "pCloud says last week’s breach exposed encrypted password vaults",
-      "url": "https://databreaches.net/2026/12/02/pcloud-says-last-weeks-breach-exposed-encrypted-password-vaults/"
+      "source": "BleepingComputer",
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "PowerSchool Data Breach Lawsuit: Where the Student Data MDL Stands",
-      "url": "https://databreaches.net/2026/12/02/powerschool-data-breach-lawsuit-where-the-student-data-mdl-stands/"
+      "source": "BleepingComputer",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
     },
     {
       "source": "BleepingComputer",
@@ -218,11 +233,6 @@
       "source": "BleepingComputer",
       "title": "Foxconn confirms security breach after hackers demand $15 million",
       "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
     }
   ]
 }

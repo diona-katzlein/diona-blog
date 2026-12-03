@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03 18:14 WITA",
+  "generated": "2026-12-04 06:24 WITA",
   "items": [
     {
       "id": "CVE-2026-13136",
@@ -17,7 +17,7 @@
     {
       "id": "CVE-2026-141353",
       "published": "2026-12-02T21:18:08.280",
-      "lastModified": "2026-12-02T23:18:34.713",
+      "lastModified": "2026-12-03T15:59:28.820",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
