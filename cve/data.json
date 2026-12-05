@@ -1,6 +1,49 @@
 {
-  "generated": "2026-12-04 06:24 WITA",
+  "generated": "2026-12-05 06:24 WITA",
   "items": [
+    {
+      "id": "CVE-2026-144884",
+      "published": "2026-12-04T21:17:56.150",
+      "lastModified": "2026-12-04T21:17:56.377",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A vulnerability was determined in D-Link DIR-505 1.10B02. The affected element is the function get_input_entries of the file webfile_cgi.cgi of the component Web UI. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized.",
+      "references": [
+        "https://github.com/Walnut1337/DIR-505_shareport_webfile_rce/tree/main/poc",
+        "https://vuldb.com/cve/CVE-2026-144884",
+        "https://vuldb.com/submit/1091721",
+        "https://vuldb.com/vuln/449687",
+        "https://vuldb.com/vuln/449687/cti"
+      ],
+      "cve_id": "CVE-2026-144884"
+    },
+    {
+      "id": "CVE-2026-130609",
+      "published": "2026-12-04T12:18:32.770",
+      "lastModified": "2026-12-04T22:18:11.843",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "Deserialization of untrusted data vulnerability in DİA Yazılım Sanayi ve Ticaret A.Ş. DİA ERP allows Cross Frame Scripting (XFS).\n\nThis issue affects DİA ERP: before e300928f495bdcd09298d641f008d713584a024a.",
+      "references": [
+        "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1695"
+      ],
+      "cve_id": "CVE-2026-130609"
+    },
+    {
+      "id": "CVE-2026-133300",
+      "published": "2026-12-04T00:19:11.157",
+      "lastModified": "2026-12-04T20:19:17.643",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300"
+      ],
+      "cve_id": "CVE-2026-133300"
+    },
     {
       "id": "CVE-2026-13136",
       "published": "2026-12-03T02:18:53.950",
@@ -562,7 +605,7 @@
     {
       "id": "CVE-2026-137498",
       "published": "2026-11-26T16:18:01.000",
-      "lastModified": "2026-12-01T18:17:24.127",
+      "lastModified": "2026-12-04T17:08:44.137",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
@@ -770,53 +813,6 @@
         "https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-24q6-6h89-f9p7"
       ],
       "cve_id": "CVE-2026-130169"
-    },
-    {
-      "id": "CVE-2026-62841",
-      "published": "2026-11-23T22:20:39.293",
-      "lastModified": "2026-11-25T14:46:21.683",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "Improper authentication in Azure Event Grid allows an unauthorized attacker to elevate privileges over a network.",
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62841"
-      ],
-      "cve_id": "CVE-2026-62841"
-    },
-    {
-      "id": "CVE-2026-134882",
-      "published": "2026-11-23T09:17:05.653",
-      "lastModified": "2026-11-28T03:17:03.990",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A weakness has been identified in TOTOLINK A7100RU 7.4cu.2313_B20191024. This issue affects the function exportOvpn of the file /cgi-bin/cstecgi.cgi of the component CGI Handler. This manipulation of the argument Username causes os command injection. The attack is possible to be carried out remotely.",
-      "references": [
-        "https://vuldb.com/cve/CVE-2026-134882",
-        "https://vuldb.com/submit/1054781",
-        "https://vuldb.com/vuln/442238",
-        "https://vuldb.com/vuln/442238/cti",
-        "https://www.totolink.net/"
-      ],
-      "cve_id": "CVE-2026-134882"
-    },
-    {
-      "id": "CVE-2026-133993",
-      "published": "2026-11-21T18:16:54.277",
-      "lastModified": "2026-11-26T03:16:35.940",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A security flaw has been discovered in D-Link DIR-600L 2.17b02. This affects the function FUN_0040efb0 of the file gena.cgi of the component GENA Subscription Handler. Performing a manipulation of the argument service results in stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been released to the public and may be used for attacks.",
-      "references": [
-        "https://github.com/ruanyi101/router-firmware-security-advisories/blob/main/router-firmware-GitHub-advisories/related-findings/D-Link-DIR-600L-gena-cgi-stack-overflow-review.md",
-        "https://vuldb.com/cve/CVE-2026-133993",
-        "https://vuldb.com/submit/1052046",
-        "https://vuldb.com/vuln/441598",
-        "https://vuldb.com/vuln/441598/cti"
-      ],
-      "cve_id": "CVE-2026-133993"
     }
   ]
 }

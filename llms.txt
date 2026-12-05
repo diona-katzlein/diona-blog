@@ -25,6 +25,7 @@
 - [ISO/IEC 27001 untuk Pemula: Cara Menyusun Risk Assessment dan Statement of Applicability](https://baca.readme.id/blog/iso-27001-untuk-pemula-risk-assessment-dan-soa.html): Langkah risk assessment, matriks likelihood x impact, empat opsi treatment, dan contoh SoA. Oleh Alya Nadzira Arta Anas.
 - [Power Query Excel: Membersihkan Data Berantakan Tanpa Rumus Rumit](https://baca.readme.id/blog/power-query-excel-membersihkan-data-berantakan.html): Trim, format tanggal, seragamkan nomor HP, hapus duplikat — sekali setting, tinggal refresh. Oleh Alya Nadzira Arta Anas.
 - [Cara Cek Apakah Email Kamu Bocor di Data Breach (Have I Been Pwned)](https://baca.readme.id/blog/cara-cek-email-bocor-data-breach-have-i-been-pwned.html): Cara membaca hasil HIBP dan 4 langkah setelah email ketahuan bocor. Oleh Isekai ID.
+- [Doktor Ilmu Komputer Pertama UIN Mataram Jadi Amunisi Baru Menuju Standar Mutu Internasional](https://baca.readme.id/blog/doktor-ilmu-komputer-pertama-uin-mataram-asesmen-acquin-30-prodi.html): Doktor Ilmu Komputer pertama UIN Mataram di tengah asesmen ACQUIN 30 prodi — riset AI AR-LRX dan rekam jejak lapangannya. Oleh Alya Nadzira Arta Anas.
 
 ## Artikel Harian (Diperbarui 2x Sehari)
 

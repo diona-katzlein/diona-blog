@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-04 05:59:34 WITA",
-  "total": 1042,
+  "generated": "2026-12-05 06:01:31 WITA",
+  "total": 1043,
   "items": [
+    {
+      "name": "LifeStance",
+      "title": "LifeStance",
+      "domain": "lifestance.com",
+      "added_date": "2026-12-02",
+      "pwn_count": 1683676
+    },
     {
       "name": "BreachForums2026",
       "title": "BreachForums (2026)",
@@ -169,70 +176,23 @@
       "domain": "mckesson.com",
       "added_date": "2026-09-10",
       "pwn_count": 6404340
-    },
-    {
-      "name": "ManchesterAirportsGroup",
-      "title": "Manchester Airports Group",
-      "domain": "magairports.com",
-      "added_date": "2026-09-02",
-      "pwn_count": 8849657
     }
   ],
   "news": [
     {
-      "source": "DataBreaches.net",
-      "title": "HHS’ Office for Civil Rights Settles Ransomware Investigation of Electrostim Medical Services, Inc.",
-      "url": "https://databreaches.net/2026/12/03/hhs-office-for-civil-rights-settles-ransomware-investigation-of-electrostim-medical-services-inc/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "UK to Ban Schools, Hospitals from Paying Ransomware Demands",
-      "url": "https://databreaches.net/2026/12/03/uk-to-ban-schools-hospitals-from-paying-ransomware-demands/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "ZA: Information Regulator hits Shoprite with POPIA notice over RansomHouse 2022 data breach",
-      "url": "https://databreaches.net/2026/12/03/za-information-regulator-hits-shoprite-with-popia-notice-over-ransomhouse-2022-data-breach/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "Daixin starts to leak data from Florida hospice and home health care network breach (1)",
-      "url": "https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "d6 breach hits South African school parent portal, company says",
-      "url": "https://databreaches.net/2026/12/02/d6-breach-hits-south-african-school-parent-portal-company-says/"
+      "source": "BleepingComputer",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
     },
     {
       "source": "BleepingComputer",
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
     },
     {
       "source": "BleepingComputer",
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Foxconn confirms security breach after hackers demand $15 million",
-      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
     }
   ]
 }
