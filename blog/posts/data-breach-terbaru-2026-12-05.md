@@ -60,6 +60,10 @@ slug: "data-breach-terbaru-2026-12-05"
 
 Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs penerbit.
 
+- **DataBreaches.net** — [Privacy Commissioner of Canada receives commitment from Meta to improve how it addresses Canadians’ concerns related to hacked or disabled accounts](https://databreaches.net/2026/12/04/privacy-commissioner-of-canada-receives-commitment-from-meta-to-improve-how-it-addresses-canadians-concerns-related-to-hacked-or-disabled-accounts/)
+- **DataBreaches.net** — [PowerSchool Breach Puts Subcontractor Security in Focus](https://databreaches.net/2026/12/04/powerschool-breach-puts-subcontractor-security-in-focus/)
+- **DataBreaches.net** — [DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack](https://databreaches.net/2026/12/04/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack/)
+- **DataBreaches.net** — [AU: Monash IVF cyberattack exposes sensitive patient data, risks financial data theft](https://databreaches.net/2026/12/04/au-monash-ivf-cyberattack-exposes-sensitive-patient-data-risks-financial-data-theft/)
 - **BleepingComputer** — [G.SKILL website hacked to distribute malware in software downloads](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)
 - **BleepingComputer** — [Woolworths discloses data breach affecting up to 14 million Australians](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
 - **BleepingComputer** — [DoorDash discloses data breach caused by AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)

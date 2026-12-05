@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05 06:01:31 WITA",
+  "generated": "2026-12-05 17:59:29 WITA",
   "total": 1043,
   "items": [
     {
@@ -179,6 +179,26 @@
     }
   ],
   "news": [
+    {
+      "source": "DataBreaches.net",
+      "title": "Privacy Commissioner of Canada receives commitment from Meta to improve how it addresses Canadians’ concerns related to hacked or disabled accounts",
+      "url": "https://databreaches.net/2026/12/04/privacy-commissioner-of-canada-receives-commitment-from-meta-to-improve-how-it-addresses-canadians-concerns-related-to-hacked-or-disabled-accounts/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "PowerSchool Breach Puts Subcontractor Security in Focus",
+      "url": "https://databreaches.net/2026/12/04/powerschool-breach-puts-subcontractor-security-in-focus/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
+      "url": "https://databreaches.net/2026/12/04/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "AU: Monash IVF cyberattack exposes sensitive patient data, risks financial data theft",
+      "url": "https://databreaches.net/2026/12/04/au-monash-ivf-cyberattack-exposes-sensitive-patient-data-risks-financial-data-theft/"
+    },
     {
       "source": "BleepingComputer",
       "title": "G.SKILL website hacked to distribute malware in software downloads",
