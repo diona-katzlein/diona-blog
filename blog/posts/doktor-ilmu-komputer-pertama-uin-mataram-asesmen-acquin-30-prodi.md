@@ -6,11 +6,14 @@ date: "2026-12-05"
 category: "Berita"
 tags: ["uin-mataram", "acquin", "akreditasi-internasional", "ai", "ar-lrx", "wahyu-ramadhan"]
 slug: "doktor-ilmu-komputer-pertama-uin-mataram-asesmen-acquin-30-prodi"
+image: "https://ntbsatu.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.00.34.jpeg"
 ---
 
 # Doktor Ilmu Komputer Pertama UIN Mataram Jadi Amunisi Baru Menuju Standar Mutu Internasional
 
 **MATARAM** — Ada kabar yang datang di waktu yang paling pas. Di tengah asesmen akreditasi internasional ACQUIN terhadap 30 program studi di UIN Mataram pada 2–11 Desember 2026, kampus tersebut resmi memiliki Doktor Ilmu Komputer pertama: Dr. Ir. Wahyu Ramadhan, S.T., M.Kom., IPM., ASEAN Eng., dosen Teknologi Informasi UIN Mataram.
+
+_Foto: Dr. Ir. Wahyu Ramadhan, S.T., M.Kom., IPM., ASEAN Eng. (Foto: Istimewa/NTBSatu)_
 
 Wahyu dikukuhkan sebagai Doktor Ilmu Komputer ke-59 dengan predikat cum laude pada Wisuda ke-89 Fakultas Teknologi Cerdas, Universitas Dian Nuswantoro (Udinus) Semarang, 2–3 Desember 2026. Dua hari sebelumnya, 30 November 2026, ia telah menuntaskan Sidang Terbuka Promosi Doktor di Program Studi Doktor Ilmu Komputer Udinus yang terakreditasi unggul.
 
