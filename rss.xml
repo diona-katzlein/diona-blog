@@ -5,8 +5,17 @@
   <link>https://baca.readme.id</link>
   <description>Blog keamanan siber Indonesia: CVE terbaru, KEV CISA, data breach, tutorial IT — diperbarui dua kali sehari.</description>
   <language>id-ID</language>
-  <lastBuildDate>Sat, 05 Dec 2026 08:00:14 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 08:10:44 GMT</lastBuildDate>
   <ttl>720</ttl>
+
+  <item>
+    <title>Change Email Artinya? Arti, Cara Mengganti Email Google, dan Kapan Perlu Ganti</title>
+    <link>https://baca.readme.id/blog/change-email-artinya-cara-mengganti-email-google.html</link>
+    <guid>https://baca.readme.id/blog/change-email-artinya-cara-mengganti-email-google.html</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Tutorial</category>
+    <description>Change email artinya ganti email. Bedakan alamat Gmail yang tidak bisa diganti dengan email akun Google non-Gmail dan email pemulihan — plus cara menggantinya dengan aman.</description>
+  </item>
 
   <item>
     <title>CVE Terbaru 2026-12-05: 50 Kerentanan Kritis CVSS ≥ 9.0 / Latest Critical CVEs</title>
@@ -36,12 +45,30 @@
   </item>
 
   <item>
+    <title>Have I Been Pwned Apakah Aman? Ini Penjelasan Lengkapnya</title>
+    <link>https://baca.readme.id/blog/have-i-been-pwned-apakah-aman.html</link>
+    <guid>https://baca.readme.id/blog/have-i-been-pwned-apakah-aman.html</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Tutorial</category>
+    <description>Have I Been Pwned apakah aman? Ya — layanan cek kebocoran data ini sah dan tepercaya, dipakai Mozilla hingga perusahaan keamanan. Ini penjelasan lengkapnya.</description>
+  </item>
+
+  <item>
     <title>KEV Terbaru 2026-12-05: Kerentanan yang Terbukti Dieksploitasi Aktif / Latest Known Exploited Vulnerabilities</title>
     <link>https://baca.readme.id/blog/kev-terbaru-2026-12-05.html</link>
     <guid>https://baca.readme.id/blog/kev-terbaru-2026-12-05.html</guid>
     <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     <category>KEV</category>
     <description>Daftar KEV terbaru dari katalog CISA per 2026-12-05: kerentanan yang sudah dipakai penyerang di dunia nyata, lengkap vendor, produk, tenggat CISA, dan ringkasan Bahasa Indonesia.</description>
+  </item>
+
+  <item>
+    <title>Oh No — Pwned! Artinya dan Yang Harus Dilakukan Saat Email Ketahuan Bocor</title>
+    <link>https://baca.readme.id/blog/oh-no-pwned-artinya-yang-harus-dilakukan.html</link>
+    <guid>https://baca.readme.id/blog/oh-no-pwned-artinya-yang-harus-dilakukan.html</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Tutorial</category>
+    <description>Oh no — pwned artinya emailmu ditemukan dalam kebocoran data. Ini arti lengkap pesan Have I Been Pwned itu dan 5 langkah yang harus dilakukan.</description>
   </item>
 
   <item>

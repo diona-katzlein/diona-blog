@@ -517,3 +517,169 @@ Asesmen ACQUIN terhadap 30 program studi itu sendiri masih berjalan hingga 11 De
 
 ---
 *Sumber berita: [NTBSatu](https://ntbsatu.com/advertorial/adminntbsatu/bertepatan-dengan-asesmen-acquin-30-prodi-doktor-ilmu-komputer-pertama-uin-mataram-jadi-amunisi-baru-menuju-standar-mutu-internasional/) — "Bertepatan dengan Asesmen ACQUIN 30 Prodi, Doktor Ilmu Komputer Pertama UIN Mataram Jadi Amunisi Baru Menuju Standar Mutu Internasional", 4 Desember 2026. Ditulis ulang dengan gaya Si Kembar Anas (Alya & Olya).*
+
+---
+
+---
+title: "Change Email Artinya? Arti, Cara Mengganti Email Google, dan Kapan Perlu Ganti"
+description: "Change email artinya ganti email. Bedakan alamat Gmail yang tidak bisa diganti dengan email akun Google non-Gmail dan email pemulihan — plus cara menggantinya dengan aman."
+author: "Alya Nadzira Arta Anas"
+date: "2026-12-05"
+category: "Tutorial"
+tags: ["email", "gmail", "google-account", "tutorial", "keamanan"]
+slug: "change-email-artinya-cara-mengganti-email-google"
+---
+
+# Change Email Artinya? Arti, Cara Mengganti Email Google, dan Kapan Perlu Ganti
+
+Kalau kamu mengetik "change email artinya" di Google, kemungkinan besar kamu baru saja melihat tulisan itu di suatu tempat — pengaturan akun Google, notifikasi Have I Been Pwned, atau aplikasi lain — dan bertanya-tanya apa maksudnya.
+
+Jawabannya sederhana: **"change email" artinya "ganti email"** dalam bahasa Inggris. Tapi yang sering bikin bingung bukan artinya — melainkan: email yang mana yang bisa diganti, dan bagaimana caranya? Di sinilah banyak orang salah paham, terutama soal Gmail.
+
+## Di mana kamu menemukan tulisan "change email"?
+
+Frasa ini muncul di banyak tempat:
+
+- **Pengaturan Akun Google** — di menu Personal info > Email, ada opsi untuk mengubah email akun.
+- **Have I Been Pwned** — di pengaturan notifikasi, kamu bisa mengganti alamat email yang dipantau.
+- **Aplikasi dan layanan lain** — hampir semua layanan punya menu "change email" di pengaturan akun.
+
+Semuanya bermaksud sama: mengganti alamat email yang terhubung ke akun tersebut.
+
+## Hal penting: alamat Gmail tidak bisa diganti
+
+Ini yang paling sering disalahpahami. **Alamat Gmail (yang berakhiran @gmail.com) tidak bisa diganti namanya.** Sekali dibuat, alamat itu permanen. Google sendiri menegaskan hal ini: kamu tidak bisa mengubah alamat Gmail yang sudah ada.
+
+Yang *bisa* diganti adalah:
+
+- **Email akun Google non-Gmail** — kalau akun Googlemu dibuat dengan alamat email lain (misalnya Yahoo atau email kantor), alamat itu bisa diganti melalui pengaturan akun.
+- **Email pemulihan (recovery email)** — alamat cadangan untuk memulihkan akun kalau kamu terkunci. Ini bisa diganti kapan saja.
+- **Alamat email alternatif** — alamat tambahan yang terhubung ke akun Google kamu.
+
+Kalau kamu memang ingin memakai alamat Gmail yang baru, jalannya adalah membuat akun Gmail baru lalu memindahkan data dari akun lama (Google menyediakan fitur impor dan pengalihan). Panduan langkah demi langkahnya sudah kami tulis di artikel [Cara Mengubah Email Google (Gmail) dengan Mudah](/blog/cara-mengubah-email-google-gmail.html).
+
+> 📝 **Catatan Alya:** Sebelum mengganti email di layanan apa pun, pastikan kamu masih bisa masuk ke email lama — karena hampir semua layanan mengirim tautan verifikasi ke alamat lama itu. Kalau akses ke email lama sudah hilang, urus pemulihan akunnya dulu sebelum mengganti apa pun.
+
+## Kapan kamu perlu mengganti email?
+
+Beberapa situasi yang memang pantas jadi alasan:
+
+- **Emailmu bocor di data breach** — cek dulu di [Have I Been Pwned](/blog/cara-cek-email-bocor-data-breach-have-i-been-pwned.html). Kalau bocor, yang paling mendesak sebenarnya adalah mengganti password yang bocor dan mengaktifkan verifikasi dua langkah. Mengganti email adalah langkah tambahan, bukan pengganti.
+- **Kotak masukmu penuh spam** — alamat lama yang sudah tersebar di mana-mana sulit dibersihkan.
+- **Email lama sudah tidak bisa diakses** — misalnya email kantor lama atau penyedia yang sudah tutup.
+
+## Hati-hati: penipuan berkedok "change email"
+
+Ada satu hal yang wajib diwaspadai. Penipu sering mengirim email palsu yang mengaku dari Google atau layanan lain, isinya kurang lebih: "akunmu bermasalah, klik di sini untuk change email / verifikasi akun." Tujuannya mencuri akunmu.
+
+Aturannya sederhana: **jangan pernah klik tautan ganti email dari email yang masuk ke inbox-mu.** Kalau memang perlu mengganti email, buka langsung [myaccount.google.com](https://myaccount.google.com/) dari browser — ketik sendiri alamatnya, jangan lewat tautan.
+
+## Ringkasnya
+
+"Change email" artinya ganti email. Alamat Gmail tidak bisa diganti; yang bisa diganti adalah email akun Google non-Gmail, email pemulihan, dan alamat alternatif. Dan kalau alasanmu mengganti email adalah kebocoran data, dahulukan ganti password dan aktifkan verifikasi dua langkah — itu yang benar-benar melindungi akunmu.
+
+Baca juga: [Cara Cek Apakah Email Kamu Bocor di Data Breach (Have I Been Pwned)](/blog/cara-cek-email-bocor-data-breach-have-i-been-pwned.html) — cara mengecek email bocor dan 4 langkah setelah ketahuan bocor.
+
+---
+
+---
+title: "Have I Been Pwned Apakah Aman? Ini Penjelasan Lengkapnya"
+description: "Have I Been Pwned apakah aman? Ya — layanan cek kebocoran data ini sah dan tepercaya, dipakai Mozilla hingga perusahaan keamanan. Ini penjelasan lengkapnya."
+author: "Isekai ID"
+date: "2026-12-05"
+category: "Tutorial"
+tags: ["have-i-been-pwned", "hibp", "data-breach", "keamanan", "tutorial"]
+slug: "have-i-been-pwned-apakah-aman"
+---
+
+# Have I Been Pwned Apakah Aman? Ini Penjelasan Lengkapnya
+
+Pertanyaan ini wajar sekali — dan justru bagus kamu menanyakannya. Sebuah situs yang meminta kamu mengetik alamat email, lalu memberitahu apakah email itu bocor di internet, memang patut dicurigai dulu sebelum dipercaya.
+
+Jawaban singkatnya: **ya, Have I Been Pwned (HIBP) aman dan sah.** Tapi biar kamu tidak sekadar percaya kata kami, ini penjelasan lengkapnya.
+
+## Apa itu Have I Been Pwned?
+
+Have I Been Pwned adalah layanan gratis untuk mengecek apakah alamat email atau nomor HP kamu pernah muncul dalam kebocoran data (data breach) yang diketahui publik. Layanan ini dibuat oleh **Troy Hunt**, peneliti keamanan siber asal Australia yang sudah puluhan tahun berkecimpung di bidang ini.
+
+HIBP bukan situs kemarin sore. Layanannya dipakai dan dipercaya banyak pihak — termasuk **Mozilla**, yang memakai data HIBP untuk Firefox Monitor, serta berbagai perusahaan keamanan dan instansi pemerintah di berbagai negara.
+
+## Apakah alamat emailmu disimpan saat dicek?
+
+Ini kekhawatiran yang paling umum: "Kalau aku mengetik emailku di sana, bukankah mereka jadi punya emailku?"
+
+Menurut penjelasan pengelolanya, alamat email yang kamu ketik hanya dipakai untuk pengecekan saat itu — **tidak disimpan, tidak dijual, dan tidak dipakai untuk spam.** Layanan ini gratis, tidak meminta password, dan tidak meminta data pribadi lain. Yang kamu serahkan hanyalah alamat email yang ingin dicek — dan itu memang informasi yang diperlukan agar pengecekan bisa dilakukan.
+
+## Bagaimana dengan fitur cek password bocor?
+
+HIBP juga punya fitur Pwned Passwords untuk mengecek apakah sebuah password pernah bocor. Di sini perlindungannya lebih canggih lagi: yang dikirim dari perangkatmu hanya **5 karakter pertama dari hash SHA-1** password itu (teknik bernama k-anonymity). Password utuhmu tidak pernah keluar dari perangkatmu, dan HIBP tidak bisa merekonstruksi password dari potongan hash tersebut.
+
+## Yang HIBP tidak bisa lakukan
+
+Biar ekspektasinya lurus, ini batasannya:
+
+- **HIBP tidak memperbaiki kebocoran.** Ia hanya memberitahu kamu bahwa emailmu pernah bocor, dan di breach mana.
+- **HIBP tidak menghapus datamu** dari internet atau dari tangan penjahat.
+- **HIBP tidak meminta password.** Kalau ada situs yang mengaku HIBP lalu meminta password akunmu, itu palsu. Alamat resminya hanya **haveibeenpwned.com** — periksa ejaannya baik-baik sebelum mengetik emailmu.
+
+## Jadi, bolehkah dipakai?
+
+Boleh — dan justru dianjurkan. Mengecek email di HIBP adalah salah satu cara paling cepat untuk tahu apakah kamu perlu mengganti password dan mengaktifkan verifikasi dua langkah. Kalau hasil cek menunjukkan emailmu bocor, ikuti panduan [Cara Cek Apakah Email Kamu Bocor di Data Breach (Have I Been Pwned)](/blog/cara-cek-email-bocor-data-breach-have-i-been-pwned.html) — di sana ada 4 langkah yang harus dilakukan setelah ketahuan bocor.
+
+Satu kalimat penutup: situs yang meminta emailmu untuk dicek memang harus dicurigai — dan HIBP adalah contoh situs yang lolos dari kecurigaan itu karena rekam jejaknya yang panjang dan transparan.
+
+---
+
+---
+title: "Oh No — Pwned! Artinya dan Yang Harus Dilakukan Saat Email Ketahuan Bocor"
+description: "Oh no — pwned artinya emailmu ditemukan dalam kebocoran data. Ini arti lengkap pesan Have I Been Pwned itu dan 5 langkah yang harus dilakukan."
+author: "Isekai ID"
+date: "2026-12-05"
+category: "Tutorial"
+tags: ["have-i-been-pwned", "hibp", "pwned", "data-breach", "keamanan"]
+slug: "oh-no-pwned-artinya-yang-harus-dilakukan"
+---
+
+# Oh No — Pwned! Artinya dan Yang Harus Dilakukan Saat Email Ketahuan Bocor
+
+Kamu mengecek email di Have I Been Pwned, lalu muncul pesan besar-besar:
+
+> "Oh no — pwned! This email address has been found in a data breach. Review the details below to see where your data was exposed."
+
+Jantung berdegup, pikiran langsung ke mana-mana: apakah akunku sedang dibobol? Apakah seseorang sedang masuk ke emailku sekarang? Tenang dulu. Ini arti pesan itu — dan apa yang harus kamu lakukan.
+
+## Terjemahan dan arti pesannya
+
+Dalam bahasa Indonesia, pesan itu kurang lebih berarti:
+
+> "Waduh — kena bobol! Alamat email ini ditemukan dalam kebocoran data. Lihat detail di bawah untuk mengetahui di mana datamu terekspos."
+
+Kata **"pwned"** sendiri adalah bahasa slang dari dunia game dan keamanan siber — pelesetan dari kata "owned" yang artinya "diambil alih" atau "dikalahkan". Jadi "pwned" di sini maksudnya: emailmu pernah menjadi bagian dari data yang bocor dari suatu layanan.
+
+## Apa yang sebenarnya terjadi?
+
+Pesan ini berarti alamat emailmu **pernah muncul dalam setidaknya satu kebocoran data yang diketahui**. Di bawah pesan itu, HIBP menampilkan daftar breach-nya: nama layanan yang bocor (misalnya LinkedIn, Adobe, atau layanan lain), kapan bocornya, dan jenis data apa saja yang ikut bocor — bisa berupa alamat email saja, atau beserta password, nama, nomor telepon, dan lain-lain.
+
+Yang **tidak** dimaksud pesan ini:
+
+- **Bukan berarti akunmu sedang dibobol saat ini.** Pesan ini bicara tentang masa lalu — datamu pernah bocor dalam sebuah insiden.
+- **Bukan berarti uangmu pasti hilang.** Risiko muncul kalau data yang bocor dipakai untuk membobol akun lain — dan itu bisa dicegah dengan langkah di bawah.
+- **Bukan berarti emailmu tidak bisa dipakai lagi.** Email itu tetap milikmu; yang perlu diperbaiki adalah pengamanannya.
+
+## 5 langkah yang harus dilakukan
+
+**1. Lihat breach-nya.** Di halaman hasil, periksa layanan apa yang bocor dan data apa saja yang terekspos. Kalau yang bocor hanya alamat email, risikonya lebih kecil daripada kalau password ikut bocor.
+
+**2. Ganti password yang bocor — dan jangan dipakai ulang.** Kalau password yang bocor itu kamu pakai juga di layanan lain, ganti semuanya. Satu password untuk satu layanan; itu aturan yang paling penting.
+
+**3. Aktifkan verifikasi dua langkah (2FA).** Ini pengaman paling efektif. Sekalipun passwordmu bocor lagi, akunmu tetap tidak bisa dibuka tanpa kode kedua dari HP-mu.
+
+**4. Waspadai email phishing.** Setelah emailmu bocor, penipu bisa mengirim email yang tampak meyakinkan karena mereka tahu nama dan layanan yang kamu pakai. Jangan klik tautan dari email yang mencurigakan.
+
+**5. Cek akun-akun penting lainnya.** Email yang sama biasanya dipakai untuk banyak layanan. Periksa akun bank, media sosial, dan email cadanganmu — pastikan semuanya memakai password berbeda dan 2FA aktif.
+
+## Kalau hasilnya "Good news — no pwnage found"?
+
+Itu kabar baik: emailmu **tidak ditemukan** dalam kebocoran data yang diketahui HIBP. Bukan jaminan mutlak — selalu ada breach yang belum terungkap — tapi untuk saat ini, kamu aman. Tetap jaga kebiasaan baik: password unik dan 2FA aktif.
+
+Panduan lengkap cara mengecek dan membaca hasil HIBP ada di artikel [Cara Cek Apakah Email Kamu Bocor di Data Breach (Have I Been Pwned)](/blog/cara-cek-email-bocor-data-breach-have-i-been-pwned.html). Dan kalau kamu masih ragu apakah HIBP sendiri aman dipakai, baca juga [Have I Been Pwned Apakah Aman?](/blog/have-i-been-pwned-apakah-aman.html).

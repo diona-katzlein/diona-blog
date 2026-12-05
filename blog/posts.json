@@ -1,5 +1,24 @@
 [
   {
+    "title": "Change Email Artinya? Arti, Cara Mengganti Email Google, dan Kapan Perlu Ganti",
+    "slug": "change-email-artinya-cara-mengganti-email-google",
+    "file": "change-email-artinya-cara-mengganti-email-google.md",
+    "date": "2026-12-05",
+    "category": "Tutorial",
+    "tags": [
+      "email",
+      "gmail",
+      "google-account",
+      "tutorial",
+      "keamanan"
+    ],
+    "excerpt": "Change email artinya ganti email. Bedakan alamat Gmail yang tidak bisa diganti dengan email akun Google non-Gmail dan email pemulihan — plus cara menggantinya dengan aman.",
+    "description": "Change email artinya ganti email. Bedakan alamat Gmail yang tidak bisa diganti dengan email akun Google non-Gmail dan email pemulihan — plus cara menggantinya dengan aman.",
+    "image": "/assets/images/cpanel-vulnerability.jpg",
+    "author": "Alya Nadzira Arta Anas",
+    "readingTime": "3 min read"
+  },
+  {
     "title": "CVE Terbaru 2026-12-05: 50 Kerentanan Kritis CVSS ≥ 9.0 / Latest Critical CVEs",
     "slug": "cve-terbaru-2026-12-05",
     "file": "cve-terbaru-2026-12-05.md",
@@ -58,6 +77,25 @@
     "readingTime": "4 min read"
   },
   {
+    "title": "Have I Been Pwned Apakah Aman? Ini Penjelasan Lengkapnya",
+    "slug": "have-i-been-pwned-apakah-aman",
+    "file": "have-i-been-pwned-apakah-aman.md",
+    "date": "2026-12-05",
+    "category": "Tutorial",
+    "tags": [
+      "have-i-been-pwned",
+      "hibp",
+      "data-breach",
+      "keamanan",
+      "tutorial"
+    ],
+    "excerpt": "Have I Been Pwned apakah aman? Ya — layanan cek kebocoran data ini sah dan tepercaya, dipakai Mozilla hingga perusahaan keamanan. Ini penjelasan lengkapnya.",
+    "description": "Have I Been Pwned apakah aman? Ya — layanan cek kebocoran data ini sah dan tepercaya, dipakai Mozilla hingga perusahaan keamanan. Ini penjelasan lengkapnya.",
+    "image": "/assets/images/cpanel-vulnerability.jpg",
+    "author": "Isekai ID",
+    "readingTime": "3 min read"
+  },
+  {
     "title": "KEV Terbaru 2026-12-05: Kerentanan yang Terbukti Dieksploitasi Aktif / Latest Known Exploited Vulnerabilities",
     "slug": "kev-terbaru-2026-12-05",
     "file": "kev-terbaru-2026-12-05.md",
@@ -75,6 +113,25 @@
     "image": "/assets/images/cpanel-vulnerability.jpg",
     "author": "Alya Nadzira Arta Anas",
     "readingTime": "4 min read"
+  },
+  {
+    "title": "Oh No — Pwned! Artinya dan Yang Harus Dilakukan Saat Email Ketahuan Bocor",
+    "slug": "oh-no-pwned-artinya-yang-harus-dilakukan",
+    "file": "oh-no-pwned-artinya-yang-harus-dilakukan.md",
+    "date": "2026-12-05",
+    "category": "Tutorial",
+    "tags": [
+      "have-i-been-pwned",
+      "hibp",
+      "pwned",
+      "data-breach",
+      "keamanan"
+    ],
+    "excerpt": "Oh no — pwned artinya emailmu ditemukan dalam kebocoran data. Ini arti lengkap pesan Have I Been Pwned itu dan 5 langkah yang harus dilakukan.",
+    "description": "Oh no — pwned artinya emailmu ditemukan dalam kebocoran data. Ini arti lengkap pesan Have I Been Pwned itu dan 5 langkah yang harus dilakukan.",
+    "image": "/assets/images/cpanel-vulnerability.jpg",
+    "author": "Isekai ID",
+    "readingTime": "3 min read"
   },
   {
     "title": "CVE Terbaru 2026-12-04: 50 Kerentanan Kritis CVSS ≥ 9.0 / Latest Critical CVEs",

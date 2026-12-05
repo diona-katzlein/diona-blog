@@ -26,6 +26,9 @@
 - [Power Query Excel: Membersihkan Data Berantakan Tanpa Rumus Rumit](https://baca.readme.id/blog/power-query-excel-membersihkan-data-berantakan.html): Trim, format tanggal, seragamkan nomor HP, hapus duplikat — sekali setting, tinggal refresh. Oleh Alya Nadzira Arta Anas.
 - [Cara Cek Apakah Email Kamu Bocor di Data Breach (Have I Been Pwned)](https://baca.readme.id/blog/cara-cek-email-bocor-data-breach-have-i-been-pwned.html): Cara membaca hasil HIBP dan 4 langkah setelah email ketahuan bocor. Oleh Isekai ID.
 - [Doktor Ilmu Komputer Pertama UIN Mataram Jadi Amunisi Baru Menuju Standar Mutu Internasional](https://baca.readme.id/blog/doktor-ilmu-komputer-pertama-uin-mataram-asesmen-acquin-30-prodi.html): Doktor Ilmu Komputer pertama UIN Mataram di tengah asesmen ACQUIN 30 prodi — riset AI AR-LRX dan rekam jejak lapangannya. Oleh Alya Nadzira Arta Anas.
+- [Change Email Artinya? Arti, Cara Mengganti Email Google, dan Kapan Perlu Ganti](https://baca.readme.id/blog/change-email-artinya-cara-mengganti-email-google.html): Change email artinya ganti email — beda Gmail yang tidak bisa diganti dengan email akun non-Gmail dan email pemulihan, plus waspada penipuan. Oleh Alya Nadzira Arta Anas.
+- [Have I Been Pwned Apakah Aman? Ini Penjelasan Lengkapnya](https://baca.readme.id/blog/have-i-been-pwned-apakah-aman.html): HIBP aman dan sah — penjelasan soal penyimpanan email, k-anonymity Pwned Passwords, dan batasannya. Oleh Isekai ID.
+- [Oh No — Pwned! Artinya dan Yang Harus Dilakukan Saat Email Ketahuan Bocor](https://baca.readme.id/blog/oh-no-pwned-artinya-yang-harus-dilakukan.html): Arti pesan "Oh no — pwned!" dan 5 langkah setelah email ketahuan bocor. Oleh Isekai ID.
 
 ## Artikel Harian (Diperbarui 2x Sehari)
 
