@@ -60,11 +60,11 @@ slug: "data-breach-terbaru-2026-12-06"
 
 Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs penerbit.
 
+- **DataBreaches.net** — [Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records](https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/)
 - **DataBreaches.net** — [Hong Kong accounting body data breach exposes 110,000 people’s records](https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/)
 - **DataBreaches.net** — [Privacy Commissioner of Canada receives commitment from Meta to improve how it addresses Canadians’ concerns related to hacked or disabled accounts](https://databreaches.net/2026/12/04/privacy-commissioner-of-canada-receives-commitment-from-meta-to-improve-how-it-addresses-canadians-concerns-related-to-hacked-or-disabled-accounts/)
 - **DataBreaches.net** — [PowerSchool Breach Puts Subcontractor Security in Focus](https://databreaches.net/2026/12/04/powerschool-breach-puts-subcontractor-security-in-focus/)
 - **DataBreaches.net** — [DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack](https://databreaches.net/2026/12/04/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack/)
-- **DataBreaches.net** — [AU: Monash IVF cyberattack exposes sensitive patient data, risks financial data theft](https://databreaches.net/2026/12/04/au-monash-ivf-cyberattack-exposes-sensitive-patient-data-risks-financial-data-theft/)
 - **BleepingComputer** — [Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)
 - **BleepingComputer** — [GL.iNet admits using reverse shells on routers during breach response](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)
 - **BleepingComputer** — [G.SKILL website hacked to distribute malware in software downloads](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/)

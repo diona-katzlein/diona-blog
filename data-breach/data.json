@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06 05:59:35 WITA",
+  "generated": "2026-12-06 17:59:30 WITA",
   "total": 1043,
   "items": [
     {
@@ -181,6 +181,11 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records",
+      "url": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "Hong Kong accounting body data breach exposes 110,000 people’s records",
       "url": "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/"
     },
@@ -198,11 +203,6 @@
       "source": "DataBreaches.net",
       "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
       "url": "https://databreaches.net/2026/12/04/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "AU: Monash IVF cyberattack exposes sensitive patient data, risks financial data theft",
-      "url": "https://databreaches.net/2026/12/04/au-monash-ivf-cyberattack-exposes-sensitive-patient-data-risks-financial-data-theft/"
     },
     {
       "source": "BleepingComputer",
