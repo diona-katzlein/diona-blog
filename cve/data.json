@@ -1,6 +1,57 @@
 {
-  "generated": "2026-12-05 18:14 WITA",
+  "generated": "2026-12-06 06:24 WITA",
   "items": [
+    {
+      "id": "CVE-2026-144994",
+      "published": "2026-12-05T18:17:13.453",
+      "lastModified": "2026-12-05T18:17:13.840",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.",
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-144994",
+        "https://vuldb.com/submit/1097371",
+        "https://vuldb.com/vuln/449770",
+        "https://vuldb.com/vuln/449770/cti",
+        "https://www.appattic.com/cyber/advisories/aa-2026-006"
+      ],
+      "cve_id": "CVE-2026-144994"
+    },
+    {
+      "id": "CVE-2026-144990",
+      "published": "2026-12-05T16:18:28.053",
+      "lastModified": "2026-12-05T16:18:28.267",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the argument hostTime results in os command injection. The attack can be executed remotely. The exploit has been made public and could be used.",
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-144990",
+        "https://vuldb.com/submit/1097352",
+        "https://vuldb.com/vuln/449767",
+        "https://vuldb.com/vuln/449767/cti",
+        "https://www.appattic.com/cyber/advisories/aa-2026-002"
+      ],
+      "cve_id": "CVE-2026-144990"
+    },
+    {
+      "id": "CVE-2026-144988",
+      "published": "2026-12-05T16:18:27.787",
+      "lastModified": "2026-12-05T16:18:28.003",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used.",
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-144988",
+        "https://vuldb.com/submit/1097351",
+        "https://vuldb.com/vuln/449766",
+        "https://vuldb.com/vuln/449766/cti",
+        "https://www.appattic.com/cyber/advisories/aa-2026-001"
+      ],
+      "cve_id": "CVE-2026-144988"
+    },
     {
       "id": "CVE-2026-144884",
       "published": "2026-12-04T21:17:56.150",
@@ -768,51 +819,6 @@
         "https://vuldb.com/vuln/442767/cti"
       ],
       "cve_id": "CVE-2026-135797"
-    },
-    {
-      "id": "CVE-2026-135792",
-      "published": "2026-11-24T18:19:03.150",
-      "lastModified": "2026-11-28T04:17:05.627",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability has been found in Panabit Smart Application Gateway TANGr7p10. This issue affects the function send_email_authcode of the file user.cgi of the component Email Auth Code Sender. Such manipulation of the argument Username leads to os command injection. The attack may be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "references": [
-        "https://github.com/nenghun/IoT/blob/main/Panabit/rce3/Unauthenticated%20OS%20Command%20Injection.md",
-        "https://vuldb.com/cve/CVE-2026-135792",
-        "https://vuldb.com/submit/1055813",
-        "https://vuldb.com/vuln/442755",
-        "https://vuldb.com/vuln/442755/cti"
-      ],
-      "cve_id": "CVE-2026-135792"
-    },
-    {
-      "id": "CVE-2026-109484",
-      "published": "2026-11-24T18:18:45.157",
-      "lastModified": "2026-11-25T05:18:25.983",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "Failure to sanitize special elements into a different plane (special element injection) in Azure App Service allows an unauthorized attacker to elevate privileges over a network.",
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109484"
-      ],
-      "cve_id": "CVE-2026-109484"
-    },
-    {
-      "id": "CVE-2026-130169",
-      "published": "2026-11-23T23:17:04.220",
-      "lastModified": "2026-11-24T17:18:15.190",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "AutoGPT is a workflow automation platform for creating, deploying, and managing continuous artificial intelligence agents. In versions 0.6.26 through 0.7.4, AutoGPT Platform ships a publicly known, hardcoded default JWT verification key in backend/.env.default and autogpt_platform/.env.default. Because HS256 is symmetric, anyone who knows the secret can forge valid JWTs for any user or for the admin role, bypassing authentication and authorization without user interaction. This issue is fixed in version 0.8.0.",
-      "references": [
-        "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.8.0",
-        "https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-24q6-6h89-f9p7",
-        "https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-24q6-6h89-f9p7"
-      ],
-      "cve_id": "CVE-2026-130169"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05 17:59:29 WITA",
+  "generated": "2026-12-06 05:59:35 WITA",
   "total": 1043,
   "items": [
     {
@@ -181,6 +181,11 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "Hong Kong accounting body data breach exposes 110,000 people’s records",
+      "url": "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "Privacy Commissioner of Canada receives commitment from Meta to improve how it addresses Canadians’ concerns related to hacked or disabled accounts",
       "url": "https://databreaches.net/2026/12/04/privacy-commissioner-of-canada-receives-commitment-from-meta-to-improve-how-it-addresses-canadians-concerns-related-to-hacked-or-disabled-accounts/"
     },
@@ -198,6 +203,16 @@
       "source": "DataBreaches.net",
       "title": "AU: Monash IVF cyberattack exposes sensitive patient data, risks financial data theft",
       "url": "https://databreaches.net/2026/12/04/au-monash-ivf-cyberattack-exposes-sensitive-patient-data-risks-financial-data-theft/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
     },
     {
       "source": "BleepingComputer",
