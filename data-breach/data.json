@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06 17:59:30 WITA",
+  "generated": "2026-12-07 05:59:30 WITA",
   "total": 1043,
   "items": [
     {
@@ -181,6 +181,26 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "HK: Hong Kong Baptist Hospital data breaches under investigation",
+      "url": "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "Medical Practice Network Hit by Ransomware: Data of Up to 225,000 Patients Affected",
+      "url": "https://databreaches.net/2026/12/06/medical-practice-network-hit-by-ransomware-data-of-up-to-225000-patients-affected/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "AU: Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
+      "url": "https://databreaches.net/2026/12/06/au-woolworths-confirms-customer-data-stolen-in-cyberattack-on-14-million-record-database/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "KR: Personal data of nearly 14,000 prosecution employees leaked through welfare website breach",
+      "url": "https://databreaches.net/2026/12/06/kr-personal-data-of-nearly-14000-prosecution-employees-leaked-through-welfare-website-breach/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records",
       "url": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/"
     },
@@ -190,19 +210,14 @@
       "url": "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "Privacy Commissioner of Canada receives commitment from Meta to improve how it addresses Canadians’ concerns related to hacked or disabled accounts",
-      "url": "https://databreaches.net/2026/12/04/privacy-commissioner-of-canada-receives-commitment-from-meta-to-improve-how-it-addresses-canadians-concerns-related-to-hacked-or-disabled-accounts/"
+      "source": "BleepingComputer",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "PowerSchool Breach Puts Subcontractor Security in Focus",
-      "url": "https://databreaches.net/2026/12/04/powerschool-breach-puts-subcontractor-security-in-focus/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
-      "url": "https://databreaches.net/2026/12/04/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack/"
+      "source": "BleepingComputer",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
     },
     {
       "source": "BleepingComputer",
@@ -218,16 +233,6 @@
       "source": "BleepingComputer",
       "title": "G.SKILL website hacked to distribute malware in software downloads",
       "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
     }
   ]
 }
