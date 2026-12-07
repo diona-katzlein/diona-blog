@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07 17:59:30 WITA",
+  "generated": "2026-12-08 05:59:47 WITA",
   "total": 1044,
   "items": [
     {
@@ -180,6 +180,46 @@
   ],
   "news": [
     {
+      "source": "DataBreaches.net",
+      "title": "UN Refugee Agency says 660,000 impacted by data breach",
+      "url": "https://databreaches.net/2026/12/07/un-refugee-agency-says-660000-impacted-by-data-breach/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "DoorDash data breach leaks over 273M customers’ addresses",
+      "url": "https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "HK: Hong Kong Baptist Hospital data breaches under investigation",
+      "url": "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "Medical Practice Network Hit by Ransomware: Data of Up to 225,000 Patients Affected",
+      "url": "https://databreaches.net/2026/12/06/medical-practice-network-hit-by-ransomware-data-of-up-to-225000-patients-affected/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "AU: Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
+      "url": "https://databreaches.net/2026/12/06/au-woolworths-confirms-customer-data-stolen-in-cyberattack-on-14-million-record-database/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
+    },
+    {
       "source": "BleepingComputer",
       "title": "Liberty Mutual investigates data breach after hackers email customers",
       "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
@@ -193,16 +233,6 @@
       "source": "BleepingComputer",
       "title": "Mixpanel discloses new security breach impacting customers",
       "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
     }
   ]
 }

@@ -1,6 +1,87 @@
 {
-  "generated": "2026-12-07 18:14 WITA",
+  "generated": "2026-12-08 06:24 WITA",
   "items": [
+    {
+      "id": "CVE-2026-97388",
+      "published": "2026-12-07T18:18:06.230",
+      "lastModified": "2026-12-07T19:17:47.433",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "description": "The Syliud PayPal Plugin is the Sylius Core Team’s plugin for the PayPal Commerce Platform. Prior to 1.7.9 and 2.0.11, the unauthenticated refund webhook POST /paypal-webhook/api/, route sylius_paypal_webhook_refund_order, accepts a resource URL from resource.links[rel=\"up\"].href without verifying that the request originated from PayPal. The server fetches that URL with the merchant PayPal OAuth access token in the Authorization header, allowing an attacker-controlled server to capture the token and causing server-side request forgery. An attacker can use the token to perform PayPal API action",
+      "references": [
+        "https://github.com/Sylius/PayPalPlugin/commit/25e4989e7ad2360a0aa534f80ac93e6555d933b5",
+        "https://github.com/Sylius/PayPalPlugin/commit/d27f6b6b11b64b358bf8123817fcb666d781dfd2",
+        "https://github.com/Sylius/PayPalPlugin/pull/666",
+        "https://github.com/Sylius/PayPalPlugin/pull/670",
+        "https://github.com/Sylius/PayPalPlugin/releases/tag/v1.7.9"
+      ],
+      "cve_id": "CVE-2026-97388"
+    },
+    {
+      "id": "CVE-2026-145894",
+      "published": "2026-12-07T15:22:42.330",
+      "lastModified": "2026-12-07T17:18:04.297",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A flaw has been found in D-Link DCS-6501LH 3.03.02. This issue affects the function GetContentlen of the file aoni_ipc of the component mydlink StreamProxy. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been published and may be used.",
+      "references": [
+        "https://github.com/Zimo-666/D-Link-DCS-6501LH-cves/tree/main/05-streamproxy-content-length-header-overflow",
+        "https://vuldb.com/cve/CVE-2026-145894",
+        "https://vuldb.com/submit/1096287",
+        "https://vuldb.com/vuln/450917",
+        "https://vuldb.com/vuln/450917/cti"
+      ],
+      "cve_id": "CVE-2026-145894"
+    },
+    {
+      "id": "CVE-2026-145893",
+      "published": "2026-12-07T15:22:42.057",
+      "lastModified": "2026-12-07T15:22:42.283",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A vulnerability was detected in D-Link DCS-6501LH 3.03.02. This vulnerability affects the function ExecuteOneAccept of the file aoni_ipc of the component mydlink StreamProxy. Performing a manipulation of the argument Content-Length results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit is now public and may be used.",
+      "references": [
+        "https://github.com/Zimo-666/D-Link-DCS-6501LH-cves/tree/main/04-streamproxy-content-length-body-overflow",
+        "https://vuldb.com/cve/CVE-2026-145893",
+        "https://vuldb.com/submit/1096286",
+        "https://vuldb.com/vuln/450916",
+        "https://vuldb.com/vuln/450916/cti"
+      ],
+      "cve_id": "CVE-2026-145893"
+    },
+    {
+      "id": "CVE-2026-145892",
+      "published": "2026-12-07T15:22:41.770",
+      "lastModified": "2026-12-07T15:22:41.997",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A security vulnerability has been detected in D-Link DCS-6501LH 3.03.02. This affects the function ValidateAuthorizationHeader of the component RTSP Server. Such manipulation of the argument Username leads to stack-based buffer overflow. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+      "references": [
+        "https://github.com/Zimo-666/D-Link-DCS-6501LH-cves/tree/main/03-rtsp-digest-username-overflow",
+        "https://vuldb.com/cve/CVE-2026-145892",
+        "https://vuldb.com/submit/1096285",
+        "https://vuldb.com/vuln/450915",
+        "https://vuldb.com/vuln/450915/cti"
+      ],
+      "cve_id": "CVE-2026-145892"
+    },
+    {
+      "id": "CVE-2026-125690",
+      "published": "2026-12-07T10:17:23.153",
+      "lastModified": "2026-12-07T10:17:23.153",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A chain of vulnerabilities in TeamViewer Remote,\nTensor and ONE clients could allow an unauthenticated attacker to achieve\nremote code execution (RCE). Fixed versions are available for all affected\nproducts and platforms. Users are strongly advised to update immediately.\nFurther technical details are withheld temporarily to reduce the risk of\nexploitation.",
+      "references": [
+        "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+      ],
+      "cve_id": "CVE-2026-125690"
+    },
     {
       "id": "CVE-2026-145858",
       "published": "2026-12-07T04:17:15.530",
@@ -38,7 +119,7 @@
     {
       "id": "CVE-2026-145770",
       "published": "2026-12-07T01:17:31.663",
-      "lastModified": "2026-12-07T01:17:31.920",
+      "lastModified": "2026-12-07T16:18:08.067",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -72,7 +153,7 @@
     {
       "id": "CVE-2026-145768",
       "published": "2026-12-07T00:18:34.837",
-      "lastModified": "2026-12-07T00:18:35.057",
+      "lastModified": "2026-12-07T16:18:07.400",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -106,7 +187,7 @@
     {
       "id": "CVE-2026-145672",
       "published": "2026-12-06T01:18:30.943",
-      "lastModified": "2026-12-06T01:18:30.943",
+      "lastModified": "2026-12-07T15:22:40.453",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -134,7 +215,7 @@
     {
       "id": "CVE-2026-144994",
       "published": "2026-12-05T18:17:13.453",
-      "lastModified": "2026-12-05T18:17:13.840",
+      "lastModified": "2026-12-07T20:18:04.727",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -168,7 +249,7 @@
     {
       "id": "CVE-2026-144988",
       "published": "2026-12-05T16:18:27.787",
-      "lastModified": "2026-12-05T16:18:28.003",
+      "lastModified": "2026-12-07T20:18:04.473",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -258,7 +339,7 @@
     {
       "id": "CVE-2026-137286",
       "published": "2026-12-01T20:18:50.263",
-      "lastModified": "2026-12-02T20:31:05.993",
+      "lastModified": "2026-12-07T20:17:55.893",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
@@ -271,7 +352,7 @@
     {
       "id": "CVE-2026-137285",
       "published": "2026-12-01T20:18:50.147",
-      "lastModified": "2026-12-02T20:31:05.993",
+      "lastModified": "2026-12-07T19:17:31.420",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -739,81 +820,6 @@
         "https://vuldb.com/vuln/444940/cti"
       ],
       "cve_id": "CVE-2026-138005"
-    },
-    {
-      "id": "CVE-2026-138004",
-      "published": "2026-11-27T23:16:36.390",
-      "lastModified": "2026-11-30T19:17:56.560",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A security vulnerability has been detected in TRENDnet TEW-751DR and TEW-733GR 1.03B01. Affected is the function soapcgi_main of the file /soap.cgi of the component UPnP Igd Control Endpoint. Such manipulation of the argument service leads to os command injection. The attack may be performed from remote. The exploit has been disclosed publicly and may be used.",
-      "references": [
-        "https://gist.github.com/qwq-nm/251e7963d59f41beea2c7ad5ff7ca39f",
-        "https://vuldb.com/cve/CVE-2026-138004",
-        "https://vuldb.com/submit/1066849",
-        "https://vuldb.com/vuln/444939",
-        "https://vuldb.com/vuln/444939/cti"
-      ],
-      "cve_id": "CVE-2026-138004"
-    },
-    {
-      "id": "CVE-2026-137724",
-      "published": "2026-11-27T06:17:09.727",
-      "lastModified": "2026-11-30T17:18:46.930",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability in the Platform component of Mitel OpenScape 4000, and OpenScape 4000 Manager could allow an unauthenticated attacker to conduct an unauthorized access attack due to improper authentication mechanisms. A successful exploit could allow an attacker to obtain sensitive information and gain unauthorized access to system. This vulnerability affects OpenScape 4000, versions V11 R0.22 through V11 R2.11 and V10 R1.68 and earlier, and OpenScape 4000 Manager, versions V11 R0.22 through V11 R2.11 and V10 R1.34 through V10 R1.68. This is MTLVULN-1785.",
-      "references": [
-        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0013"
-      ],
-      "cve_id": "CVE-2026-137724"
-    },
-    {
-      "id": "CVE-2026-137721",
-      "published": "2026-11-27T06:17:09.443",
-      "lastModified": "2026-11-27T16:18:06.850",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability in the Platform component of Mitel OpenScape 4000 and OpenScape 4000 Manager could allow an attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This vulnerability affects OpenScape 4000, versions V11 R0.22 through V11 R2.11 and V10 R1.68 and earlier, and OpenScape 4000 Manager, versions V11 R0.22 through V11 R2.11 and V10 R1.34 through V10 R1.68. This is MTLVULN-1786.",
-      "references": [
-        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0013"
-      ],
-      "cve_id": "CVE-2026-137721"
-    },
-    {
-      "id": "CVE-2026-137498",
-      "published": "2026-11-26T16:18:01.000",
-      "lastModified": "2026-12-04T17:08:44.137",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
-      "description": "Budibase Server from 3.39.18 before 4.0.0 contains a prototype pollution vulnerability that allows unauthenticated attackers to erase MongoDB query filters by supplying __proto__ as a dynamic JSON key in PUBLIC queries. Attackers can send a single request to the query execution endpoint, reducing the filter to {} to read, update, or delete every document in the collection.",
-      "references": [
-        "https://github.com/Budibase/budibase/security/advisories/GHSA-x4w8-596q-fmh7",
-        "https://www.vulncheck.com/advisories/budibase-server-3.39.18-before-4.0.0-mongodb-filter-erasure-via-proto-keys",
-        "https://github.com/Budibase/budibase/security/advisories/GHSA-x4w8-596q-fmh7"
-      ],
-      "cve_id": "CVE-2026-137498"
-    },
-    {
-      "id": "CVE-2026-126984",
-      "published": "2026-11-26T16:17:50.623",
-      "lastModified": "2026-12-02T19:30:17.790",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
-      "description": "A **server-side request forgery** flaw has been found in the get_remote_artifact_url() function in pulp_python/app/models.py of the pull-through caching feature in the **pulp_python** package. The function uses the redirect query parameter from the client request as the URL to download. A network attacker or user who can reach the content app of a Python distribution that has a remote can choose that URL. The content app downloads it and returns the response. When the remote has a username and password, the download sends those credentials to the host in the URL. When the remote policy is imme",
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-126984",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2584205",
-        "https://github.com/pulp/pulp_python/pull/1429",
-        "https://github.com/pulp/pulp_python/pull/1484",
-        "https://redhat.atlassian.net/browse/PULP-2578"
-      ],
-      "cve_id": "CVE-2026-126984"
     }
   ]
 }
