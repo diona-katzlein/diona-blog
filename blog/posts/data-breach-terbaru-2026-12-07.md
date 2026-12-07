@@ -1,5 +1,5 @@
 ---
-title: "Data Breach Terbaru 2026-12-07: LifeStance dan 25 Breach Terkini / Latest Data Breaches"
+title: "Data Breach Terbaru 2026-12-07: DoorDash (2026) dan 25 Breach Terkini / Latest Data Breaches"
 description: "Ringkasan data breach terbaru dari katalog Have I Been Pwned per 2026-12-07 dalam Bahasa Indonesia: jumlah akun terdampak, jenis data yang bocor, breach terkait Indonesia, dan berita breach — lengkap dengan credit sumber."
 author: "Isekai ID"
 date: "2026-12-07"
@@ -11,12 +11,13 @@ slug: "data-breach-terbaru-2026-12-07"
 
 # Data Breach Terbaru — 2026-12-07 / Latest Data Breaches
 
-**Bahasa Indonesia:** Katalog yang terpantau saat ini berisi **1.043 breach** (di luar spam list), **10 di antaranya terkait Indonesia**. Tabel berikut adalah breach terbaru yang masuk katalog, diterjemahkan jenis datanya ke Bahasa Indonesia. Angka dan fakta berasal dari sumber tercantum — halaman ini adalah ringkasan/olahan, bukan salinan artikel sumber.
+**Bahasa Indonesia:** Katalog yang terpantau saat ini berisi **1.044 breach** (di luar spam list), **10 di antaranya terkait Indonesia**. Tabel berikut adalah breach terbaru yang masuk katalog, diterjemahkan jenis datanya ke Bahasa Indonesia. Angka dan fakta berasal dari sumber tercantum — halaman ini adalah ringkasan/olahan, bukan salinan artikel sumber.
 
 **English summary:** Latest entries added to the Have I Been Pwned catalog, with affected-account counts and data classes translated into Indonesian. All facts are credited to the sources below; this page is a summary, not a copy of source articles.
 
 | Masuk Katalog | Breach | Domain | Akun Terdampak | Jenis Data yang Bocor (ID) | Data Classes (EN, original) |
 |---|---|---|---:|---|---|
+| 2026-12-07 | DoorDash (2026) | doordash.com | 273.905.108 | Alamat email, Nama, Nomor telepon, Alamat fisik | Email addresses, Names, Phone numbers, Physical addresses |
 | 2026-12-02 | LifeStance | lifestance.com | 1.683.676 | Appointments, Customer feedback, Alamat email, Health insurance information, +5 jenis lain | Appointments, Customer feedback, Email addresses, Health insurance information, +5 jenis lain |
 | 2026-12-02 | BreachForums (2026) | bf.st | 711.462 | Alamat email, Forum posts, Kata sandi, Private messages, +1 jenis lain | Email addresses, Forum posts, Passwords, Private messages, +1 jenis lain |
 | 2026-12-02 | ARTE | arte.tv | 576.724 | Alamat email, Nama | Email addresses, Names |
@@ -41,7 +42,6 @@ slug: "data-breach-terbaru-2026-12-07"
 | 2026-09-22 | LimeLeads | limeleads.com | 17.838.396 | Alamat email, Employers, Lokasi geografis, Job titles, +1 jenis lain | Email addresses, Employers, Geographic locations, Job titles, +1 jenis lain |
 | 2026-09-21 | Burger King Russia | burgerkingrus.ru | 3.155.792 | Tanggal lahir, Alamat email, Jenis kelamin, Lokasi geografis, +2 jenis lain | Dates of birth, Email addresses, Genders, Geographic locations, +2 jenis lain |
 | 2026-09-13 | Chess.com (2026) | chess.com | 4.653.212 | Alamat email, Lokasi geografis, Nama, Nama pengguna | Email addresses, Geographic locations, Names, Usernames |
-| 2026-09-10 | McKesson | mckesson.com | 6.404.340 | Tanggal lahir, Alamat email, Employers, Jenis kelamin, +4 jenis lain | Dates of birth, Email addresses, Employers, Genders, +4 jenis lain |
 
 ## Breach Terkait Indonesia / Indonesia-related Breaches
 
@@ -60,12 +60,6 @@ slug: "data-breach-terbaru-2026-12-07"
 
 Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs penerbit.
 
-- **DataBreaches.net** — [HK: Hong Kong Baptist Hospital data breaches under investigation](https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/)
-- **DataBreaches.net** — [Medical Practice Network Hit by Ransomware: Data of Up to 225,000 Patients Affected](https://databreaches.net/2026/12/06/medical-practice-network-hit-by-ransomware-data-of-up-to-225000-patients-affected/)
-- **DataBreaches.net** — [AU: Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database](https://databreaches.net/2026/12/06/au-woolworths-confirms-customer-data-stolen-in-cyberattack-on-14-million-record-database/)
-- **DataBreaches.net** — [KR: Personal data of nearly 14,000 prosecution employees leaked through welfare website breach](https://databreaches.net/2026/12/06/kr-personal-data-of-nearly-14000-prosecution-employees-leaked-through-welfare-website-breach/)
-- **DataBreaches.net** — [Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records](https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/)
-- **DataBreaches.net** — [Hong Kong accounting body data breach exposes 110,000 people’s records](https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/)
 - **BleepingComputer** — [Liberty Mutual investigates data breach after hackers email customers](https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/)
 - **BleepingComputer** — [Monash IVF data breach exposes fertility, patient data](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/)
 - **BleepingComputer** — [Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)

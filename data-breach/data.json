@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-07 05:59:30 WITA",
-  "total": 1043,
+  "generated": "2026-12-07 17:59:30 WITA",
+  "total": 1044,
   "items": [
+    {
+      "name": "DoorDash2026",
+      "title": "DoorDash (2026)",
+      "domain": "doordash.com",
+      "added_date": "2026-12-07",
+      "pwn_count": 273905108
+    },
     {
       "name": "LifeStance",
       "title": "LifeStance",
@@ -169,46 +176,9 @@
       "domain": "chess.com",
       "added_date": "2026-09-13",
       "pwn_count": 4653212
-    },
-    {
-      "name": "McKesson",
-      "title": "McKesson",
-      "domain": "mckesson.com",
-      "added_date": "2026-09-10",
-      "pwn_count": 6404340
     }
   ],
   "news": [
-    {
-      "source": "DataBreaches.net",
-      "title": "HK: Hong Kong Baptist Hospital data breaches under investigation",
-      "url": "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "Medical Practice Network Hit by Ransomware: Data of Up to 225,000 Patients Affected",
-      "url": "https://databreaches.net/2026/12/06/medical-practice-network-hit-by-ransomware-data-of-up-to-225000-patients-affected/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "AU: Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
-      "url": "https://databreaches.net/2026/12/06/au-woolworths-confirms-customer-data-stolen-in-cyberattack-on-14-million-record-database/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "KR: Personal data of nearly 14,000 prosecution employees leaked through welfare website breach",
-      "url": "https://databreaches.net/2026/12/06/kr-personal-data-of-nearly-14000-prosecution-employees-leaked-through-welfare-website-breach/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records",
-      "url": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "Hong Kong accounting body data breach exposes 110,000 people’s records",
-      "url": "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/"
-    },
     {
       "source": "BleepingComputer",
       "title": "Liberty Mutual investigates data breach after hackers email customers",
