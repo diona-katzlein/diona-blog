@@ -65,12 +65,12 @@ Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs pene
 - **DataBreaches.net** — [HK: Hong Kong Baptist Hospital data breaches under investigation](https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/)
 - **DataBreaches.net** — [Medical Practice Network Hit by Ransomware: Data of Up to 225,000 Patients Affected](https://databreaches.net/2026/12/06/medical-practice-network-hit-by-ransomware-data-of-up-to-225000-patients-affected/)
 - **DataBreaches.net** — [AU: Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database](https://databreaches.net/2026/12/06/au-woolworths-confirms-customer-data-stolen-in-cyberattack-on-14-million-record-database/)
+- **BleepingComputer** — [Australia Post discloses data breach affecting 5 million customers](https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/)
+- **BleepingComputer** — [Woolworths shuts down website, online shopping after new breach](https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/)
+- **BleepingComputer** — [Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/)
 - **BleepingComputer** — [HashiCorp GitHub breach exposes keys used to publish software](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/)
 - **BleepingComputer** — [DoorDash hack allegedly exposed 274 million email addresses](https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/)
 - **BleepingComputer** — [NRG Energy discloses data breach exposing customer information](https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/)
-- **BleepingComputer** — [Liberty Mutual investigates data breach after hackers email customers](https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/)
-- **BleepingComputer** — [Monash IVF data breach exposes fertility, patient data](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/)
-- **BleepingComputer** — [Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)
 
 ## Sumber & Credit / Sources & Credit
 

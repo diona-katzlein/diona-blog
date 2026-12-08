@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08 05:59:47 WITA",
+  "generated": "2026-12-08 18:01:39 WITA",
   "total": 1044,
   "items": [
     {
@@ -206,6 +206,21 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+    },
+    {
+      "source": "BleepingComputer",
       "title": "HashiCorp GitHub breach exposes keys used to publish software",
       "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
     },
@@ -218,21 +233,6 @@
       "source": "BleepingComputer",
       "title": "NRG Energy discloses data breach exposing customer information",
       "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
     }
   ]
 }
