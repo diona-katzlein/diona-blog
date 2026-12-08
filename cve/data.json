@@ -1,10 +1,68 @@
 {
-  "generated": "2026-12-08 18:14 WITA",
+  "generated": "2026-12-09 06:14 WITA",
   "items": [
+    {
+      "id": "CVE-2026-130526",
+      "published": "2026-12-08T19:17:52.967",
+      "lastModified": "2026-12-08T20:17:44.880",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "ColdFusion is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+      "references": [
+        "https://www.adobe.com/trust/security/products/coldfusion/apsb26-192.html"
+      ],
+      "cve_id": "CVE-2026-130526"
+    },
+    {
+      "id": "CVE-2026-85283",
+      "published": "2026-12-08T17:17:43.103",
+      "lastModified": "2026-12-08T17:17:43.103",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, sanitizeValue in libs/core/src/value-sanitizer.ts handled an array returned by sandboxed code by calling .map() on the untrusted value with a callback from the host realm. A script could return a Proxy over an empty array, which still passes Array.isArray, whose map trap receives the host callback and reads its constructor property to obtain the host Function constructor. Because the property name can be assembled at runtime, the static rule against constructor access does not block this. A sandb",
+      "references": [
+        "https://github.com/agentfront/enclave/commit/5fcc188cbbb2c5953154eb560a508d4a8414c0f7",
+        "https://github.com/agentfront/enclave/pull/71",
+        "https://github.com/agentfront/enclave/releases/tag/v2.15.0",
+        "https://github.com/agentfront/enclave/security/advisories/GHSA-6mpw-63xj-mghh"
+      ],
+      "cve_id": "CVE-2026-85283"
+    },
+    {
+      "id": "CVE-2026-85282",
+      "published": "2026-12-08T17:17:42.923",
+      "lastModified": "2026-12-08T17:17:42.923",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, createSecureProxy in libs/core/src/double-vm/parent-vm-bootstrap.ts re-wrapped values obtained through its get trap but defined no apply trap, so the return value of a call to a wrapped function reached the sandbox without being wrapped. Calling .then() on the secure proxy returned by callTool() therefore yielded a raw host Promise. By walking the prototype chain of that object, with property names assembled at runtime to evade the static metaprogramming and constructor access rules, a sandboxed ",
+      "references": [
+        "https://github.com/agentfront/enclave/commit/5fcc188cbbb2c5953154eb560a508d4a8414c0f7",
+        "https://github.com/agentfront/enclave/pull/71",
+        "https://github.com/agentfront/enclave/releases/tag/v2.15.0",
+        "https://github.com/agentfront/enclave/security/advisories/GHSA-grmc-r8vw-226r"
+      ],
+      "cve_id": "CVE-2026-85282"
+    },
+    {
+      "id": "CVE-2026-126124",
+      "published": "2026-12-08T16:17:56.407",
+      "lastModified": "2026-12-08T16:17:56.407",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) before version 2025.3 Nov 2026 Security Patch, 2025.4 Nov 2026 Security Patch, 2026.1 Nov 2026 Security Patch, and 2026.2 Nov 2026 Security Patch allows a remote unauthenticated attacker to achieve remote code execution.",
+      "references": [
+        "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-ITSM-Multiple-CVEs"
+      ],
+      "cve_id": "CVE-2026-126124"
+    },
     {
       "id": "CVE-2026-120164",
       "published": "2026-12-08T07:17:38.337",
-      "lastModified": "2026-12-08T07:17:38.337",
+      "lastModified": "2026-12-08T17:19:55.913",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
@@ -70,7 +128,7 @@
     {
       "id": "CVE-2026-146731",
       "published": "2026-12-08T02:18:51.130",
-      "lastModified": "2026-12-08T02:18:51.637",
+      "lastModified": "2026-12-08T13:19:12.810",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -87,7 +145,7 @@
     {
       "id": "CVE-2026-120171",
       "published": "2026-12-08T02:18:38.223",
-      "lastModified": "2026-12-08T02:18:38.223",
+      "lastModified": "2026-12-08T17:18:50.077",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -169,7 +227,7 @@
     {
       "id": "CVE-2026-125690",
       "published": "2026-12-07T10:17:23.153",
-      "lastModified": "2026-12-07T10:17:23.153",
+      "lastModified": "2026-12-08T17:18:50.077",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -284,7 +342,7 @@
     {
       "id": "CVE-2026-145672",
       "published": "2026-12-06T01:18:30.943",
-      "lastModified": "2026-12-07T15:22:40.453",
+      "lastModified": "2026-12-08T16:11:08.753",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -298,7 +356,7 @@
     {
       "id": "CVE-2026-145650",
       "published": "2026-12-06T01:18:27.100",
-      "lastModified": "2026-12-06T01:18:27.100",
+      "lastModified": "2026-12-08T16:11:08.753",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -393,7 +451,7 @@
     {
       "id": "CVE-2026-133300",
       "published": "2026-12-04T00:19:11.157",
-      "lastModified": "2026-12-04T20:19:17.643",
+      "lastModified": "2026-12-08T21:20:52.790",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -406,7 +464,7 @@
     {
       "id": "CVE-2026-13136",
       "published": "2026-12-03T02:18:53.950",
-      "lastModified": "2026-12-03T02:18:54.060",
+      "lastModified": "2026-12-08T19:18:10.393",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -730,74 +788,6 @@
         "https://vuldb.com/vuln/445104/cti"
       ],
       "cve_id": "CVE-2026-138279"
-    },
-    {
-      "id": "CVE-2026-138278",
-      "published": "2026-11-29T15:16:56.913",
-      "lastModified": "2026-12-02T19:17:56.907",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A flaw has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. This impacts the function hexString2bin of the file liblubus.so of the component routerd. Executing a manipulation of the argument key_index can lead to stack-based buffer overflow. The attack can be launched remotely. The exploit has been published and may be used.",
-      "references": [
-        "https://github.com/jiangnandiyishenqin/D-link-DIR-X1860Z",
-        "https://vuldb.com/cve/CVE-2026-138278",
-        "https://vuldb.com/submit/1074425",
-        "https://vuldb.com/vuln/445103",
-        "https://vuldb.com/vuln/445103/cti"
-      ],
-      "cve_id": "CVE-2026-138278"
-    },
-    {
-      "id": "CVE-2026-138274",
-      "published": "2026-11-29T14:17:02.080",
-      "lastModified": "2026-11-30T21:17:27.380",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A weakness has been identified in Tenda W12 3.0.0.7. The affected element is the function loginCheck of the file /bin/httpd of the component Web Management Interface. This manipulation causes improper authentication. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks.",
-      "references": [
-        "https://github.com/buobo/bo-s-CVE/tree/main/tenda/w12",
-        "https://vuldb.com/cve/CVE-2026-138274",
-        "https://vuldb.com/submit/1071185",
-        "https://vuldb.com/vuln/445100",
-        "https://vuldb.com/vuln/445100/cti"
-      ],
-      "cve_id": "CVE-2026-138274"
-    },
-    {
-      "id": "CVE-2026-138227",
-      "published": "2026-11-29T14:17:01.897",
-      "lastModified": "2026-12-02T19:17:56.717",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability was found in D-Link R95 1.04B04Beta. This affects the function SetTimeSettings of the file /bin/ssi of the component DHMAPI. Performing a manipulation of the argument TZLocation results in os command injection. Remote exploitation of the attack is possible. The exploit has been made public and could be used.",
-      "references": [
-        "https://github.com/jiangnandiyishenqin/D-link-R95A1",
-        "https://vuldb.com/cve/CVE-2026-138227",
-        "https://vuldb.com/submit/1074376",
-        "https://vuldb.com/vuln/445096",
-        "https://vuldb.com/vuln/445096/cti"
-      ],
-      "cve_id": "CVE-2026-138227"
-    },
-    {
-      "id": "CVE-2026-138226",
-      "published": "2026-11-29T13:17:06.057",
-      "lastModified": "2026-11-30T15:17:23.217",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability has been found in D-Link R95 1.04B04Beta. Affected by this issue is the function SetSecureDNSSettings of the file /bin/ssi of the component DHMAPI SOAP interface. Such manipulation of the argument URI leads to os command injection. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
-      "references": [
-        "https://github.com/jiangnandiyishenqin/D-link-R95A1",
-        "https://vuldb.com/cve/CVE-2026-138226",
-        "https://vuldb.com/submit/1074366",
-        "https://vuldb.com/vuln/445095",
-        "https://vuldb.com/vuln/445095/cti"
-      ],
-      "cve_id": "CVE-2026-138226"
     }
   ]
 }

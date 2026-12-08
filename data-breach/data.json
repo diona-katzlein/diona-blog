@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08 18:01:39 WITA",
+  "generated": "2026-12-09 05:59:30 WITA",
   "total": 1044,
   "items": [
     {
@@ -181,6 +181,16 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
+      "url": "https://databreaches.net/2026/12/08/fr-suspected-ransomware-attack-forces-paris-clinic-to-cancel-nearly-150-operations/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "UK: East Midlands Ambulance Service investigates data breach following cybersecurity incident",
+      "url": "https://databreaches.net/2026/12/08/uk-east-midlands-ambulance-service-investigates-data-breach-following-cybersecurity-incident/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "UN Refugee Agency says 660,000 impacted by data breach",
       "url": "https://databreaches.net/2026/12/07/un-refugee-agency-says-660000-impacted-by-data-breach/"
     },
@@ -188,21 +198,6 @@
       "source": "DataBreaches.net",
       "title": "DoorDash data breach leaks over 273M customers’ addresses",
       "url": "https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "HK: Hong Kong Baptist Hospital data breaches under investigation",
-      "url": "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "Medical Practice Network Hit by Ransomware: Data of Up to 225,000 Patients Affected",
-      "url": "https://databreaches.net/2026/12/06/medical-practice-network-hit-by-ransomware-data-of-up-to-225000-patients-affected/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "AU: Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
-      "url": "https://databreaches.net/2026/12/06/au-woolworths-confirms-customer-data-stolen-in-cyberattack-on-14-million-record-database/"
     },
     {
       "source": "BleepingComputer",
@@ -213,26 +208,6 @@
       "source": "BleepingComputer",
       "title": "Woolworths shuts down website, online shopping after new breach",
       "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "HashiCorp GitHub breach exposes keys used to publish software",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "DoorDash hack allegedly exposed 274 million email addresses",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
     }
   ]
 }
