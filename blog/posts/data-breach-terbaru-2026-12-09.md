@@ -64,8 +64,6 @@ Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs pene
 - **DataBreaches.net** — [UK: East Midlands Ambulance Service investigates data breach following cybersecurity incident](https://databreaches.net/2026/12/08/uk-east-midlands-ambulance-service-investigates-data-breach-following-cybersecurity-incident/)
 - **DataBreaches.net** — [UN Refugee Agency says 660,000 impacted by data breach](https://databreaches.net/2026/12/07/un-refugee-agency-says-660000-impacted-by-data-breach/)
 - **DataBreaches.net** — [DoorDash data breach leaks over 273M customers’ addresses](https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/)
-- **BleepingComputer** — [Australia Post discloses data breach affecting 5 million customers](https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/)
-- **BleepingComputer** — [Woolworths shuts down website, online shopping after new breach](https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/)
 
 ## Sumber & Credit / Sources & Credit
 

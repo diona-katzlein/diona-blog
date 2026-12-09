@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-09 06:14 WITA",
+  "generated": "2026-12-09 18:14 WITA",
   "items": [
     {
       "id": "CVE-2026-130526",
       "published": "2026-12-08T19:17:52.967",
-      "lastModified": "2026-12-08T20:17:44.880",
+      "lastModified": "2026-12-08T22:19:25.807",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",

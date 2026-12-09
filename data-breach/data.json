@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09 05:59:30 WITA",
+  "generated": "2026-12-09 17:59:33 WITA",
   "total": 1044,
   "items": [
     {
@@ -198,16 +198,6 @@
       "source": "DataBreaches.net",
       "title": "DoorDash data breach leaks over 273M customers’ addresses",
       "url": "https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Australia Post discloses data breach affecting 5 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Woolworths shuts down website, online shopping after new breach",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
     }
   ]
 }
