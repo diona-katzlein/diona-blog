@@ -63,7 +63,7 @@ Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs pene
 - **DataBreaches.net** — [Kansas attorney general settles data breach lawsuit with Baker University for $50,000](https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/)
 - **DataBreaches.net** — [How Do Attackers Get In? What 20,000+ Public Breaches Say About Initial Access](https://databreaches.net/2026/12/09/how-do-attackers-get-in-what-20000-public-breaches-say-about-initial-access/)
 - **DataBreaches.net** — [FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations](https://databreaches.net/2026/12/08/fr-suspected-ransomware-attack-forces-paris-clinic-to-cancel-nearly-150-operations/)
-- **DataBreaches.net** — [UK: East Midlands Ambulance Service investigates data breach following cybersecurity incident](https://databreaches.net/2026/12/08/uk-east-midlands-ambulance-service-investigates-data-breach-following-cybersecurity-incident/)
+- **BleepingComputer** — [HashiCorp confirms Terraform cloud breach, suspends services](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/)
 - **BleepingComputer** — [Bare metal host Latitude.sh breach led to customer server hacks](https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/)
 - **BleepingComputer** — [Emperador ransomware uses new SystemKiller tool to disable security](https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/)
 

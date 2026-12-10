@@ -1,10 +1,27 @@
 {
-  "generated": "2026-12-10 06:24 WITA",
+  "generated": "2026-12-10 18:14 WITA",
   "items": [
+    {
+      "id": "CVE-2026-148955",
+      "published": "2026-12-10T01:17:37.587",
+      "lastModified": "2026-12-10T01:17:37.807",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A security flaw has been discovered in D-Link DIR-2150 1.06B01. This affects the function wfaStaCliCommand of the file /sbin/wfa_dut. Performing a manipulation results in os command injection. The attack may be initiated remotely. The exploit has been released to the public and may be used for attacks.",
+      "references": [
+        "https://github.com/OrangeYYC/cve-report/tree/main/DLink/DIR-2150-v1.06b01/vuln01",
+        "https://vuldb.com/cve/CVE-2026-148955",
+        "https://vuldb.com/submit/1102239",
+        "https://vuldb.com/vuln/455134",
+        "https://vuldb.com/vuln/455134/cti"
+      ],
+      "cve_id": "CVE-2026-148955"
+    },
     {
       "id": "CVE-2026-147482",
       "published": "2026-12-09T07:22:20.633",
-      "lastModified": "2026-12-09T07:22:20.873",
+      "lastModified": "2026-12-10T00:18:49.337",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -224,7 +241,7 @@
     {
       "id": "CVE-2026-145893",
       "published": "2026-12-07T15:22:42.057",
-      "lastModified": "2026-12-07T15:22:42.283",
+      "lastModified": "2026-12-10T04:17:25.887",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -271,7 +288,7 @@
     {
       "id": "CVE-2026-145858",
       "published": "2026-12-07T04:17:15.530",
-      "lastModified": "2026-12-07T04:17:15.757",
+      "lastModified": "2026-12-10T04:17:24.147",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -288,7 +305,7 @@
     {
       "id": "CVE-2026-145771",
       "published": "2026-12-07T01:17:31.980",
-      "lastModified": "2026-12-07T01:17:32.237",
+      "lastModified": "2026-12-10T04:17:21.560",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -322,7 +339,7 @@
     {
       "id": "CVE-2026-145769",
       "published": "2026-12-07T01:17:31.363",
-      "lastModified": "2026-12-07T01:17:31.620",
+      "lastModified": "2026-12-10T00:18:47.583",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -356,7 +373,7 @@
     {
       "id": "CVE-2026-145767",
       "published": "2026-12-07T00:18:34.550",
-      "lastModified": "2026-12-07T00:18:34.787",
+      "lastModified": "2026-12-10T04:17:21.340",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -453,7 +470,7 @@
     {
       "id": "CVE-2026-144884",
       "published": "2026-12-04T21:17:56.150",
-      "lastModified": "2026-12-04T21:17:56.377",
+      "lastModified": "2026-12-10T00:18:46.597",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -769,23 +786,6 @@
         "https://vuldb.com/vuln/445112/cti"
       ],
       "cve_id": "CVE-2026-138287"
-    },
-    {
-      "id": "CVE-2026-138286",
-      "published": "2026-11-29T17:17:27.180",
-      "lastModified": "2026-12-02T19:17:57.237",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_chat of the file AutoCua/mac/remote_connection/telegram/service.py of the component Telegram Remote-Control Service. The manipulation results in improper authentication. It is possible to launch the attack remotely. Upgrading to version 0.2.0 is sufficient to fix this issue. The patch is identified as c3191faadf0922f0a446196a0f4aec6877431a6f. It is advisable to upgrade the affected component.",
-      "references": [
-        "https://github.com/ComputerUseAgent/AutoCua/",
-        "https://github.com/ComputerUseAgent/AutoCua/commit/c3191faadf0922f0a446196a0f4aec6877431a6f",
-        "https://github.com/ComputerUseAgent/AutoCua/issues/85",
-        "https://github.com/ComputerUseAgent/AutoCua/pull/87",
-        "https://github.com/ComputerUseAgent/AutoCua/releases/tag/v0.2.0"
-      ],
-      "cve_id": "CVE-2026-138286"
     }
   ]
 }
