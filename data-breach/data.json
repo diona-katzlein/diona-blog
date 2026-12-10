@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09 17:59:33 WITA",
+  "generated": "2026-12-10 05:59:32 WITA",
   "total": 1044,
   "items": [
     {
@@ -181,6 +181,16 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "Kansas attorney general settles data breach lawsuit with Baker University for $50,000",
+      "url": "https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "How Do Attackers Get In? What 20,000+ Public Breaches Say About Initial Access",
+      "url": "https://databreaches.net/2026/12/09/how-do-attackers-get-in-what-20000-public-breaches-say-about-initial-access/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
       "url": "https://databreaches.net/2026/12/08/fr-suspected-ransomware-attack-forces-paris-clinic-to-cancel-nearly-150-operations/"
     },
@@ -190,14 +200,14 @@
       "url": "https://databreaches.net/2026/12/08/uk-east-midlands-ambulance-service-investigates-data-breach-following-cybersecurity-incident/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "UN Refugee Agency says 660,000 impacted by data breach",
-      "url": "https://databreaches.net/2026/12/07/un-refugee-agency-says-660000-impacted-by-data-breach/"
+      "source": "BleepingComputer",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "DoorDash data breach leaks over 273M customers’ addresses",
-      "url": "https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/"
+      "source": "BleepingComputer",
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
     }
   ]
 }

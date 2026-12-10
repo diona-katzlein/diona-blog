@@ -1,10 +1,40 @@
 {
-  "generated": "2026-12-09 18:14 WITA",
+  "generated": "2026-12-10 06:24 WITA",
   "items": [
+    {
+      "id": "CVE-2026-147482",
+      "published": "2026-12-09T07:22:20.633",
+      "lastModified": "2026-12-09T07:22:20.873",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A security vulnerability has been detected in ABUS Secvest up to 3.01.31. Affected is an unknown function of the component Integrated Web Server. The manipulation leads to stack-based buffer overflow. The attack may be initiated remotely. The exploit has been disclosed publicly and may be used. Upgrading to version 3.01.32 is able to address this issue. You should upgrade the affected component.",
+      "references": [
+        "https://turingpoint.de/en/advisories/tp-2026-129/",
+        "https://vuldb.com/cve/CVE-2026-147482",
+        "https://vuldb.com/submit/1097904",
+        "https://vuldb.com/vuln/452364",
+        "https://vuldb.com/vuln/452364/cti"
+      ],
+      "cve_id": "CVE-2026-147482"
+    },
+    {
+      "id": "CVE-2026-118044",
+      "published": "2026-12-09T07:19:12.947",
+      "lastModified": "2026-12-09T20:22:09.910",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
+      "description": "The Black-Desk WordPress plugin before 1.10.14 does not perform capability or nonce checks on a request handler and does not validate the database identifiers it receives before using them in schema-altering SQL statements, allowing unauthenticated attackers to delete columns from and rename arbitrary database tables, including WordPress core tables, resulting in data loss and site unavailability.",
+      "references": [
+        "https://wpscan.com/vulnerability/566360c0-665a-477f-a86e-3a5795e09fda/"
+      ],
+      "cve_id": "CVE-2026-118044"
+    },
     {
       "id": "CVE-2026-130526",
       "published": "2026-12-08T19:17:52.967",
-      "lastModified": "2026-12-08T22:19:25.807",
+      "lastModified": "2026-12-09T20:23:35.150",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -17,7 +47,7 @@
     {
       "id": "CVE-2026-85283",
       "published": "2026-12-08T17:17:43.103",
-      "lastModified": "2026-12-08T17:17:43.103",
+      "lastModified": "2026-12-09T20:30:48.603",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -33,7 +63,7 @@
     {
       "id": "CVE-2026-85282",
       "published": "2026-12-08T17:17:42.923",
-      "lastModified": "2026-12-08T17:17:42.923",
+      "lastModified": "2026-12-09T20:30:48.423",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -49,7 +79,7 @@
     {
       "id": "CVE-2026-126124",
       "published": "2026-12-08T16:17:56.407",
-      "lastModified": "2026-12-08T16:17:56.407",
+      "lastModified": "2026-12-09T16:16:43.017",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -62,13 +92,14 @@
     {
       "id": "CVE-2026-120164",
       "published": "2026-12-08T07:17:38.337",
-      "lastModified": "2026-12-08T17:19:55.913",
+      "lastModified": "2026-12-09T07:19:17.470",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
       "description": "SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that should otherwise require authentication. Successful exploitation could allow the attacker to read sensitive backend data and modify records, resulting in a high impact on confidentiality and integrity. There is no impact on availability.",
       "references": [
-        "https://github.com/kyma-project/api-gateway/security/advisories/GHSA-5gqh-vj87-4rjhhttps://me.sap.com/notes/380693",
+        "https://github.com/kyma-project/api-gateway/security/advisories/GHSA-5gqh-vj87-4rjh",
+        "https://me.sap.com/notes/380693",
         "https://url.sap/sapsecuritypatchday"
       ],
       "cve_id": "CVE-2026-120164"
@@ -145,7 +176,7 @@
     {
       "id": "CVE-2026-120171",
       "published": "2026-12-08T02:18:38.223",
-      "lastModified": "2026-12-08T17:18:50.077",
+      "lastModified": "2026-12-09T20:22:58.277",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -356,14 +387,15 @@
     {
       "id": "CVE-2026-145650",
       "published": "2026-12-06T01:18:27.100",
-      "lastModified": "2026-12-08T16:11:08.753",
+      "lastModified": "2026-12-09T22:17:51.773",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
       "description": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string. When enable-global-virtual-store is enabled, fresh or resolving installs build slot paths from the unvalidated version, letting attackers overwrite files such as git hooks for code execution.",
       "references": [
         "https://github.com/pnpm/pnpm/security/advisories/GHSA-jg5c-8mvg-5wph",
-        "https://www.vulncheck.com/advisories/pnpm-from-12.0.0-before-12.10.0-path-traversal-via-global-virtual-store-version"
+        "https://www.vulncheck.com/advisories/pnpm-from-12.0.0-before-12.10.0-path-traversal-via-global-virtual-store-version",
+        "https://github.com/pnpm/pnpm/security/advisories/GHSA-jg5c-8mvg-5wph"
       ],
       "cve_id": "CVE-2026-145650"
     },
@@ -387,7 +419,7 @@
     {
       "id": "CVE-2026-144990",
       "published": "2026-12-05T16:18:28.053",
-      "lastModified": "2026-12-05T16:18:28.267",
+      "lastModified": "2026-12-09T22:17:49.423",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -451,7 +483,7 @@
     {
       "id": "CVE-2026-133300",
       "published": "2026-12-04T00:19:11.157",
-      "lastModified": "2026-12-08T21:20:52.790",
+      "lastModified": "2026-12-09T21:26:37.040",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -754,40 +786,6 @@
         "https://github.com/ComputerUseAgent/AutoCua/releases/tag/v0.2.0"
       ],
       "cve_id": "CVE-2026-138286"
-    },
-    {
-      "id": "CVE-2026-138280",
-      "published": "2026-11-29T15:16:58.200",
-      "lastModified": "2026-11-30T18:18:51.517",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability was found in Tenda FH1201 1.2.0.19(946). Affected by this vulnerability is the function authSecurityHandler of the file /login.asp. The manipulation results in improper authentication. The attack may be launched remotely. The exploit has been made public and could be used.",
-      "references": [
-        "https://github.com/dujiaode/FH1201_CVE/tree/main/01-auth-bypass-login-asp",
-        "https://vuldb.com/cve/CVE-2026-138280",
-        "https://vuldb.com/submit/1074567",
-        "https://vuldb.com/vuln/445105",
-        "https://vuldb.com/vuln/445105/cti"
-      ],
-      "cve_id": "CVE-2026-138280"
-    },
-    {
-      "id": "CVE-2026-138279",
-      "published": "2026-11-29T15:16:58.010",
-      "lastModified": "2026-11-30T21:17:27.543",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability has been found in D-Link DIR-X1860Z 1.0.7.260821.161908. Affected is an unknown function of the file /www/cgi-bin/telnet. The manipulation of the argument x leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used.",
-      "references": [
-        "https://github.com/jiangnandiyishenqin/D-link-DIR-X1860Z",
-        "https://vuldb.com/cve/CVE-2026-138279",
-        "https://vuldb.com/submit/1074426",
-        "https://vuldb.com/vuln/445104",
-        "https://vuldb.com/vuln/445104/cti"
-      ],
-      "cve_id": "CVE-2026-138279"
     }
   ]
 }
