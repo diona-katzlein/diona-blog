@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10 17:59:33 WITA",
+  "generated": "2026-12-11 05:59:33 WITA",
   "total": 1044,
   "items": [
     {
@@ -181,6 +181,16 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine",
+      "url": "https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
+      "url": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "Kansas attorney general settles data breach lawsuit with Baker University for $50,000",
       "url": "https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/"
     },
@@ -190,9 +200,9 @@
       "url": "https://databreaches.net/2026/12/09/how-do-attackers-get-in-what-20000-public-breaches-say-about-initial-access/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
-      "url": "https://databreaches.net/2026/12/08/fr-suspected-ransomware-attack-forces-paris-clinic-to-cancel-nearly-150-operations/"
+      "source": "BleepingComputer",
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
     },
     {
       "source": "BleepingComputer",
@@ -203,11 +213,6 @@
       "source": "BleepingComputer",
       "title": "Bare metal host Latitude.sh breach led to customer server hacks",
       "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
     }
   ]
 }
