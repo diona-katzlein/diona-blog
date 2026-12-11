@@ -1,5 +1,5 @@
 ---
-title: "Data Breach Terbaru 2026-12-11: DoorDash (2026) dan 25 Breach Terkini / Latest Data Breaches"
+title: "Data Breach Terbaru 2026-12-11: BreachForums (breached.st) dan 25 Breach Terkini / Latest Data Breaches"
 description: "Ringkasan data breach terbaru dari katalog Have I Been Pwned per 2026-12-11 dalam Bahasa Indonesia: jumlah akun terdampak, jenis data yang bocor, breach terkait Indonesia, dan berita breach — lengkap dengan credit sumber."
 author: "Isekai ID"
 date: "2026-12-11"
@@ -11,12 +11,13 @@ slug: "data-breach-terbaru-2026-12-11"
 
 # Data Breach Terbaru — 2026-12-11 / Latest Data Breaches
 
-**Bahasa Indonesia:** Katalog yang terpantau saat ini berisi **1.044 breach** (di luar spam list), **10 di antaranya terkait Indonesia**. Tabel berikut adalah breach terbaru yang masuk katalog, diterjemahkan jenis datanya ke Bahasa Indonesia. Angka dan fakta berasal dari sumber tercantum — halaman ini adalah ringkasan/olahan, bukan salinan artikel sumber.
+**Bahasa Indonesia:** Katalog yang terpantau saat ini berisi **1.045 breach** (di luar spam list), **10 di antaranya terkait Indonesia**. Tabel berikut adalah breach terbaru yang masuk katalog, diterjemahkan jenis datanya ke Bahasa Indonesia. Angka dan fakta berasal dari sumber tercantum — halaman ini adalah ringkasan/olahan, bukan salinan artikel sumber.
 
 **English summary:** Latest entries added to the Have I Been Pwned catalog, with affected-account counts and data classes translated into Indonesian. All facts are credited to the sources below; this page is a summary, not a copy of source articles.
 
 | Masuk Katalog | Breach | Domain | Akun Terdampak | Jenis Data yang Bocor (ID) | Data Classes (EN, original) |
 |---|---|---|---:|---|---|
+| 2026-12-10 | BreachForums (breached.st) | breached.st | 330.428 | Display names, Alamat email, Nama pengguna | Display names, Email addresses, Usernames |
 | 2026-12-07 | DoorDash (2026) | doordash.com | 273.905.108 | Alamat email, Nama, Nomor telepon, Alamat fisik | Email addresses, Names, Phone numbers, Physical addresses |
 | 2026-12-02 | LifeStance | lifestance.com | 1.683.676 | Appointments, Customer feedback, Alamat email, Health insurance information, +5 jenis lain | Appointments, Customer feedback, Email addresses, Health insurance information, +5 jenis lain |
 | 2026-12-02 | BreachForums (2026) | bf.st | 711.462 | Alamat email, Forum posts, Kata sandi, Private messages, +1 jenis lain | Email addresses, Forum posts, Passwords, Private messages, +1 jenis lain |
@@ -41,7 +42,6 @@ slug: "data-breach-terbaru-2026-12-11"
 | 2026-09-30 | Medela | medela.com | 423.947 | Alamat email, Employers, Job titles, Nama, +4 jenis lain | Email addresses, Employers, Job titles, Names, +4 jenis lain |
 | 2026-09-22 | LimeLeads | limeleads.com | 17.838.396 | Alamat email, Employers, Lokasi geografis, Job titles, +1 jenis lain | Email addresses, Employers, Geographic locations, Job titles, +1 jenis lain |
 | 2026-09-21 | Burger King Russia | burgerkingrus.ru | 3.155.792 | Tanggal lahir, Alamat email, Jenis kelamin, Lokasi geografis, +2 jenis lain | Dates of birth, Email addresses, Genders, Geographic locations, +2 jenis lain |
-| 2026-09-13 | Chess.com (2026) | chess.com | 4.653.212 | Alamat email, Lokasi geografis, Nama, Nama pengguna | Email addresses, Geographic locations, Names, Usernames |
 
 ## Breach Terkait Indonesia / Indonesia-related Breaches
 
@@ -64,9 +64,9 @@ Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs pene
 - **DataBreaches.net** — [At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says](https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/)
 - **DataBreaches.net** — [Kansas attorney general settles data breach lawsuit with Baker University for $50,000](https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/)
 - **DataBreaches.net** — [How Do Attackers Get In? What 20,000+ Public Breaches Say About Initial Access](https://databreaches.net/2026/12/09/how-do-attackers-get-in-what-20000-public-breaches-say-about-initial-access/)
+- **BleepingComputer** — [Hackers reportedly breach US Cyber Command, target Pentagon](https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/)
+- **BleepingComputer** — [Exposed ransomware server reveals 238 compromised FortiGate firewalls](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/)
 - **BleepingComputer** — [ShinyHunters FBI breach exposed sensitive data of at least 100,000 people](https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/)
-- **BleepingComputer** — [HashiCorp confirms Terraform cloud breach, suspends services](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/)
-- **BleepingComputer** — [Bare metal host Latitude.sh breach led to customer server hacks](https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/)
 
 ## Sumber & Credit / Sources & Credit
 
