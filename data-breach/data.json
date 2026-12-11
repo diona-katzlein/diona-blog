@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11 17:59:30 WITA",
+  "generated": "2026-12-12 05:59:31 WITA",
   "total": 1045,
   "items": [
     {
@@ -181,6 +181,21 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "Delta Airlines Data Breach: Examining the Data Tranche; What We Know So Far",
+      "url": "https://databreaches.net/2026/12/11/delta-airlines-data-breach-examining-the-data-tranche-what-we-know-so-far/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+      "url": "https://databreaches.net/2026/12/11/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "SinCity Hosting experienced a data breach. Did its customers ever read the fine print?",
+      "url": "https://databreaches.net/2026/12/11/sincity-hosting-experienced-a-data-breach-did-its-customers-ever-read-the-fine-print/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine",
       "url": "https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/"
     },
@@ -195,9 +210,19 @@
       "url": "https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "How Do Attackers Get In? What 20,000+ Public Breaches Say About Initial Access",
-      "url": "https://databreaches.net/2026/12/09/how-do-attackers-get-in-what-20000-public-breaches-say-about-initial-access/"
+      "source": "BleepingComputer",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
     },
     {
       "source": "BleepingComputer",
@@ -208,11 +233,6 @@
       "source": "BleepingComputer",
       "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
       "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
     }
   ]
 }

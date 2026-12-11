@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11 18:14 WITA",
+  "generated": "2026-12-12 06:24 WITA",
   "items": [
     {
       "id": "CVE-2026-149309",
@@ -21,7 +21,7 @@
     {
       "id": "CVE-2026-149308",
       "published": "2026-12-10T16:17:41.287",
-      "lastModified": "2026-12-10T16:17:41.553",
+      "lastModified": "2026-12-11T15:19:38.370",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
