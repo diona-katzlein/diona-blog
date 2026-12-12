@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12 05:59:31 WITA",
+  "generated": "2026-12-12 17:59:29 WITA",
   "total": 1045,
   "items": [
     {
@@ -181,6 +181,11 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "Data breach impacts 500k customers – Ryanair",
+      "url": "https://databreaches.net/2026/12/11/data-breach-impacts-500k-customers-ryanair/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "Delta Airlines Data Breach: Examining the Data Tranche; What We Know So Far",
       "url": "https://databreaches.net/2026/12/11/delta-airlines-data-breach-examining-the-data-tranche-what-we-know-so-far/"
     },
@@ -191,7 +196,7 @@
     },
     {
       "source": "DataBreaches.net",
-      "title": "SinCity Hosting experienced a data breach. Did its customers ever read the fine print?",
+      "title": "SinCity Hosting experienced a data breach. Did its customers ever read the fine print?  (1)",
       "url": "https://databreaches.net/2026/12/11/sincity-hosting-experienced-a-data-breach-did-its-customers-ever-read-the-fine-print/"
     },
     {
@@ -203,11 +208,6 @@
       "source": "DataBreaches.net",
       "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
       "url": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "Kansas attorney general settles data breach lawsuit with Baker University for $50,000",
-      "url": "https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/"
     },
     {
       "source": "BleepingComputer",
