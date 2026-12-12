@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-12 17:59:29 WITA",
-  "total": 1045,
+  "generated": "2026-12-13 05:59:35 WITA",
+  "total": 1046,
   "items": [
+    {
+      "name": "Fnatic",
+      "title": "Fnatic",
+      "domain": "fnatic.com",
+      "added_date": "2026-12-12",
+      "pwn_count": 269727
+    },
     {
       "name": "BreachForumsBreachedSt",
       "title": "BreachForums (breached.st)",
@@ -169,16 +176,14 @@
       "domain": "limeleads.com",
       "added_date": "2026-09-22",
       "pwn_count": 17838396
-    },
-    {
-      "name": "BurgerKingRussia",
-      "title": "Burger King Russia",
-      "domain": "burgerkingrus.ru",
-      "added_date": "2026-09-21",
-      "pwn_count": 3155792
     }
   ],
   "news": [
+    {
+      "source": "DataBreaches.net",
+      "title": "Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain",
+      "url": "https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/"
+    },
     {
       "source": "DataBreaches.net",
       "title": "Data breach impacts 500k customers – Ryanair",
@@ -205,9 +210,9 @@
       "url": "https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
-      "url": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/"
+      "source": "BleepingComputer",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
     },
     {
       "source": "BleepingComputer",
