@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13 05:59:35 WITA",
+  "generated": "2026-12-13 17:59:46 WITA",
   "total": 1046,
   "items": [
     {
@@ -181,6 +181,11 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "EVE Online data breach exposes players’ real-world identities",
+      "url": "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain",
       "url": "https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/"
     },
@@ -203,11 +208,6 @@
       "source": "DataBreaches.net",
       "title": "SinCity Hosting experienced a data breach. Did its customers ever read the fine print?  (1)",
       "url": "https://databreaches.net/2026/12/11/sincity-hosting-experienced-a-data-breach-did-its-customers-ever-read-the-fine-print/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine",
-      "url": "https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/"
     },
     {
       "source": "BleepingComputer",

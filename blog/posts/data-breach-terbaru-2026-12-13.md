@@ -60,12 +60,12 @@ slug: "data-breach-terbaru-2026-12-13"
 
 Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs penerbit.
 
+- **DataBreaches.net** — [EVE Online data breach exposes players’ real-world identities](https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/)
 - **DataBreaches.net** — [Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain](https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/)
 - **DataBreaches.net** — [Data breach impacts 500k customers – Ryanair](https://databreaches.net/2026/12/11/data-breach-impacts-500k-customers-ryanair/)
 - **DataBreaches.net** — [Delta Airlines Data Breach: Examining the Data Tranche; What We Know So Far](https://databreaches.net/2026/12/11/delta-airlines-data-breach-examining-the-data-tranche-what-we-know-so-far/)
 - **DataBreaches.net** — [Government immigration systems around the world exposed millions of people’s passports and travel data](https://databreaches.net/2026/12/11/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/)
 - **DataBreaches.net** — [SinCity Hosting experienced a data breach. Did its customers ever read the fine print?  (1)](https://databreaches.net/2026/12/11/sincity-hosting-experienced-a-data-breach-did-its-customers-ever-read-the-fine-print/)
-- **DataBreaches.net** — [German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine](https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/)
 - **BleepingComputer** — [EVE Online data breach exposes players' real-world identities](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)
 - **BleepingComputer** — [Ryanair data breach at payment provider impacts 500,000 passengers](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)
 - **BleepingComputer** — [Police seize Chaos ransomware sites, confirm link to BlackSuit](https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/)
