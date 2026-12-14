@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13 17:59:46 WITA",
+  "generated": "2026-12-14 05:59:38 WITA",
   "total": 1046,
   "items": [
     {
@@ -200,16 +200,6 @@
       "url": "https://databreaches.net/2026/12/11/delta-airlines-data-breach-examining-the-data-tranche-what-we-know-so-far/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
-      "url": "https://databreaches.net/2026/12/11/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "SinCity Hosting experienced a data breach. Did its customers ever read the fine print?  (1)",
-      "url": "https://databreaches.net/2026/12/11/sincity-hosting-experienced-a-data-breach-did-its-customers-ever-read-the-fine-print/"
-    },
-    {
       "source": "BleepingComputer",
       "title": "EVE Online data breach exposes players' real-world identities",
       "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
@@ -233,11 +223,6 @@
       "source": "BleepingComputer",
       "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
     }
   ]
 }
