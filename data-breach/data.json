@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14 05:59:38 WITA",
+  "generated": "2026-12-14 17:59:31 WITA",
   "total": 1046,
   "items": [
     {
@@ -218,11 +218,6 @@
       "source": "BleepingComputer",
       "title": "GitHub says hackers breached 4,300 internal repos in May incident",
       "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
     }
   ]
 }
