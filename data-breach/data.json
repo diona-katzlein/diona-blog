@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14 17:59:31 WITA",
+  "generated": "2026-12-15 05:59:32 WITA",
   "total": 1046,
   "items": [
     {
@@ -181,6 +181,26 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "Microsoft’s NemesIIS nightmare deepens as ransomware crews pile on",
+      "url": "https://databreaches.net/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-on/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "International Operation Dystopia hits moonservice, ransomware group Akira’s hosting provider",
+      "url": "https://databreaches.net/2026/12/14/international-operation-dystopia-hits-moonservice-ransomware-group-akiras-hosting-provider/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "Avant breach exposes identity data on nearly 11 million people",
+      "url": "https://databreaches.net/2026/12/14/avant-breach-exposes-identity-data-on-nearly-11-million-people/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "SinCity Hosting breach update: Unsubstantiated claims and a disputed accusation",
+      "url": "https://databreaches.net/2026/12/14/sincity-hosting-breach-update-unsubstantiated-claims-and-a-disputed-accusation/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "EVE Online data breach exposes players’ real-world identities",
       "url": "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/"
     },
@@ -190,14 +210,19 @@
       "url": "https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "Data breach impacts 500k customers – Ryanair",
-      "url": "https://databreaches.net/2026/12/11/data-breach-impacts-500k-customers-ryanair/"
+      "source": "BleepingComputer",
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "Delta Airlines Data Breach: Examining the Data Tranche; What We Know So Far",
-      "url": "https://databreaches.net/2026/12/11/delta-airlines-data-breach-examining-the-data-tranche-what-we-know-so-far/"
+      "source": "BleepingComputer",
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
     },
     {
       "source": "BleepingComputer",
@@ -208,16 +233,6 @@
       "source": "BleepingComputer",
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
       "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
     }
   ]
 }
