@@ -60,17 +60,16 @@ slug: "data-breach-terbaru-2026-12-15"
 
 Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs penerbit.
 
+- **DataBreaches.net** — [FTC Rescinds Policy Statement On Breaches Suffered By Health Apps](https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/)
+- **DataBreaches.net** — [Barnes & Noble warns customers of data breach](https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/)
 - **DataBreaches.net** — [Microsoft’s NemesIIS nightmare deepens as ransomware crews pile on](https://databreaches.net/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-on/)
 - **DataBreaches.net** — [International Operation Dystopia hits moonservice, ransomware group Akira’s hosting provider](https://databreaches.net/2026/12/14/international-operation-dystopia-hits-moonservice-ransomware-group-akiras-hosting-provider/)
 - **DataBreaches.net** — [Avant breach exposes identity data on nearly 11 million people](https://databreaches.net/2026/12/14/avant-breach-exposes-identity-data-on-nearly-11-million-people/)
 - **DataBreaches.net** — [SinCity Hosting breach update: Unsubstantiated claims and a disputed accusation](https://databreaches.net/2026/12/14/sincity-hosting-breach-update-unsubstantiated-claims-and-a-disputed-accusation/)
-- **DataBreaches.net** — [EVE Online data breach exposes players’ real-world identities](https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/)
-- **DataBreaches.net** — [Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain](https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/)
+- **BleepingComputer** — [Barnes & Noble discloses data breach exposing customer info](https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/)
 - **BleepingComputer** — [Official Windows Mailbird installer compromised to push malware](https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/)
 - **BleepingComputer** — [Akira ransomware disrupted in global takedown of 300 servers, domains](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/)
 - **BleepingComputer** — [Deloitte discloses data breach affecting employee payroll info](https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/)
-- **BleepingComputer** — [EVE Online data breach exposes players' real-world identities](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)
-- **BleepingComputer** — [Ryanair data breach at payment provider impacts 500,000 passengers](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)
 
 ## Sumber & Credit / Sources & Credit
 

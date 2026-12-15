@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15 05:59:32 WITA",
+  "generated": "2026-12-15 17:59:31 WITA",
   "total": 1046,
   "items": [
     {
@@ -181,6 +181,16 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "FTC Rescinds Policy Statement On Breaches Suffered By Health Apps",
+      "url": "https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "Barnes & Noble warns customers of data breach",
+      "url": "https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "Microsoft’s NemesIIS nightmare deepens as ransomware crews pile on",
       "url": "https://databreaches.net/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-on/"
     },
@@ -200,14 +210,9 @@
       "url": "https://databreaches.net/2026/12/14/sincity-hosting-breach-update-unsubstantiated-claims-and-a-disputed-accusation/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "EVE Online data breach exposes players’ real-world identities",
-      "url": "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain",
-      "url": "https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/"
+      "source": "BleepingComputer",
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
     },
     {
       "source": "BleepingComputer",
@@ -223,16 +228,6 @@
       "source": "BleepingComputer",
       "title": "Deloitte discloses data breach affecting employee payroll info",
       "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
     }
   ]
 }
