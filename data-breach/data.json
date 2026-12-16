@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16 17:59:32 WITA",
+  "generated": "2026-12-17 06:00:39 WITA",
   "total": 1046,
   "items": [
     {
@@ -181,23 +181,38 @@
   "news": [
     {
       "source": "DataBreaches.net",
-      "title": "Insurance giants MetLife and Mutual of Omaha reveal breaches",
-      "url": "https://databreaches.net/2026/12/15/insurance-giants-metlife-and-mutual-of-omaha-reveal-breaches/"
+      "title": "Almost 150,000 hit in latest data leak through VodafoneZiggo’s vendor",
+      "url": "https://databreaches.net/2026/12/16/almost-150000-hit-in-latest-data-leak-through-vodafoneziggos-vendor/"
     },
     {
       "source": "DataBreaches.net",
-      "title": "Cyberattack on Spanish payment platform may have exposed data from 500,000 bank cards",
-      "url": "https://databreaches.net/2026/12/15/cyberattack-on-spanish-payment-platform-may-have-exposed-data-from-500000-bank-cards/"
+      "title": "JPN: Outgoing Park24 Chief Apologizes for Times Car Data Breach",
+      "url": "https://databreaches.net/2026/12/16/jpn-outgoing-park24-chief-apologizes-for-times-car-data-breach/"
     },
     {
       "source": "DataBreaches.net",
-      "title": "FTC Rescinds Policy Statement On Breaches Suffered By Health Apps",
-      "url": "https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/"
+      "title": "UK: The Range, Homebase and Wilko warn customer data breached in cyber attack",
+      "url": "https://databreaches.net/2026/12/16/uk-the-range-homebase-and-wilko-warn-customer-data-breached-in-cyber-attack/"
     },
     {
       "source": "DataBreaches.net",
-      "title": "Barnes & Noble warns customers of data breach",
-      "url": "https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/"
+      "title": "Hong Kong Proposes 48-Hour Mandatory Data Breach Reporting, Fines up to $8M",
+      "url": "https://databreaches.net/2026/12/16/hong-kong-proposes-48-hour-mandatory-data-breach-reporting-fines-up-to-8m/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "Japanese cybersecurity giant Trend Micro breached through NemesIIS vulnerability",
+      "url": "https://databreaches.net/2026/12/16/japanese-cybersecurity-giant-trend-micro-breached-through-nemesiis-vulnerability/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
     },
     {
       "source": "BleepingComputer",
@@ -213,21 +228,6 @@
       "source": "BleepingComputer",
       "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Trend Micro discloses data breach after NemesIIS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Barnes & Noble discloses data breach exposing customer info",
-      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
     }
   ]
 }
