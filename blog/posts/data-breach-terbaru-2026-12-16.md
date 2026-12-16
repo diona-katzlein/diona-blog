@@ -64,11 +64,12 @@ Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs pene
 - **DataBreaches.net** — [Cyberattack on Spanish payment platform may have exposed data from 500,000 bank cards](https://databreaches.net/2026/12/15/cyberattack-on-spanish-payment-platform-may-have-exposed-data-from-500000-bank-cards/)
 - **DataBreaches.net** — [FTC Rescinds Policy Statement On Breaches Suffered By Health Apps](https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/)
 - **DataBreaches.net** — [Barnes & Noble warns customers of data breach](https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/)
+- **BleepingComputer** — [CISA: Ransomware gangs now exploiting VMware auth bypass flaw](https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/)
+- **BleepingComputer** — [Insurance giant MetLife discloses breach of groups benefits portals](https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/)
 - **BleepingComputer** — [Hackers breach Redsys payment gateway, 500,000 credit cards exposed](https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/)
 - **BleepingComputer** — [Trend Micro discloses data breach after NemesIIS attacks](https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/)
 - **BleepingComputer** — [Barnes & Noble discloses data breach exposing customer info](https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/)
 - **BleepingComputer** — [Official Windows Mailbird installer compromised to push malware](https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/)
-- **BleepingComputer** — [Akira ransomware disrupted in global takedown of 300 servers, domains](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/)
 
 ## Sumber & Credit / Sources & Credit
 

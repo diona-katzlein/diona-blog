@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16 05:59:40 WITA",
+  "generated": "2026-12-16 17:59:32 WITA",
   "total": 1046,
   "items": [
     {
@@ -201,6 +201,16 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
     },
@@ -218,11 +228,6 @@
       "source": "BleepingComputer",
       "title": "Official Windows Mailbird installer compromised to push malware",
       "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
     }
   ]
 }
