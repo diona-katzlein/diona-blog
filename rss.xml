@@ -6,7 +6,7 @@
   <atom:link href="https://baca.readme.id/rss.xml" rel="self" type="application/rss+xml" />
   <description>Blog keamanan siber Indonesia: CVE terbaru, KEV CISA, data breach, tutorial IT — diperbarui dua kali sehari.</description>
   <language>id-ID</language>
-  <lastBuildDate>Thu, 17 Dec 2026 04:27:43 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 08:27:54 GMT</lastBuildDate>
   <ttl>720</ttl>
 
   <item>
@@ -25,6 +25,15 @@
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <category>Data Breach</category>
     <description>Ringkasan data breach terbaru dari katalog Have I Been Pwned per 2026-12-17 dalam Bahasa Indonesia: jumlah akun terdampak, jenis data yang bocor, breach terkait Indonesia, dan berita breach — lengkap dengan credit sumber.</description>
+  </item>
+
+  <item>
+    <title>Cara Agar Sandbox Instabox Tidak Pause Saat Idle, Pakai Cloudflare Worker Cron</title>
+    <link>https://baca.readme.id/blog/instabox-tidak-idle-pause-cloudflare-worker-cron.html</link>
+    <guid>https://baca.readme.id/blog/instabox-tidak-idle-pause-cloudflare-worker-cron.html</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Tutorial</category>
+    <description>Sandbox Instabox pause otomatis setelah idle 30 menit. Panduan memakai activity lease resmi Instabox yang diperpanjang Cloudflare Worker Cron tiap 10 menit, lengkap dengan kode dan batas free plan.</description>
   </item>
 
   <item>

@@ -38,6 +38,26 @@
     "readingTime": "7 min read"
   },
   {
+    "title": "Cara Agar Sandbox Instabox Tidak Pause Saat Idle, Pakai Cloudflare Worker Cron",
+    "slug": "instabox-tidak-idle-pause-cloudflare-worker-cron",
+    "file": "instabox-tidak-idle-pause-cloudflare-worker-cron.md",
+    "date": "2026-12-17",
+    "category": "Tutorial",
+    "tags": [
+      "instabox",
+      "cloudflare-workers",
+      "cron",
+      "sandbox",
+      "heartbeat",
+      "tutorial"
+    ],
+    "excerpt": "Sandbox Instabox pause otomatis setelah idle 30 menit. Panduan memakai activity lease resmi Instabox yang diperpanjang Cloudflare Worker Cron tiap 10 menit, lengkap dengan kode dan batas free plan.",
+    "description": "Sandbox Instabox pause otomatis setelah idle 30 menit. Panduan memakai activity lease resmi Instabox yang diperpanjang Cloudflare Worker Cron tiap 10 menit, lengkap dengan kode dan batas free plan.",
+    "image": "/assets/images/cpanel-vulnerability.jpg",
+    "author": "Isekai ID",
+    "readingTime": "5 min read"
+  },
+  {
     "title": "KEV Terbaru 2026-12-17: Kerentanan yang Terbukti Dieksploitasi Aktif / Latest Known Exploited Vulnerabilities",
     "slug": "kev-terbaru-2026-12-17",
     "file": "kev-terbaru-2026-12-17.md",
