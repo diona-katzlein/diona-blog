@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17 11:59:34 WITA",
+  "generated": "2026-12-17 18:23:38 WITA",
   "total": 1046,
   "items": [
     {
@@ -228,11 +228,6 @@
       "source": "BleepingComputer",
       "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
     }
   ]
 }
