@@ -6,7 +6,7 @@
   <atom:link href="https://baca.readme.id/rss.xml" rel="self" type="application/rss+xml" />
   <description>Blog keamanan siber Indonesia: CVE terbaru, KEV CISA, data breach, tutorial IT — diperbarui dua kali sehari.</description>
   <language>id-ID</language>
-  <lastBuildDate>Thu, 17 Dec 2026 08:28:29 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 09:13:40 GMT</lastBuildDate>
   <ttl>720</ttl>
 
   <item>
@@ -43,6 +43,15 @@
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <category>KEV</category>
     <description>Daftar KEV terbaru dari katalog CISA per 2026-12-17: kerentanan yang sudah dipakai penyerang di dunia nyata, lengkap vendor, produk, tenggat CISA, dan ringkasan Bahasa Indonesia.</description>
+  </item>
+
+  <item>
+    <title>Menghubungkan Beberapa Akun AI Agent Lewat Bastion Bridge: Antrean Tugas, Mode AUTO Terbatas, dan Batas Persetujuan</title>
+    <link>https://baca.readme.id/blog/multi-agent-ai-bastion-bridge-antrean-tugas.html</link>
+    <guid>https://baca.readme.id/blog/multi-agent-ai-bastion-bridge-antrean-tugas.html</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Tutorial</category>
+    <description>Cara membagi tugas ke beberapa akun AI agent lewat antrean file di bastion host: klaim atomik, mode AUTO terbatas, persetujuan per tugas, paket pengetahuan bersama, dan verifikasi hasil sebelum dilaporkan.</description>
   </item>
 
   <item>

@@ -77,6 +77,26 @@
     "readingTime": "5 min read"
   },
   {
+    "title": "Menghubungkan Beberapa Akun AI Agent Lewat Bastion Bridge: Antrean Tugas, Mode AUTO Terbatas, dan Batas Persetujuan",
+    "slug": "multi-agent-ai-bastion-bridge-antrean-tugas",
+    "file": "multi-agent-ai-bastion-bridge-antrean-tugas.md",
+    "date": "2026-12-17",
+    "category": "Tutorial",
+    "tags": [
+      "ai-agent",
+      "multi-agent",
+      "bastion",
+      "otomasi",
+      "arsitektur",
+      "tutorial"
+    ],
+    "excerpt": "Cara membagi tugas ke beberapa akun AI agent lewat antrean file di bastion host: klaim atomik, mode AUTO terbatas, persetujuan per tugas, paket pengetahuan bersama, dan verifikasi hasil sebelum dilaporkan.",
+    "description": "Cara membagi tugas ke beberapa akun AI agent lewat antrean file di bastion host: klaim atomik, mode AUTO terbatas, persetujuan per tugas, paket pengetahuan bersama, dan verifikasi hasil sebelum dilaporkan.",
+    "image": "/assets/images/cpanel-vulnerability.jpg",
+    "author": "Isekai ID",
+    "readingTime": "7 min read"
+  },
+  {
     "title": "CVE Terbaru 2026-12-16: 50 Kerentanan Kritis CVSS ≥ 9.0 / Latest Critical CVEs",
     "slug": "cve-terbaru-2026-12-16",
     "file": "cve-terbaru-2026-12-16.md",
