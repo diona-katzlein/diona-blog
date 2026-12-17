@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17 18:23:38 WITA",
+  "generated": "2026-12-18 06:23:38 WITA",
   "total": 1046,
   "items": [
     {
@@ -181,6 +181,21 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "KR: Wonju disability center hit by ransomware",
+      "url": "https://databreaches.net/2026/12/17/kr-wonju-disability-center-hit-by-ransomware/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "Alberta government hit by cyberattack, personal data accessed: minister",
+      "url": "https://databreaches.net/2026/12/17/alberta-government-hit-by-cyberattack-personal-data-accessed-minister/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "UK: Alconbury and Brampton Surgeries statement after data breach",
+      "url": "https://databreaches.net/2026/12/17/uk-alconbury-and-brampton-surgeries-statement-after-data-breach/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "Exclusive: Two small school districts hacked and leaked; access allegedly linked to credentials found on infostealer logs",
       "url": "https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/"
     },
@@ -190,24 +205,19 @@
       "url": "https://databreaches.net/2026/12/16/almost-150000-hit-in-latest-data-leak-through-vodafoneziggos-vendor/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "JPN: Outgoing Park24 Chief Apologizes for Times Car Data Breach",
-      "url": "https://databreaches.net/2026/12/16/jpn-outgoing-park24-chief-apologizes-for-times-car-data-breach/"
+      "source": "BleepingComputer",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "UK: The Range, Homebase and Wilko warn customer data breached in cyber attack",
-      "url": "https://databreaches.net/2026/12/16/uk-the-range-homebase-and-wilko-warn-customer-data-breached-in-cyber-attack/"
+      "source": "BleepingComputer",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "Hong Kong Proposes 48-Hour Mandatory Data Breach Reporting, Fines up to $8M",
-      "url": "https://databreaches.net/2026/12/16/hong-kong-proposes-48-hour-mandatory-data-breach-reporting-fines-up-to-8m/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "Japanese cybersecurity giant Trend Micro breached through NemesIIS vulnerability",
-      "url": "https://databreaches.net/2026/12/16/japanese-cybersecurity-giant-trend-micro-breached-through-nemesiis-vulnerability/"
+      "source": "BleepingComputer",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
     },
     {
       "source": "BleepingComputer",
@@ -218,16 +228,6 @@
       "source": "BleepingComputer",
       "title": "Hostelworld data breach exposes guest bookings, contact details",
       "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
     }
   ]
 }

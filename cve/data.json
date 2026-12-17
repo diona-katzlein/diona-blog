@@ -1,10 +1,53 @@
 {
-  "generated": "2026-12-17 18:23 WITA",
+  "generated": "2026-12-18 06:15 WITA",
   "items": [
+    {
+      "id": "CVE-2026-154860",
+      "published": "2026-12-17T15:26:08.953",
+      "lastModified": "2026-12-17T15:26:09.207",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The manipulation results in use of hard-coded cryptographic key\r . The attack may be performed from remote. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "references": [
+        "https://gist.github.com/king1998hw/0c2b3d92bd7ee889190b920ea0a69a38",
+        "https://vuldb.com/cve/CVE-2026-154860",
+        "https://vuldb.com/submit/1097239",
+        "https://vuldb.com/vuln/460279",
+        "https://vuldb.com/vuln/460279/cti"
+      ],
+      "cve_id": "CVE-2026-154860"
+    },
+    {
+      "id": "CVE-2026-150577",
+      "published": "2026-12-17T15:24:28.700",
+      "lastModified": "2026-12-17T17:12:20.267",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "description": "Apache Traffic Server treats a request with two Transfer-Encoding: chunked field lines as bodyless, so the body is parsed as further requests on the same connection.\n\n\n\nThis issue affects Apache Traffic Server: from 9.2.15 through 9.2.16, from 10.1.4 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+      "references": [
+        "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3"
+      ],
+      "cve_id": "CVE-2026-150577"
+    },
+    {
+      "id": "CVE-2026-150543",
+      "published": "2026-12-17T15:24:25.717",
+      "lastModified": "2026-12-17T17:12:20.267",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "description": "Apache Traffic Server skips IP-based remap ACL rules, allowing access to protected resources, when proxy.config.acl.subjects selects PLUGIN and no plugin has set a verified client address.\n\n\n\nThis issue affects Apache Traffic Server: from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 10.2.2, which fix the issue.",
+      "references": [
+        "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3"
+      ],
+      "cve_id": "CVE-2026-150543"
+    },
     {
       "id": "CVE-2026-154160",
       "published": "2026-12-16T23:17:49.007",
-      "lastModified": "2026-12-16T23:17:49.233",
+      "lastModified": "2026-12-17T17:20:32.717",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -21,7 +64,7 @@
     {
       "id": "CVE-2026-131524",
       "published": "2026-12-16T17:17:53.093",
-      "lastModified": "2026-12-16T21:21:24.260",
+      "lastModified": "2026-12-17T15:22:34.477",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -35,7 +78,7 @@
     {
       "id": "CVE-2026-153406",
       "published": "2026-12-16T15:18:04.607",
-      "lastModified": "2026-12-16T15:18:04.833",
+      "lastModified": "2026-12-17T18:18:30.913",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -186,7 +229,7 @@
     {
       "id": "CVE-2025-33021",
       "published": "2026-12-15T15:17:48.533",
-      "lastModified": "2026-12-15T15:17:48.533",
+      "lastModified": "2026-12-17T21:33:43.507",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -416,7 +459,7 @@
     {
       "id": "CVE-2026-151104",
       "published": "2026-12-14T11:19:37.933",
-      "lastModified": "2026-12-14T11:19:38.303",
+      "lastModified": "2026-12-17T16:18:35.247",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -751,57 +794,6 @@
         "https://url.sap/sapsecuritypatchday"
       ],
       "cve_id": "CVE-2026-120171"
-    },
-    {
-      "id": "CVE-2026-97388",
-      "published": "2026-12-07T18:18:06.230",
-      "lastModified": "2026-12-07T19:17:47.433",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
-      "description": "The Syliud PayPal Plugin is the Sylius Core Team’s plugin for the PayPal Commerce Platform. Prior to 1.7.9 and 2.0.11, the unauthenticated refund webhook POST /paypal-webhook/api/, route sylius_paypal_webhook_refund_order, accepts a resource URL from resource.links[rel=\"up\"].href without verifying that the request originated from PayPal. The server fetches that URL with the merchant PayPal OAuth access token in the Authorization header, allowing an attacker-controlled server to capture the token and causing server-side request forgery. An attacker can use the token to perform PayPal API action",
-      "references": [
-        "https://github.com/Sylius/PayPalPlugin/commit/25e4989e7ad2360a0aa534f80ac93e6555d933b5",
-        "https://github.com/Sylius/PayPalPlugin/commit/d27f6b6b11b64b358bf8123817fcb666d781dfd2",
-        "https://github.com/Sylius/PayPalPlugin/pull/666",
-        "https://github.com/Sylius/PayPalPlugin/pull/670",
-        "https://github.com/Sylius/PayPalPlugin/releases/tag/v1.7.9"
-      ],
-      "cve_id": "CVE-2026-97388"
-    },
-    {
-      "id": "CVE-2026-145894",
-      "published": "2026-12-07T15:22:42.330",
-      "lastModified": "2026-12-07T17:18:04.297",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A flaw has been found in D-Link DCS-6501LH 3.03.02. This issue affects the function GetContentlen of the file aoni_ipc of the component mydlink StreamProxy. Executing a manipulation can lead to stack-based buffer overflow. The attack can be executed remotely. The exploit has been published and may be used.",
-      "references": [
-        "https://github.com/Zimo-666/D-Link-DCS-6501LH-cves/tree/main/05-streamproxy-content-length-header-overflow",
-        "https://vuldb.com/cve/CVE-2026-145894",
-        "https://vuldb.com/submit/1096287",
-        "https://vuldb.com/vuln/450917",
-        "https://vuldb.com/vuln/450917/cti"
-      ],
-      "cve_id": "CVE-2026-145894"
-    },
-    {
-      "id": "CVE-2026-145893",
-      "published": "2026-12-07T15:22:42.057",
-      "lastModified": "2026-12-10T04:17:25.887",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability was detected in D-Link DCS-6501LH 3.03.02. This vulnerability affects the function ExecuteOneAccept of the file aoni_ipc of the component mydlink StreamProxy. Performing a manipulation of the argument Content-Length results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit is now public and may be used.",
-      "references": [
-        "https://github.com/Zimo-666/D-Link-DCS-6501LH-cves/tree/main/04-streamproxy-content-length-body-overflow",
-        "https://vuldb.com/cve/CVE-2026-145893",
-        "https://vuldb.com/submit/1096286",
-        "https://vuldb.com/vuln/450916",
-        "https://vuldb.com/vuln/450916/cti"
-      ],
-      "cve_id": "CVE-2026-145893"
     }
   ]
 }
