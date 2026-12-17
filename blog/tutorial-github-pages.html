@@ -33,6 +33,7 @@
 
   <!-- Canonical URL (Dynamic fallback) -->
   <link id="canonicalLink" rel="canonical" href="https://baca.readme.id/blog/tutorial-github-pages.html" />
+  <link rel="alternate" type="text/plain" title="llms.txt" href="../llms.txt" />
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="../assets/css/style.css?v=1.0.4" />
@@ -44,31 +45,74 @@
   <!-- JSON-LD Structured Data Container (Injected via article.js) -->
   <script id="structuredData" type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "headline": "Tutorial Deploy ke GitHub Pages",
-  "description": "Panduan lengkap mendeploy blog statis berbasis Markdown ke layanan hosting gratis GitHub Pages dengan GitHub Actions.",
-  "image": "https://baca.readme.id/assets/images/github.jpg",
-  "datePublished": "2026-06-15",
-  "dateModified": "2026-06-15",
-  "inLanguage": "id-ID",
-  "articleSection": "Tutorial",
-  "keywords": "github, deployment, static-site",
-  "author": {
-    "@type": "Person",
-    "name": "Diona Katzlein"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Isekai ID",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg"
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://baca.readme.id/blog/tutorial-github-pages.html#article",
+      "headline": "Tutorial Deploy ke GitHub Pages",
+      "description": "Panduan lengkap mendeploy blog statis berbasis Markdown ke layanan hosting gratis GitHub Pages dengan GitHub Actions.",
+      "image": "https://baca.readme.id/assets/images/github.jpg",
+      "datePublished": "2026-06-15",
+      "dateModified": "2026-06-15",
+      "inLanguage": "id-ID",
+      "articleSection": "Tutorial",
+      "keywords": "github, deployment, static-site",
+      "wordCount": 344,
+      "author": {
+        "@type": "Person",
+        "name": "Diona Katzlein",
+        "url": "https://baca.readme.id/tentang/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Isekai ID",
+        "url": "https://baca.readme.id/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg"
+        },
+        "sameAs": [
+          "https://www.instagram.com/alyathetwins",
+          "https://www.instagram.com/olyathetwins",
+          "https://github.com/diona-katzlein/diona-blog"
+        ]
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://baca.readme.id/blog/tutorial-github-pages.html"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#articleTitle",
+          "#articleMeta"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://baca.readme.id/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://baca.readme.id/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Tutorial Deploy ke GitHub Pages",
+          "item": "https://baca.readme.id/blog/tutorial-github-pages.html"
+        }
+      ]
     }
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://baca.readme.id/blog/tutorial-github-pages.html"
-  }
+  ]
 }</script>
 </head>
 <body>

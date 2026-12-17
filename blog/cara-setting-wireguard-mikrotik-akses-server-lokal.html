@@ -33,6 +33,7 @@
 
   <!-- Canonical URL (Dynamic fallback) -->
   <link id="canonicalLink" rel="canonical" href="https://baca.readme.id/blog/cara-setting-wireguard-mikrotik-akses-server-lokal.html" />
+  <link rel="alternate" type="text/plain" title="llms.txt" href="../llms.txt" />
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="../assets/css/style.css?v=1.0.4" />
@@ -44,31 +45,116 @@
   <!-- JSON-LD Structured Data Container (Injected via article.js) -->
   <script id="structuredData" type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "headline": "Cara Setting WireGuard di MikroTik untuk Akses Server Lokal dari Mana Saja",
-  "description": "Panduan WireGuard di MikroTik RouterOS v7: buat interface, tukar kunci peer, atur firewall, dan akses server lokal dari HP atau laptop di mana saja dengan aman.",
-  "image": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg",
-  "datePublished": "2026-11-15",
-  "dateModified": "2026-11-15",
-  "inLanguage": "id-ID",
-  "articleSection": "Tutorial",
-  "keywords": "mikrotik, wireguard, vpn, routeros, jaringan",
-  "author": {
-    "@type": "Person",
-    "name": "Duscha Olya Arta Anas"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Isekai ID",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg"
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://baca.readme.id/blog/cara-setting-wireguard-mikrotik-akses-server-lokal.html#article",
+      "headline": "Cara Setting WireGuard di MikroTik untuk Akses Server Lokal dari Mana Saja",
+      "description": "Panduan WireGuard di MikroTik RouterOS v7: buat interface, tukar kunci peer, atur firewall, dan akses server lokal dari HP atau laptop di mana saja dengan aman.",
+      "image": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg",
+      "datePublished": "2026-11-15",
+      "dateModified": "2026-11-15",
+      "inLanguage": "id-ID",
+      "articleSection": "Tutorial",
+      "keywords": "mikrotik, wireguard, vpn, routeros, jaringan",
+      "wordCount": 779,
+      "author": {
+        "@type": "Person",
+        "name": "Duscha Olya Arta Anas",
+        "url": "https://baca.readme.id/tentang/",
+        "sameAs": [
+          "https://www.instagram.com/olyathetwins"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Isekai ID",
+        "url": "https://baca.readme.id/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg"
+        },
+        "sameAs": [
+          "https://www.instagram.com/alyathetwins",
+          "https://www.instagram.com/olyathetwins",
+          "https://github.com/diona-katzlein/diona-blog"
+        ]
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://baca.readme.id/blog/cara-setting-wireguard-mikrotik-akses-server-lokal.html"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#articleTitle",
+          "#articleMeta"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://baca.readme.id/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://baca.readme.id/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cara Setting WireGuard di MikroTik untuk Akses Server Lokal dari Mana Saja",
+          "item": "https://baca.readme.id/blog/cara-setting-wireguard-mikrotik-akses-server-lokal.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://baca.readme.id/blog/cara-setting-wireguard-mikrotik-akses-server-lokal.html#faq",
+      "inLanguage": "id-ID",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa itu WireGuard dan kenapa dipakai di MikroTik?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WireGuard adalah protokol VPN modern yang ringan dan cepat, didukung RouterOS v7. Dengan WireGuard, Anda bisa mengakses server dan perangkat lokal dari mana saja seolah berada di jaringan kantor atau rumah."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Port berapa yang dipakai WireGuard di MikroTik?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Secara bawaan UDP 51820, tetapi bisa diganti. Port tersebut harus dibuka di firewall MikroTik (chain input) agar klien dari internet bisa terhubung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah WireGuard aman untuk akses server lokal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aman bila kunci privat tiap peer dijaga dan hanya peer terdaftar yang diizinkan. Batasi juga alamat yang boleh diakses peer lewat allowed-address agar tidak membuka seluruh jaringan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa beda WireGuard dengan VPN lama seperti PPTP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PPTP sudah usang dan enkripsinya lemah. WireGuard memakai kriptografi modern, koneksinya lebih cepat, dan konfigurasinya jauh lebih sederhana."
+          }
+        }
+      ]
     }
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://baca.readme.id/blog/cara-setting-wireguard-mikrotik-akses-server-lokal.html"
-  }
+  ]
 }</script>
 </head>
 <body>

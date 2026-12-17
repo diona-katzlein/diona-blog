@@ -33,6 +33,7 @@
 
   <!-- Canonical URL (Dynamic fallback) -->
   <link id="canonicalLink" rel="canonical" href="https://baca.readme.id/blog/have-i-been-pwned-apakah-aman.html" />
+  <link rel="alternate" type="text/plain" title="llms.txt" href="../llms.txt" />
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="../assets/css/style.css?v=1.0.4" />
@@ -44,31 +45,113 @@
   <!-- JSON-LD Structured Data Container (Injected via article.js) -->
   <script id="structuredData" type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "headline": "Have I Been Pwned Apakah Aman? Ini Penjelasan Lengkapnya",
-  "description": "Have I Been Pwned apakah aman? Ya — layanan cek kebocoran data ini sah dan tepercaya, dipakai Mozilla hingga perusahaan keamanan. Ini penjelasan lengkapnya.",
-  "image": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg",
-  "datePublished": "2026-12-05",
-  "dateModified": "2026-12-05",
-  "inLanguage": "id-ID",
-  "articleSection": "Tutorial",
-  "keywords": "have-i-been-pwned, hibp, data-breach, keamanan, tutorial",
-  "author": {
-    "@type": "Person",
-    "name": "Isekai ID"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Isekai ID",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg"
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://baca.readme.id/blog/have-i-been-pwned-apakah-aman.html#article",
+      "headline": "Have I Been Pwned Apakah Aman? Ini Penjelasan Lengkapnya",
+      "description": "Have I Been Pwned apakah aman? Ya — layanan cek kebocoran data ini sah dan tepercaya, dipakai Mozilla hingga perusahaan keamanan. Ini penjelasan lengkapnya.",
+      "image": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "inLanguage": "id-ID",
+      "articleSection": "Tutorial",
+      "keywords": "have-i-been-pwned, hibp, data-breach, keamanan, tutorial",
+      "wordCount": 552,
+      "author": {
+        "@type": "Person",
+        "name": "Isekai ID",
+        "url": "https://baca.readme.id/tentang/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Isekai ID",
+        "url": "https://baca.readme.id/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg"
+        },
+        "sameAs": [
+          "https://www.instagram.com/alyathetwins",
+          "https://www.instagram.com/olyathetwins",
+          "https://github.com/diona-katzlein/diona-blog"
+        ]
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://baca.readme.id/blog/have-i-been-pwned-apakah-aman.html"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#articleTitle",
+          "#articleMeta"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://baca.readme.id/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://baca.readme.id/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Have I Been Pwned Apakah Aman? Ini Penjelasan Lengkapnya",
+          "item": "https://baca.readme.id/blog/have-i-been-pwned-apakah-aman.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://baca.readme.id/blog/have-i-been-pwned-apakah-aman.html#faq",
+      "inLanguage": "id-ID",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah Have I Been Pwned aman dipakai?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya. Have I Been Pwned adalah layanan sah yang dikelola Troy Hunt, pakar keamanan asal Australia, dan datanya dipakai Mozilla Firefox Monitor serta banyak perusahaan keamanan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah alamat email saya disimpan saat dicek di HIBP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Menurut operatornya, alamat email yang dicari tidak disimpan. Pencarian hanya mencocokkan email Anda dengan katalog breach yang sudah ada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara kerja cek password bocor di HIBP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fitur Pwned Passwords memakai k-anonymity: hanya awalan hash kata sandi yang dikirim, bukan kata sandinya. Jadi kata sandi Anda tidak pernah meninggalkan perangkat secara utuh."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa batasan Have I Been Pwned?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HIBP hanya memuat breach yang sudah diketahui dan terverifikasi. Hasil bersih bukan jaminan email tidak pernah bocor, jadi tetap pakai kata sandi unik dan 2FA."
+          }
+        }
+      ]
     }
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://baca.readme.id/blog/have-i-been-pwned-apakah-aman.html"
-  }
+  ]
 }</script>
 </head>
 <body>

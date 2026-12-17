@@ -5,6 +5,93 @@
 ---
 
 ---
+title: "Cara Cek Apakah Email Kamu Bocor di Data Breach (Have I Been Pwned)"
+description: "Panduan cek email bocor di Have I Been Pwned: apa arti hasilnya, data apa saja yang bocor, dan 4 langkah yang harus dilakukan setelah email ketahuan bocor."
+author: "Isekai ID"
+date: "2026-11-15"
+category: "Tutorial"
+tags: ["data-breach", "have-i-been-pwned", "hibp", "password", "keamanan"]
+slug: "cara-cek-email-bocor-data-breach-have-i-been-pwned"
+faq:
+  - q: "Bagaimana cara mengecek apakah email saya bocor?"
+    a: "Buka haveibeenpwned.com, masukkan alamat email, dan klik pwned?. Bila email muncul di breach, situs menampilkan layanan apa saja yang bocor beserta jenis datanya."
+  - q: "Apa yang harus dilakukan bila email ketahuan bocor?"
+    a: "Segera ganti kata sandi layanan yang bocor dan layanan lain yang memakai kata sandi sama, aktifkan verifikasi dua langkah (2FA), dan waspadai phishing yang mengatasnamakan layanan tersebut."
+  - q: "Apakah Have I Been Pwned gratis?"
+    a: "Ya, pengecekan email di Have I Been Pwned gratis. Ada juga fitur notifikasi gratis agar Anda diberi tahu bila email muncul di breach baru."
+  - q: "Kenapa kebocoran email berbahaya?"
+    a: "Email dan kata sandi bocor dipakai untuk credential stuffing, yaitu mencoba login ke banyak layanan lain. Satu kebocoran bisa membuka akun lain bila kata sandinya dipakai ulang."
+---
+
+# Cara Cek Apakah Email Kamu Bocor di Data Breach (Have I Been Pwned)
+
+Setiap tahun, miliaran alamat email bocor dari layanan yang diretas — media sosial, toko online, forum, sampai layanan pemerintah. Yang bocor bukan cuma alamat email: sering kali ikut serta password (biasanya dalam bentuk hash), nomor HP, tanggal lahir, bahkan alamat rumah. Data itu kemudian diperjualbelikan dan dipakai untuk penipuan, termasuk percobaan login ke akun Anda yang lain.
+
+Kabar baiknya, mengecek apakah email Anda termasuk yang bocor itu gratis dan hanya butuh satu menit, lewat layanan **Have I Been Pwned (HIBP)** di [haveibeenpwned.com](https://haveibeenpwned.com).
+
+## Langkah 1: Cek Email Anda
+
+1. Buka [haveibeenpwned.com](https://haveibeenpwned.com).
+2. Masukkan alamat email Anda di kolom yang tersedia, klik **pwned?**.
+3. Hasilnya ada dua kemungkinan: **"Good news — no pwnage found!"** (email Anda tidak ditemukan di breach yang tercatat) atau **"Oh no — pwned!"** beserta daftar breach-nya.
+
+**Penting:** HIBP hanya meminta alamat email — **jangan pernah memasukkan password Anda** di situs pengecekan apa pun. Situs yang meminta password untuk "mengecek kebocoran" justru patut dicurigai.
+
+## Langkah 2: Baca Hasilnya dengan Benar
+
+Kalau email Anda ketahuan bocor, tiap breach menampilkan:
+
+- **Nama layanan dan tanggal breach** — misal, breach sebuah forum pada 2023.
+- **Data classes** — jenis data yang bocor: alamat email, password hash, nomor HP, tanggal lahir, dan lain-lain.
+- **Deskripsi singkat** — bagaimana breach itu terjadi.
+
+Yang paling penting diperhatikan adalah apakah **password** termasuk data yang bocor. Kalau ya, anggap password itu sudah diketahui publik — meskipun dalam bentuk hash, hash yang lemah bisa dipecahkan dengan cepat.
+
+Satu hal yang sering disalahpahami: hasil "tidak ditemukan" bukan jaminan email Anda 100% aman — hanya berarti tidak ada di katalog HIBP saat ini. Breach baru terus bermunculan; di kolom [Data Breach](/data-breach/) blog ini kami merangkum breach terbaru dua kali sehari.
+
+## Langkah 3: Kalau Bocor, Lakukan 4 Hal Ini
+
+**1. Ganti password di layanan yang bocor — segera.** Jangan menunda. Kalau password yang sama Anda pakai di tempat lain, ganti semuanya. Inilah alasan kenapa satu password untuk semua akun sangat berbahaya: satu breach membobol banyak akun sekaligus.
+
+**2. Aktifkan autentikasi dua faktor (2FA/MFA)** di layanan yang bocor dan di email utama Anda. Dengan 2FA, password yang bocor saja tidak cukup untuk masuk — penyerang masih butuh kode dari HP Anda. Pakai aplikasi authenticator, bukan SMS, bila tersedia.
+
+**3. Pakai password manager.** Password yang kuat adalah yang panjang, acak, dan berbeda untuk tiap layanan — sesuatu yang mustahil dihafal manusia. Password manager mengingatnya untuk Anda; Anda cukup mengingat satu master password yang kuat.
+
+**4. Waspada penipuan yang memanfaatkan data bocor.** Penyerang memakai data breach untuk membuat email phishing yang meyakinkan — mereka tahu nama Anda, layanan yang Anda pakai, bahkan sebagian password lama Anda. Kalau ada email yang meminta Anda klik tautan atau kirim uang dengan dalih "akun Anda bocor", jangan klik — buka layanan itu langsung dari aplikasi atau alamat resminya.
+
+## Langkah 4: Pantau Terus
+
+HIBP menyediakan **Notify Me** — masukkan email Anda sekali, dan Anda akan diberi tahu bila email itu muncul di breach baru di masa depan. Ini gratis dan jauh lebih baik daripada mengecek manual setiap bulan.
+
+Untuk gambaran yang lebih luas tentang kebocoran data yang sedang terjadi, pantau juga kolom [Data Breach Terbaru](/data-breach/) di blog ini — kami merangkum breach dari katalog HIBP dan berita keamanan, diterjemahkan ke Bahasa Indonesia dengan credit ke sumbernya.
+
+## Kenapa Ini Penting
+
+Data breach bukan masalah "nanti saja". Password yang bocor hari ini bisa dipakai untuk membobol akun Anda minggu depan, dan data pribadi yang bocor bisa dipakai untuk penipuan bertahun-tahun kemudian. Satu menit untuk mengecek, dan beberapa menit untuk mengganti password, jauh lebih murah daripada memulihkan akun yang sudah diambil alih.
+
+Baca juga: [Kenalan dengan Info Stealer, Virus Pencuri Data](/blog/kenalan-info-stealer-virus-pencuri-data.html) — malware yang mencuri password langsung dari perangkat Anda adalah sumber kebocoran lain yang tidak terdeteksi HIBP.
+
+## Pertanyaan Umum (FAQ)
+
+### Bagaimana cara mengecek apakah email saya bocor?
+
+Buka haveibeenpwned.com, masukkan alamat email, dan klik pwned?. Bila email muncul di breach, situs menampilkan layanan apa saja yang bocor beserta jenis datanya.
+
+### Apa yang harus dilakukan bila email ketahuan bocor?
+
+Segera ganti kata sandi layanan yang bocor dan layanan lain yang memakai kata sandi sama, aktifkan verifikasi dua langkah (2FA), dan waspadai phishing yang mengatasnamakan layanan tersebut.
+
+### Apakah Have I Been Pwned gratis?
+
+Ya, pengecekan email di Have I Been Pwned gratis. Ada juga fitur notifikasi gratis agar Anda diberi tahu bila email muncul di breach baru.
+
+### Kenapa kebocoran email berbahaya?
+
+Email dan kata sandi bocor dipakai untuk credential stuffing, yaitu mencoba login ke banyak layanan lain. Satu kebocoran bisa membuka akun lain bila kata sandinya dipakai ulang.
+
+---
+
+---
 title: "Cara Hardening SSH di Server Linux: Nonaktifkan Login Password, Pakai Kunci Ed25519"
 description: "Panduan hardening SSH di Debian/Ubuntu: login pakai kunci Ed25519, matikan password authentication, batasi user, dan pasang Fail2ban agar brute force langsung diblokir."
 author: "Duscha Olya Arta Anas"
@@ -12,6 +99,15 @@ date: "2026-11-15"
 category: "Tutorial"
 tags: ["ssh", "hardening", "linux", "ed25519", "fail2ban", "server"]
 slug: "cara-hardening-ssh-server-linux-kunci-ed25519"
+faq:
+  - q: "Apakah aman menonaktifkan login password SSH?"
+    a: "Aman dan justru dianjurkan, asalkan login kunci Ed25519 sudah teruji berhasil di sesi terpisah sebelum password authentication dimatikan. Dengan begitu brute force password tidak lagi punya pintu masuk."
+  - q: "Apa itu kunci Ed25519 dan kenapa dipilih?"
+    a: "Ed25519 adalah algoritma kunci publik modern yang cepat, ringkas, dan kuat. Dibanding RSA lama, kuncinya jauh lebih pendek tetapi keamanannya setara atau lebih baik, sehingga jadi pilihan utama untuk SSH saat ini."
+  - q: "Apakah mengganti port SSH perlu dilakukan?"
+    a: "Opsional. Pindah port mengurangi noise log dari bot pemindai, tetapi bukan pengaman utama. Pengaman sebenarnya adalah login kunci, membatasi user, Fail2ban, dan firewall."
+  - q: "Apa fungsi Fail2ban untuk SSH?"
+    a: "Fail2ban memantau log login gagal dan otomatis memblokir alamat IP penyerang untuk sementara. Kombinasi login kunci dan Fail2ban membuat brute force SSH praktis tidak berguna."
 ---
 
 # Cara Hardening SSH di Server Linux: Nonaktifkan Login Password, Pakai Kunci Ed25519
@@ -133,6 +229,24 @@ SSH yang sudah di-hardening bukan berarti boleh dilupakan — periksa log seseka
 
 Baca juga: [Kenalan dengan Info Stealer, Virus Pencuri Data](/blog/kenalan-info-stealer-virus-pencuri-data.html) — pencurian kredensial adalah alasan lain kenapa password saja tidak pernah cukup.
 
+## Pertanyaan Umum (FAQ)
+
+### Apakah aman menonaktifkan login password SSH?
+
+Aman dan justru dianjurkan, asalkan login kunci Ed25519 sudah teruji berhasil di sesi terpisah sebelum password authentication dimatikan. Dengan begitu brute force password tidak lagi punya pintu masuk.
+
+### Apa itu kunci Ed25519 dan kenapa dipilih?
+
+Ed25519 adalah algoritma kunci publik modern yang cepat, ringkas, dan kuat. Dibanding RSA lama, kuncinya jauh lebih pendek tetapi keamanannya setara atau lebih baik, sehingga jadi pilihan utama untuk SSH saat ini.
+
+### Apakah mengganti port SSH perlu dilakukan?
+
+Opsional. Pindah port mengurangi noise log dari bot pemindai, tetapi bukan pengaman utama. Pengaman sebenarnya adalah login kunci, membatasi user, Fail2ban, dan firewall.
+
+### Apa fungsi Fail2ban untuk SSH?
+
+Fail2ban memantau log login gagal dan otomatis memblokir alamat IP penyerang untuk sementara. Kombinasi login kunci dan Fail2ban membuat brute force SSH praktis tidak berguna.
+
 ---
 
 ---
@@ -143,6 +257,15 @@ date: "2026-11-15"
 category: "Tutorial"
 tags: ["mikrotik", "wireguard", "vpn", "routeros", "jaringan"]
 slug: "cara-setting-wireguard-mikrotik-akses-server-lokal"
+faq:
+  - q: "Apa itu WireGuard dan kenapa dipakai di MikroTik?"
+    a: "WireGuard adalah protokol VPN modern yang ringan dan cepat, didukung RouterOS v7. Dengan WireGuard, Anda bisa mengakses server dan perangkat lokal dari mana saja seolah berada di jaringan kantor atau rumah."
+  - q: "Port berapa yang dipakai WireGuard di MikroTik?"
+    a: "Secara bawaan UDP 51820, tetapi bisa diganti. Port tersebut harus dibuka di firewall MikroTik (chain input) agar klien dari internet bisa terhubung."
+  - q: "Apakah WireGuard aman untuk akses server lokal?"
+    a: "Aman bila kunci privat tiap peer dijaga dan hanya peer terdaftar yang diizinkan. Batasi juga alamat yang boleh diakses peer lewat allowed-address agar tidak membuka seluruh jaringan."
+  - q: "Apa beda WireGuard dengan VPN lama seperti PPTP?"
+    a: "PPTP sudah usang dan enkripsinya lemah. WireGuard memakai kriptografi modern, koneksinya lebih cepat, dan konfigurasinya jauh lebih sederhana."
 ---
 
 # Cara Setting WireGuard di MikroTik untuk Akses Server Lokal dari Mana Saja
@@ -244,6 +367,24 @@ Kalau handshake tidak pernah terjadi, periksa tiga hal: port UDP 13231 sudah ter
 
 Dengan WireGuard, server lokal Anda tetap lokal — tidak ada port layanan yang menghadap internet — tapi tetap bisa dijangkau dari mana saja, seaman berada di ruangan yang sama. Kombinasikan dengan [hardening SSH](/blog/cara-hardening-ssh-server-linux-kunci-ed25519.html) di servernya, dan akses jarak jauh Anda sudah berlapis dua.
 
+## Pertanyaan Umum (FAQ)
+
+### Apa itu WireGuard dan kenapa dipakai di MikroTik?
+
+WireGuard adalah protokol VPN modern yang ringan dan cepat, didukung RouterOS v7. Dengan WireGuard, Anda bisa mengakses server dan perangkat lokal dari mana saja seolah berada di jaringan kantor atau rumah.
+
+### Port berapa yang dipakai WireGuard di MikroTik?
+
+Secara bawaan UDP 51820, tetapi bisa diganti. Port tersebut harus dibuka di firewall MikroTik (chain input) agar klien dari internet bisa terhubung.
+
+### Apakah WireGuard aman untuk akses server lokal?
+
+Aman bila kunci privat tiap peer dijaga dan hanya peer terdaftar yang diizinkan. Batasi juga alamat yang boleh diakses peer lewat allowed-address agar tidak membuka seluruh jaringan.
+
+### Apa beda WireGuard dengan VPN lama seperti PPTP?
+
+PPTP sudah usang dan enkripsinya lemah. WireGuard memakai kriptografi modern, koneksinya lebih cepat, dan konfigurasinya jauh lebih sederhana.
+
 ---
 
 ---
@@ -254,6 +395,15 @@ date: "2026-11-15"
 category: "Tata Kelola"
 tags: ["iso-27001", "risk-assessment", "soa", "isms", "tata-kelola", "kepatuhan"]
 slug: "iso-27001-untuk-pemula-risk-assessment-dan-soa"
+faq:
+  - q: "Apa itu ISO/IEC 27001?"
+    a: "ISO/IEC 27001 adalah standar internasional Sistem Manajemen Keamanan Informasi (SMKI/ISMS). Versi 2022 mengatur bagaimana organisasi menilai risiko keamanan informasi dan memilih kontrol pengamanannya secara terstruktur."
+  - q: "Apa itu Statement of Applicability (SoA)?"
+    a: "SoA adalah dokumen yang menyatakan kontrol Annex A mana saja yang diterapkan organisasi dan alasannya, termasuk kontrol yang tidak diterapkan beserta justifikasinya. SoA adalah dokumen wajib dalam sertifikasi ISO/IEC 27001."
+  - q: "Bagaimana cara menilai risiko keamanan informasi?"
+    a: "Inventarisasi aset informasi, identifikasi ancaman dan kerentanannya, lalu nilai likelihood dan impact-nya dengan matriks 5x5. Hasilnya menentukan prioritas penanganan risiko."
+  - q: "Apa saja opsi risk treatment?"
+    a: "Empat opsi: mitigate (kurangi dengan kontrol), accept (terima risikonya), transfer (alihkan, misalnya ke asuransi atau pihak ketiga), dan avoid (hindari aktivitas penyebab risiko)."
 ---
 
 # ISO/IEC 27001 untuk Pemula: Cara Menyusun Risk Assessment dan Statement of Applicability
@@ -335,6 +485,24 @@ Mulailah dari yang kecil: satu unit kerja, satu daftar aset, sepuluh risiko tera
 
 Baca juga: [Mengenal Spear Phishing dan Cara Menghindarinya](/blog/mengenal-spear-phishing-cara-menghindari.html) — phishing adalah ancaman yang hampir selalu muncul di baris teratas risk assessment mana pun.
 
+## Pertanyaan Umum (FAQ)
+
+### Apa itu ISO/IEC 27001?
+
+ISO/IEC 27001 adalah standar internasional Sistem Manajemen Keamanan Informasi (SMKI/ISMS). Versi 2022 mengatur bagaimana organisasi menilai risiko keamanan informasi dan memilih kontrol pengamanannya secara terstruktur.
+
+### Apa itu Statement of Applicability (SoA)?
+
+SoA adalah dokumen yang menyatakan kontrol Annex A mana saja yang diterapkan organisasi dan alasannya, termasuk kontrol yang tidak diterapkan beserta justifikasinya. SoA adalah dokumen wajib dalam sertifikasi ISO/IEC 27001.
+
+### Bagaimana cara menilai risiko keamanan informasi?
+
+Inventarisasi aset informasi, identifikasi ancaman dan kerentanannya, lalu nilai likelihood dan impact-nya dengan matriks 5x5. Hasilnya menentukan prioritas penanganan risiko.
+
+### Apa saja opsi risk treatment?
+
+Empat opsi: mitigate (kurangi dengan kontrol), accept (terima risikonya), transfer (alihkan, misalnya ke asuransi atau pihak ketiga), dan avoid (hindari aktivitas penyebab risiko).
+
 ---
 
 ---
@@ -345,6 +513,15 @@ date: "2026-11-15"
 category: "Tutorial"
 tags: ["excel", "power-query", "data", "tutorial", "office"]
 slug: "power-query-excel-membersihkan-data-berantakan"
+faq:
+  - q: "Apa itu Power Query di Excel?"
+    a: "Power Query adalah fitur Excel untuk mengambil dan membersihkan data secara berulang tanpa rumus. Sekali langkah pembersihan disusun, data baru tinggal di-refresh dan hasilnya langsung rapi."
+  - q: "Bagaimana cara membersihkan data berantakan di Excel tanpa rumus?"
+    a: "Masukkan data ke Power Query, lalu gunakan menu transform: Trim untuk spasi berlebih, ubah tipe data untuk tanggal, seragamkan format nomor HP, dan Remove Duplicates untuk data ganda. Terakhir muat hasilnya ke sheet."
+  - q: "Kapan memakai Power Query dan kapan rumus biasa?"
+    a: "Power Query cocok untuk pembersihan data yang berulang dan bervolume besar. Rumus biasa lebih cocok untuk hitungan sekali jalan di dalam tabel yang sudah rapi."
+  - q: "Apakah langkah Power Query harus diulang setiap ada data baru?"
+    a: "Tidak. Langkah pembersihan tersimpan sebagai query; saat data sumber berubah, cukup klik Refresh dan seluruh langkah dijalankan ulang otomatis."
 ---
 
 # Power Query Excel: Membersihkan Data Berantakan Tanpa Rumus Rumit
@@ -406,117 +583,23 @@ Gunakan Power Query untuk **membersihkan dan menggabungkan data** — pekerjaan 
 
 Kalau pekerjaan Anda melibatkan laporan berkala — rekap bulanan, data pasien, atau laporan keuangan — luangkan satu jam mempelajari Power Query. Jam itu akan kembali berkali-kali lipat dalam bentuk sore yang tidak lagi habis untuk bersih-bersih data.
 
----
+## Pertanyaan Umum (FAQ)
 
----
-title: "Cara Cek Apakah Email Kamu Bocor di Data Breach (Have I Been Pwned)"
-description: "Panduan cek email bocor di Have I Been Pwned: apa arti hasilnya, data apa saja yang bocor, dan 4 langkah yang harus dilakukan setelah email ketahuan bocor."
-author: "Isekai ID"
-date: "2026-11-15"
-category: "Tutorial"
-tags: ["data-breach", "have-i-been-pwned", "hibp", "password", "keamanan"]
-slug: "cara-cek-email-bocor-data-breach-have-i-been-pwned"
----
+### Apa itu Power Query di Excel?
 
-# Cara Cek Apakah Email Kamu Bocor di Data Breach (Have I Been Pwned)
+Power Query adalah fitur Excel untuk mengambil dan membersihkan data secara berulang tanpa rumus. Sekali langkah pembersihan disusun, data baru tinggal di-refresh dan hasilnya langsung rapi.
 
-Setiap tahun, miliaran alamat email bocor dari layanan yang diretas — media sosial, toko online, forum, sampai layanan pemerintah. Yang bocor bukan cuma alamat email: sering kali ikut serta password (biasanya dalam bentuk hash), nomor HP, tanggal lahir, bahkan alamat rumah. Data itu kemudian diperjualbelikan dan dipakai untuk penipuan, termasuk percobaan login ke akun Anda yang lain.
+### Bagaimana cara membersihkan data berantakan di Excel tanpa rumus?
 
-Kabar baiknya, mengecek apakah email Anda termasuk yang bocor itu gratis dan hanya butuh satu menit, lewat layanan **Have I Been Pwned (HIBP)** di [haveibeenpwned.com](https://haveibeenpwned.com).
+Masukkan data ke Power Query, lalu gunakan menu transform: Trim untuk spasi berlebih, ubah tipe data untuk tanggal, seragamkan format nomor HP, dan Remove Duplicates untuk data ganda. Terakhir muat hasilnya ke sheet.
 
-## Langkah 1: Cek Email Anda
+### Kapan memakai Power Query dan kapan rumus biasa?
 
-1. Buka [haveibeenpwned.com](https://haveibeenpwned.com).
-2. Masukkan alamat email Anda di kolom yang tersedia, klik **pwned?**.
-3. Hasilnya ada dua kemungkinan: **"Good news — no pwnage found!"** (email Anda tidak ditemukan di breach yang tercatat) atau **"Oh no — pwned!"** beserta daftar breach-nya.
+Power Query cocok untuk pembersihan data yang berulang dan bervolume besar. Rumus biasa lebih cocok untuk hitungan sekali jalan di dalam tabel yang sudah rapi.
 
-**Penting:** HIBP hanya meminta alamat email — **jangan pernah memasukkan password Anda** di situs pengecekan apa pun. Situs yang meminta password untuk "mengecek kebocoran" justru patut dicurigai.
+### Apakah langkah Power Query harus diulang setiap ada data baru?
 
-## Langkah 2: Baca Hasilnya dengan Benar
-
-Kalau email Anda ketahuan bocor, tiap breach menampilkan:
-
-- **Nama layanan dan tanggal breach** — misal, breach sebuah forum pada 2023.
-- **Data classes** — jenis data yang bocor: alamat email, password hash, nomor HP, tanggal lahir, dan lain-lain.
-- **Deskripsi singkat** — bagaimana breach itu terjadi.
-
-Yang paling penting diperhatikan adalah apakah **password** termasuk data yang bocor. Kalau ya, anggap password itu sudah diketahui publik — meskipun dalam bentuk hash, hash yang lemah bisa dipecahkan dengan cepat.
-
-Satu hal yang sering disalahpahami: hasil "tidak ditemukan" bukan jaminan email Anda 100% aman — hanya berarti tidak ada di katalog HIBP saat ini. Breach baru terus bermunculan; di kolom [Data Breach](/data-breach/) blog ini kami merangkum breach terbaru dua kali sehari.
-
-## Langkah 3: Kalau Bocor, Lakukan 4 Hal Ini
-
-**1. Ganti password di layanan yang bocor — segera.** Jangan menunda. Kalau password yang sama Anda pakai di tempat lain, ganti semuanya. Inilah alasan kenapa satu password untuk semua akun sangat berbahaya: satu breach membobol banyak akun sekaligus.
-
-**2. Aktifkan autentikasi dua faktor (2FA/MFA)** di layanan yang bocor dan di email utama Anda. Dengan 2FA, password yang bocor saja tidak cukup untuk masuk — penyerang masih butuh kode dari HP Anda. Pakai aplikasi authenticator, bukan SMS, bila tersedia.
-
-**3. Pakai password manager.** Password yang kuat adalah yang panjang, acak, dan berbeda untuk tiap layanan — sesuatu yang mustahil dihafal manusia. Password manager mengingatnya untuk Anda; Anda cukup mengingat satu master password yang kuat.
-
-**4. Waspada penipuan yang memanfaatkan data bocor.** Penyerang memakai data breach untuk membuat email phishing yang meyakinkan — mereka tahu nama Anda, layanan yang Anda pakai, bahkan sebagian password lama Anda. Kalau ada email yang meminta Anda klik tautan atau kirim uang dengan dalih "akun Anda bocor", jangan klik — buka layanan itu langsung dari aplikasi atau alamat resminya.
-
-## Langkah 4: Pantau Terus
-
-HIBP menyediakan **Notify Me** — masukkan email Anda sekali, dan Anda akan diberi tahu bila email itu muncul di breach baru di masa depan. Ini gratis dan jauh lebih baik daripada mengecek manual setiap bulan.
-
-Untuk gambaran yang lebih luas tentang kebocoran data yang sedang terjadi, pantau juga kolom [Data Breach Terbaru](/data-breach/) di blog ini — kami merangkum breach dari katalog HIBP dan berita keamanan, diterjemahkan ke Bahasa Indonesia dengan credit ke sumbernya.
-
-## Kenapa Ini Penting
-
-Data breach bukan masalah "nanti saja". Password yang bocor hari ini bisa dipakai untuk membobol akun Anda minggu depan, dan data pribadi yang bocor bisa dipakai untuk penipuan bertahun-tahun kemudian. Satu menit untuk mengecek, dan beberapa menit untuk mengganti password, jauh lebih murah daripada memulihkan akun yang sudah diambil alih.
-
-Baca juga: [Kenalan dengan Info Stealer, Virus Pencuri Data](/blog/kenalan-info-stealer-virus-pencuri-data.html) — malware yang mencuri password langsung dari perangkat Anda adalah sumber kebocoran lain yang tidak terdeteksi HIBP.
-
-
----
-
----
-title: "Doktor Ilmu Komputer Pertama UIN Mataram Jadi Amunisi Baru Menuju Standar Mutu Internasional"
-description: "UIN Mataram kini punya Doktor Ilmu Komputer pertama, Dr. Wahyu Ramadhan, tepat saat ACQUIN mengasesmen 30 prodi pada 2–11 Desember 2026. Simak riset AI AR-LRX dan rekam jejaknya."
-author: "Alya Nadzira Arta Anas"
-date: "2026-12-05"
-category: "Berita"
-tags: ["uin-mataram", "acquin", "akreditasi-internasional", "ai", "ar-lrx", "wahyu-ramadhan"]
-slug: "doktor-ilmu-komputer-pertama-uin-mataram-asesmen-acquin-30-prodi"
----
-
-# Doktor Ilmu Komputer Pertama UIN Mataram Jadi Amunisi Baru Menuju Standar Mutu Internasional
-
-**MATARAM** — Ada kabar yang datang di waktu yang paling pas. Di tengah asesmen akreditasi internasional ACQUIN terhadap 30 program studi di UIN Mataram pada 2–11 Desember 2026, kampus tersebut resmi memiliki Doktor Ilmu Komputer pertama: Dr. Ir. Wahyu Ramadhan, S.T., M.Kom., IPM., ASEAN Eng., dosen Teknologi Informasi UIN Mataram.
-
-Wahyu dikukuhkan sebagai Doktor Ilmu Komputer ke-59 dengan predikat cum laude pada Wisuda ke-89 Fakultas Teknologi Cerdas, Universitas Dian Nuswantoro (Udinus) Semarang, 2–3 Desember 2026. Dua hari sebelumnya, 30 November 2026, ia telah menuntaskan Sidang Terbuka Promosi Doktor di Program Studi Doktor Ilmu Komputer Udinus yang terakreditasi unggul.
-
-## Momentum yang dibidik pimpinan kampus
-
-Rektor UIN Mataram, Prof. Dr. TGH. Masnun Tahir, M.Ag., dalam konsolidasi persiapan asesmen menegaskan bahwa akreditasi internasional bukan sekadar penilaian — ini bagian dari transformasi kelembagaan: membangun budaya mutu, memperbaiki tata kelola, memperkuat layanan pendidikan, dan mendongkrak daya saing lulusan. Semua unsur sivitas akademika diminta bergerak bersama.
-
-Untuk memastikan penilaiannya berjalan rapi dan terukur, Rektor membentuk Tim Super PRIMA di bawah koordinasi Lembaga Penjaminan Mutu (LPM). Ketua LPM, Prof. Dr. TGH. Fahrurrozi, mengapresiasi keterlibatan seluruh sivitas akademika sejak pembukaan asesmen dan mengajak semua unsur menjaga kerja sama selama enam asesor internasional dari Jerman, Australia, dan Inggris Raya itu bekerja.
-
-> 📝 **Catatan Alya:** Dalam kerangka penjaminan mutu ala Eropa seperti ACQUIN, tiga hal jadi sorotan utama asesor: kualitas SDM pengajar, produktivitas riset bereputasi global, dan relevansi keilmuan dengan kebutuhan masyarakat. Kehadiran seorang doktor ilmu komputer — dengan publikasi Scopus dan rekam jejak lapangan — menjawab ketiga indikator itu sekaligus. Inilah yang membuat momentum ini lebih dari sekadar seremoni wisuda.
-
-## Riset AI yang menghitung kebutuhan obat
-
-Disertasi Wahyu berjudul "Pengembangan Model Hybrid Residual Adaptif Linear Regression-XGBoost (AR-LRX) untuk Akurasi Prediksi Kebutuhan Obat Farmasi", dibimbing Promotor Prof. Dr. Ir. Edi Noersasongko, M.Kom., bersama Ko-Promotor Dr. Abdul Syukur dan Dr. M. Arief Soeleman, M.Kom.
-
-Sederhananya: model AI AR-LRX memprediksi kebutuhan obat di fasilitas layanan kesehatan dengan lebih presisi — menekan risiko kelebihan stok (overstock) sekaligus kekosongan obat (stockout). Pendekatan ini sejalan dengan agenda efisiensi belanja negara dalam Instruksi Presiden (Inpres) Nomor 1 Tahun 2025.
-
-> ⚡ **Penjelasan Olya:** AR-LRX itu gabungan dua jurus: Linear Regression buat nangkep pola dasar, lalu XGBoost buat ngoreksi sisa error-nya secara adaptif. Hasilnya, prediksi kebutuhan obat jadi lebih akurat. Dan di dunia farmasi, prediksi yang meleset itu artinya obat menumpuk sampai kedaluwarsa atau pasien kehabisan obat. Dua-duanya mahal, dua-duanya berisiko.
-
-Validasi ilmiahnya sudah berlapis: tiga publikasi internasional terindeks Scopus — prosiding konferensi internasional IEEE di ajang ICoICT tentang model hybrid Linear Regression-XGBoost untuk prediksi permintaan obat farmasi; artikel tinjauan bibliometrik dan sistematis tentang pendekatan machine learning untuk peramalan permintaan obat di jurnal Ingénierie des Systèmes d'Information (Scopus Q3); serta publikasi utama model AR-LRX tentang ketangguhan peramalan lintas rezim permintaan farmasi dan ritel di International Journal of Intelligent Engineering and Systems (Scopus Q2).
-
-Di luar akademik, Wahyu juga mengantongi rekognisi ASEAN Engineer (ASEAN Eng.) melalui ASEAN Engineering Register (AER), yang diserahkan pada forum CAFEO ke-44 di Bandung, Oktober 2026.
-
-## Jejak yang sudah teruji di lapangan
-
-Yang bikin asesor internasional makin yakin: kepakaran Wahyu sudah teruji di lapangan, bukan cuma di atas kertas. Ia terlibat dalam pengembangan sistem informasi di RSJ Mutiara Sukma NTB dan RSUD H. Badaruddin Kasim di Tabalong, Kalimantan Selatan; membangun Command Center Provinsi NTB; serta menjadi Konsultan IT pada Dinas Komunikasi, Informatika, dan Statistik (Kominfotik) Kota Bima, Kabupaten Bima, dan Kabupaten Dompu. Ia juga menjadi mitra pengembang aplikasi layanan publik Si Chupang bersama Balai KIPM Mataram (kini Balai PPMHKP Mataram) Kementerian Kelautan dan Perikanan — aplikasi yang meraih penghargaan Top Inovasi Pelayanan Publik Terpuji Tahun 2021 dari Kementerian PANRB.
-
-Buat kami, ada satu detail yang bikin berita ini terasa dekat: sistem informasi RSJ Mutiara Sukma — rumah sakit tempat Kakak berkarya — adalah salah satu jejak nyata beliau. Jadi kabar ini bukan sekadar prestasi kampus tetangga; ini kabar dari orang yang pernah membangun sistem di lingkungan kita sendiri.
-
-"Akreditasi internasional seperti ACQUIN adalah cermin komitmen kampus terhadap standar mutu global. Semoga kehadiran kepakaran Ilmu Komputer dan AI ini dapat ikut memperkuat ekosistem riset, pembaruan kurikulum berbasis teknologi, serta reputasi internasional UIN Mataram ke depan," ujar Wahyu Ramadhan.
-
-Asesmen ACQUIN terhadap 30 program studi itu sendiri masih berjalan hingga 11 Desember 2026. Dengan doktor ilmu komputer pertama yang hadir tepat di tengah proses penilaian, sinergi antara penguatan mutu akademik, riset kecerdasan buatan, dan tata kelola digital di UIN Mataram diharapkan semakin memperkokoh posisi kampus — di kancah nasional maupun internasional.
-
----
-*Sumber berita: [NTBSatu](https://ntbsatu.com/advertorial/adminntbsatu/bertepatan-dengan-asesmen-acquin-30-prodi-doktor-ilmu-komputer-pertama-uin-mataram-jadi-amunisi-baru-menuju-standar-mutu-internasional/) — "Bertepatan dengan Asesmen ACQUIN 30 Prodi, Doktor Ilmu Komputer Pertama UIN Mataram Jadi Amunisi Baru Menuju Standar Mutu Internasional", 4 Desember 2026. Ditulis ulang dengan gaya Si Kembar Anas (Alya & Olya).*
+Tidak. Langkah pembersihan tersimpan sebagai query; saat data sumber berubah, cukup klik Refresh dan seluruh langkah dijalankan ulang otomatis.
 
 ---
 
@@ -528,6 +611,15 @@ date: "2026-12-05"
 category: "Tutorial"
 tags: ["email", "gmail", "google-account", "tutorial", "keamanan"]
 slug: "change-email-artinya-cara-mengganti-email-google"
+faq:
+  - q: "Change email artinya apa?"
+    a: "Change email artinya mengganti alamat email. Istilah ini muncul di pengaturan akun, notifikasi keamanan, dan juga sering dipakai penipuan untuk memancing korban memasukkan kata sandi."
+  - q: "Apakah alamat Gmail bisa diganti?"
+    a: "Tidak. Alamat Gmail yang sudah dibuat tidak bisa diubah. Yang bisa diganti adalah email akun Google non-Gmail dan email pemulihan (recovery email); untuk alamat baru, buat akun Gmail baru."
+  - q: "Kapan perlu mengganti email akun?"
+    a: "Bila email lama sudah tidak bisa diakses, bocor di data breach, atau berganti peran dan pekerjaan. Pastikan email pemulihan selalu aktif agar akun tidak terkunci."
+  - q: "Bagaimana mengenali penipuan berkedok change email?"
+    a: "Waspadai pesan mendesak yang meminta klik tautan dan memasukkan kata sandi. Google tidak meminta kata sandi lewat email; selalu buka pengaturan akun langsung dari situs resmi myaccount.google.com."
 ---
 
 # Change Email Artinya? Arti, Cara Mengganti Email Google, dan Kapan Perlu Ganti
@@ -580,6 +672,99 @@ Aturannya sederhana: **jangan pernah klik tautan ganti email dari email yang mas
 
 Baca juga: [Cara Cek Apakah Email Kamu Bocor di Data Breach (Have I Been Pwned)](/blog/cara-cek-email-bocor-data-breach-have-i-been-pwned.html) — cara mengecek email bocor dan 4 langkah setelah ketahuan bocor.
 
+## Pertanyaan Umum (FAQ)
+
+### Change email artinya apa?
+
+Change email artinya mengganti alamat email. Istilah ini muncul di pengaturan akun, notifikasi keamanan, dan juga sering dipakai penipuan untuk memancing korban memasukkan kata sandi.
+
+### Apakah alamat Gmail bisa diganti?
+
+Tidak. Alamat Gmail yang sudah dibuat tidak bisa diubah. Yang bisa diganti adalah email akun Google non-Gmail dan email pemulihan (recovery email); untuk alamat baru, buat akun Gmail baru.
+
+### Kapan perlu mengganti email akun?
+
+Bila email lama sudah tidak bisa diakses, bocor di data breach, atau berganti peran dan pekerjaan. Pastikan email pemulihan selalu aktif agar akun tidak terkunci.
+
+### Bagaimana mengenali penipuan berkedok change email?
+
+Waspadai pesan mendesak yang meminta klik tautan dan memasukkan kata sandi. Google tidak meminta kata sandi lewat email; selalu buka pengaturan akun langsung dari situs resmi myaccount.google.com.
+
+---
+
+---
+title: "Doktor Ilmu Komputer Pertama UIN Mataram Jadi Amunisi Baru Menuju Standar Mutu Internasional"
+description: "UIN Mataram kini punya Doktor Ilmu Komputer pertama, Dr. Wahyu Ramadhan, tepat saat ACQUIN mengasesmen 30 prodi pada 2–11 Desember 2026. Simak riset AI AR-LRX dan rekam jejaknya."
+author: "Alya Nadzira Arta Anas"
+date: "2026-12-05"
+category: "Berita"
+tags: ["uin-mataram", "acquin", "akreditasi-internasional", "ai", "ar-lrx", "wahyu-ramadhan"]
+slug: "doktor-ilmu-komputer-pertama-uin-mataram-asesmen-acquin-30-prodi"
+image: "https://ntbsatu.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.00.34.jpeg"
+faq:
+  - q: "Siapa Doktor Ilmu Komputer pertama UIN Mataram?"
+    a: "Dr. Ir. Wahyu Ramadhan, S.T., M.Kom., IPM., ASEAN Eng., dosen Teknologi Informasi UIN Mataram. Ia meraih gelar doktor Ilmu Komputer dengan predikat cum laude dari Universitas Dian Nuswantoro (Udinus) Semarang."
+  - q: "Apa itu asesmen ACQUIN di UIN Mataram?"
+    a: "ACQUIN adalah lembaga akreditasi internasional dari Jerman. Pada 2-11 Desember 2026, enam asesor internasional menilai 30 program studi UIN Mataram menuju standar mutu internasional."
+  - q: "Apa topik disertasi Wahyu Ramadhan?"
+    a: "Model hibrida AR-LRX yang menggabungkan Linear Regression dan XGBoost untuk memprediksi kebutuhan obat farmasi, dibimbing Prof. Dr. Ir. Edi Noersasongko, M.Kom. beserta dua ko-promotor."
+---
+
+# Doktor Ilmu Komputer Pertama UIN Mataram Jadi Amunisi Baru Menuju Standar Mutu Internasional
+
+**MATARAM** — Ada kabar yang datang di waktu yang paling pas. Di tengah asesmen akreditasi internasional ACQUIN terhadap 30 program studi di UIN Mataram pada 2–11 Desember 2026, kampus tersebut resmi memiliki Doktor Ilmu Komputer pertama: Dr. Ir. Wahyu Ramadhan, S.T., M.Kom., IPM., ASEAN Eng., dosen Teknologi Informasi UIN Mataram.
+
+_Foto: Dr. Ir. Wahyu Ramadhan, S.T., M.Kom., IPM., ASEAN Eng. (Foto: Istimewa/NTBSatu)_
+
+Wahyu dikukuhkan sebagai Doktor Ilmu Komputer ke-59 dengan predikat cum laude pada Wisuda ke-89 Fakultas Teknologi Cerdas, Universitas Dian Nuswantoro (Udinus) Semarang, 2–3 Desember 2026. Dua hari sebelumnya, 30 November 2026, ia telah menuntaskan Sidang Terbuka Promosi Doktor di Program Studi Doktor Ilmu Komputer Udinus yang terakreditasi unggul.
+
+## Momentum yang dibidik pimpinan kampus
+
+Rektor UIN Mataram, Prof. Dr. TGH. Masnun Tahir, M.Ag., dalam konsolidasi persiapan asesmen menegaskan bahwa akreditasi internasional bukan sekadar penilaian — ini bagian dari transformasi kelembagaan: membangun budaya mutu, memperbaiki tata kelola, memperkuat layanan pendidikan, dan mendongkrak daya saing lulusan. Semua unsur sivitas akademika diminta bergerak bersama.
+
+Untuk memastikan penilaiannya berjalan rapi dan terukur, Rektor membentuk Tim Super PRIMA di bawah koordinasi Lembaga Penjaminan Mutu (LPM). Ketua LPM, Prof. Dr. TGH. Fahrurrozi, mengapresiasi keterlibatan seluruh sivitas akademika sejak pembukaan asesmen dan mengajak semua unsur menjaga kerja sama selama enam asesor internasional dari Jerman, Australia, dan Inggris Raya itu bekerja.
+
+> 📝 **Catatan Alya:** Dalam kerangka penjaminan mutu ala Eropa seperti ACQUIN, tiga hal jadi sorotan utama asesor: kualitas SDM pengajar, produktivitas riset bereputasi global, dan relevansi keilmuan dengan kebutuhan masyarakat. Kehadiran seorang doktor ilmu komputer — dengan publikasi Scopus dan rekam jejak lapangan — menjawab ketiga indikator itu sekaligus. Inilah yang membuat momentum ini lebih dari sekadar seremoni wisuda.
+
+## Riset AI yang menghitung kebutuhan obat
+
+Disertasi Wahyu berjudul "Pengembangan Model Hybrid Residual Adaptif Linear Regression-XGBoost (AR-LRX) untuk Akurasi Prediksi Kebutuhan Obat Farmasi", dibimbing Promotor Prof. Dr. Ir. Edi Noersasongko, M.Kom., bersama Ko-Promotor Dr. Abdul Syukur dan Dr. M. Arief Soeleman, M.Kom.
+
+Sederhananya: model AI AR-LRX memprediksi kebutuhan obat di fasilitas layanan kesehatan dengan lebih presisi — menekan risiko kelebihan stok (overstock) sekaligus kekosongan obat (stockout). Pendekatan ini sejalan dengan agenda efisiensi belanja negara dalam Instruksi Presiden (Inpres) Nomor 1 Tahun 2025.
+
+> ⚡ **Penjelasan Olya:** AR-LRX itu gabungan dua jurus: Linear Regression buat nangkep pola dasar, lalu XGBoost buat ngoreksi sisa error-nya secara adaptif. Hasilnya, prediksi kebutuhan obat jadi lebih akurat. Dan di dunia farmasi, prediksi yang meleset itu artinya obat menumpuk sampai kedaluwarsa atau pasien kehabisan obat. Dua-duanya mahal, dua-duanya berisiko.
+
+Validasi ilmiahnya sudah berlapis: tiga publikasi internasional terindeks Scopus — prosiding konferensi internasional IEEE di ajang ICoICT tentang model hybrid Linear Regression-XGBoost untuk prediksi permintaan obat farmasi; artikel tinjauan bibliometrik dan sistematis tentang pendekatan machine learning untuk peramalan permintaan obat di jurnal Ingénierie des Systèmes d'Information (Scopus Q3); serta publikasi utama model AR-LRX tentang ketangguhan peramalan lintas rezim permintaan farmasi dan ritel di International Journal of Intelligent Engineering and Systems (Scopus Q2).
+
+Di luar akademik, Wahyu juga mengantongi rekognisi ASEAN Engineer (ASEAN Eng.) melalui ASEAN Engineering Register (AER), yang diserahkan pada forum CAFEO ke-44 di Bandung, Oktober 2026.
+
+## Jejak yang sudah teruji di lapangan
+
+Yang bikin asesor internasional makin yakin: kepakaran Wahyu sudah teruji di lapangan, bukan cuma di atas kertas. Ia terlibat dalam pengembangan sistem informasi di RSJ Mutiara Sukma NTB dan RSUD H. Badaruddin Kasim di Tabalong, Kalimantan Selatan; membangun Command Center Provinsi NTB; serta menjadi Konsultan IT pada Dinas Komunikasi, Informatika, dan Statistik (Kominfotik) Kota Bima, Kabupaten Bima, dan Kabupaten Dompu. Ia juga menjadi mitra pengembang aplikasi layanan publik Si Chupang bersama Balai KIPM Mataram (kini Balai PPMHKP Mataram) Kementerian Kelautan dan Perikanan — aplikasi yang meraih penghargaan Top Inovasi Pelayanan Publik Terpuji Tahun 2021 dari Kementerian PANRB.
+
+Buat kami, ada satu detail yang bikin berita ini terasa dekat: sistem informasi RSJ Mutiara Sukma — rumah sakit tempat Kakak berkarya — adalah salah satu jejak nyata beliau. Jadi kabar ini bukan sekadar prestasi kampus tetangga; ini kabar dari orang yang pernah membangun sistem di lingkungan kita sendiri.
+
+"Akreditasi internasional seperti ACQUIN adalah cermin komitmen kampus terhadap standar mutu global. Semoga kehadiran kepakaran Ilmu Komputer dan AI ini dapat ikut memperkuat ekosistem riset, pembaruan kurikulum berbasis teknologi, serta reputasi internasional UIN Mataram ke depan," ujar Wahyu Ramadhan.
+
+Asesmen ACQUIN terhadap 30 program studi itu sendiri masih berjalan hingga 11 Desember 2026. Dengan doktor ilmu komputer pertama yang hadir tepat di tengah proses penilaian, sinergi antara penguatan mutu akademik, riset kecerdasan buatan, dan tata kelola digital di UIN Mataram diharapkan semakin memperkokoh posisi kampus — di kancah nasional maupun internasional.
+
+---
+*Sumber berita: [NTBSatu](https://ntbsatu.com/advertorial/adminntbsatu/bertepatan-dengan-asesmen-acquin-30-prodi-doktor-ilmu-komputer-pertama-uin-mataram-jadi-amunisi-baru-menuju-standar-mutu-internasional/) — "Bertepatan dengan Asesmen ACQUIN 30 Prodi, Doktor Ilmu Komputer Pertama UIN Mataram Jadi Amunisi Baru Menuju Standar Mutu Internasional", 4 Desember 2026. Ditulis ulang dengan gaya Si Kembar Anas (Alya & Olya).*
+
+## Pertanyaan Umum (FAQ)
+
+### Siapa Doktor Ilmu Komputer pertama UIN Mataram?
+
+Dr. Ir. Wahyu Ramadhan, S.T., M.Kom., IPM., ASEAN Eng., dosen Teknologi Informasi UIN Mataram. Ia meraih gelar doktor Ilmu Komputer dengan predikat cum laude dari Universitas Dian Nuswantoro (Udinus) Semarang.
+
+### Apa itu asesmen ACQUIN di UIN Mataram?
+
+ACQUIN adalah lembaga akreditasi internasional dari Jerman. Pada 2-11 Desember 2026, enam asesor internasional menilai 30 program studi UIN Mataram menuju standar mutu internasional.
+
+### Apa topik disertasi Wahyu Ramadhan?
+
+Model hibrida AR-LRX yang menggabungkan Linear Regression dan XGBoost untuk memprediksi kebutuhan obat farmasi, dibimbing Prof. Dr. Ir. Edi Noersasongko, M.Kom. beserta dua ko-promotor.
+
 ---
 
 ---
@@ -590,6 +775,15 @@ date: "2026-12-05"
 category: "Tutorial"
 tags: ["have-i-been-pwned", "hibp", "data-breach", "keamanan", "tutorial"]
 slug: "have-i-been-pwned-apakah-aman"
+faq:
+  - q: "Apakah Have I Been Pwned aman dipakai?"
+    a: "Ya. Have I Been Pwned adalah layanan sah yang dikelola Troy Hunt, pakar keamanan asal Australia, dan datanya dipakai Mozilla Firefox Monitor serta banyak perusahaan keamanan."
+  - q: "Apakah alamat email saya disimpan saat dicek di HIBP?"
+    a: "Menurut operatornya, alamat email yang dicari tidak disimpan. Pencarian hanya mencocokkan email Anda dengan katalog breach yang sudah ada."
+  - q: "Bagaimana cara kerja cek password bocor di HIBP?"
+    a: "Fitur Pwned Passwords memakai k-anonymity: hanya awalan hash kata sandi yang dikirim, bukan kata sandinya. Jadi kata sandi Anda tidak pernah meninggalkan perangkat secara utuh."
+  - q: "Apa batasan Have I Been Pwned?"
+    a: "HIBP hanya memuat breach yang sudah diketahui dan terverifikasi. Hasil bersih bukan jaminan email tidak pernah bocor, jadi tetap pakai kata sandi unik dan 2FA."
 ---
 
 # Have I Been Pwned Apakah Aman? Ini Penjelasan Lengkapnya
@@ -628,6 +822,24 @@ Boleh — dan justru dianjurkan. Mengecek email di HIBP adalah salah satu cara p
 
 Satu kalimat penutup: situs yang meminta emailmu untuk dicek memang harus dicurigai — dan HIBP adalah contoh situs yang lolos dari kecurigaan itu karena rekam jejaknya yang panjang dan transparan.
 
+## Pertanyaan Umum (FAQ)
+
+### Apakah Have I Been Pwned aman dipakai?
+
+Ya. Have I Been Pwned adalah layanan sah yang dikelola Troy Hunt, pakar keamanan asal Australia, dan datanya dipakai Mozilla Firefox Monitor serta banyak perusahaan keamanan.
+
+### Apakah alamat email saya disimpan saat dicek di HIBP?
+
+Menurut operatornya, alamat email yang dicari tidak disimpan. Pencarian hanya mencocokkan email Anda dengan katalog breach yang sudah ada.
+
+### Bagaimana cara kerja cek password bocor di HIBP?
+
+Fitur Pwned Passwords memakai k-anonymity: hanya awalan hash kata sandi yang dikirim, bukan kata sandinya. Jadi kata sandi Anda tidak pernah meninggalkan perangkat secara utuh.
+
+### Apa batasan Have I Been Pwned?
+
+HIBP hanya memuat breach yang sudah diketahui dan terverifikasi. Hasil bersih bukan jaminan email tidak pernah bocor, jadi tetap pakai kata sandi unik dan 2FA.
+
 ---
 
 ---
@@ -638,6 +850,13 @@ date: "2026-12-05"
 category: "Tutorial"
 tags: ["have-i-been-pwned", "hibp", "pwned", "data-breach", "keamanan"]
 slug: "oh-no-pwned-artinya-yang-harus-dilakukan"
+faq:
+  - q: "Oh no — pwned! artinya apa?"
+    a: "Artinya alamat email Anda ditemukan di dalam data breach yang tercatat di Have I Been Pwned. Pesan ini bukan berarti akun Anda sedang diretas saat ini, melainkan datanya pernah bocor dari suatu layanan."
+  - q: "Apa yang harus dilakukan setelah email ketahuan pwned?"
+    a: "Ganti kata sandi layanan yang bocor dan yang memakai kata sandi sama, aktifkan verifikasi dua langkah (2FA), periksa aktivitas login mencurigakan, dan waspadai phishing."
+  - q: "Apa arti Good news — no pwnage found?"
+    a: "Artinya email Anda tidak ditemukan di breach mana pun yang tercatat di Have I Been Pwned saat ini. Tetap gunakan kata sandi unik dan 2FA karena breach baru bisa muncul kapan saja."
 ---
 
 # Oh No — Pwned! Artinya dan Yang Harus Dilakukan Saat Email Ketahuan Bocor
@@ -683,3 +902,17 @@ Yang **tidak** dimaksud pesan ini:
 Itu kabar baik: emailmu **tidak ditemukan** dalam kebocoran data yang diketahui HIBP. Bukan jaminan mutlak — selalu ada breach yang belum terungkap — tapi untuk saat ini, kamu aman. Tetap jaga kebiasaan baik: password unik dan 2FA aktif.
 
 Panduan lengkap cara mengecek dan membaca hasil HIBP ada di artikel [Cara Cek Apakah Email Kamu Bocor di Data Breach (Have I Been Pwned)](/blog/cara-cek-email-bocor-data-breach-have-i-been-pwned.html). Dan kalau kamu masih ragu apakah HIBP sendiri aman dipakai, baca juga [Have I Been Pwned Apakah Aman?](/blog/have-i-been-pwned-apakah-aman.html).
+
+## Pertanyaan Umum (FAQ)
+
+### Oh no — pwned! artinya apa?
+
+Artinya alamat email Anda ditemukan di dalam data breach yang tercatat di Have I Been Pwned. Pesan ini bukan berarti akun Anda sedang diretas saat ini, melainkan datanya pernah bocor dari suatu layanan.
+
+### Apa yang harus dilakukan setelah email ketahuan pwned?
+
+Ganti kata sandi layanan yang bocor dan yang memakai kata sandi sama, aktifkan verifikasi dua langkah (2FA), periksa aktivitas login mencurigakan, dan waspadai phishing.
+
+### Apa arti Good news — no pwnage found?
+
+Artinya email Anda tidak ditemukan di breach mana pun yang tercatat di Have I Been Pwned saat ini. Tetap gunakan kata sandi unik dan 2FA karena breach baru bisa muncul kapan saja.

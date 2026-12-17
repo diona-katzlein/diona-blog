@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>Isekai Blog</title>
   <link>https://baca.readme.id</link>
+  <atom:link href="https://baca.readme.id/rss.xml" rel="self" type="application/rss+xml" />
   <description>Blog keamanan siber Indonesia: CVE terbaru, KEV CISA, data breach, tutorial IT — diperbarui dua kali sehari.</description>
   <language>id-ID</language>
-  <lastBuildDate>Wed, 16 Dec 2026 22:45:20 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 04:27:43 GMT</lastBuildDate>
   <ttl>720</ttl>
 
   <item>

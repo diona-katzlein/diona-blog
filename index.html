@@ -14,6 +14,7 @@
   <meta name="theme-color" content="#0b1220" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="alternate" type="application/rss+xml" title="Isekai Blog RSS" href="rss.xml" />
+  <link rel="alternate" type="text/plain" title="llms.txt" href="llms.txt" />
   
   <!-- Geo-Targeting (GEO Friendly) -->
   <meta name="geo.region" content="ID-JK" />
@@ -44,22 +45,37 @@
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet" />
   <script src="assets/js/theme.js"></script>
 
-  <!-- JSON-LD Structured Data (SEO friendly) -->
+  <!-- JSON-LD Structured Data (SEO + GEO/AEO friendly) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Isekai Blog",
-    "url": "https://baca.readme.id/",
-    "description": "Landing page & blog statis berbasis Markdown untuk GitHub Pages. Ringan, modern, SEO + GEO friendly.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Isekai ID",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://baca.readme.id/#website",
+        "name": "Isekai Blog",
+        "url": "https://baca.readme.id/",
+        "description": "Blog keamanan siber Indonesia: pantauan CVE terbaru (NVD), katalog KEV CISA yang terbukti dieksploitasi, ringkasan data breach berbahasa Indonesia, dan tutorial IT original — diperbarui dua kali sehari.",
+        "inLanguage": ["id-ID", "en"],
+        "publisher": { "@id": "https://baca.readme.id/#organization" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://baca.readme.id/#organization",
+        "name": "Isekai ID",
+        "url": "https://baca.readme.id/",
+        "description": "Penerbit Isekai Blog: threat intelligence CVE/KEV/Data Breach dan tutorial keamanan siber dalam Bahasa Indonesia.",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg"
+        },
+        "sameAs": [
+          "https://www.instagram.com/alyathetwins",
+          "https://www.instagram.com/olyathetwins",
+          "https://github.com/diona-katzlein/diona-blog"
+        ]
       }
-    }
+    ]
   }
   </script>
 </head>

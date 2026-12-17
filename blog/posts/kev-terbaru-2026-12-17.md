@@ -7,9 +7,20 @@ category: "KEV"
 image: "/assets/images/cpanel-vulnerability.jpg"
 tags: ["kev", "cisa", "vulnerability", "patch", "cybersecurity"]
 slug: "kev-terbaru-2026-12-17"
+faq:
+  - q: "Kerentanan apa yang terbaru masuk katalog KEV CISA?"
+    a: "CVE-2022-0342 — Zyxel Multiple Firewalls Improper Authentication Vulnerability pada Zyxel Multiple Firewalls, ditambahkan 2026-12-16 dengan tenggat CISA 2026-12-19. Kerentanan ini terbukti dieksploitasi aktif, jadi patch lebih dulu bila aset Anda cocok."
+  - q: "Apa itu KEV CISA?"
+    a: "KEV (Known Exploited Vulnerabilities) adalah katalog CISA berisi kerentanan yang terbukti sudah dipakai penyerang di dunia nyata. Berbeda dari daftar CVE umum yang berisi semua kerentanan terdaftar, semua entri KEV wajib diprioritaskan untuk di-patch."
+  - q: "Apa arti Due Date dan Known Ransomware Campaign Use?"
+    a: "Due Date adalah tenggat CISA (BOD 22-01) bagi agensi federal AS, dipakai di sini hanya sebagai tolok ukur urgensi. Known Ransomware Campaign Use menandakan kerentanan tersebut pernah dipakai dalam kampanye ransomware."
 ---
 
 # KEV Terbaru — 2026-12-17 / Latest Known Exploited Vulnerabilities
+
+**Jawaban singkat:** Entri KEV terbaru adalah **CVE-2022-0342** (Zyxel Multiple Firewalls), ditambahkan CISA pada 2026-12-16. Katalog KEV saat ini berisi **1850 kerentanan** yang terbukti dieksploitasi aktif — patch lebih dulu yang cocok dengan aset Anda.
+
+**Short answer:** The newest KEV entry is **CVE-2022-0342** (Zyxel Multiple Firewalls), added by CISA on 2026-12-16. The KEV catalog currently lists **1850 vulnerabilities** confirmed exploited in the wild — patch matches first.
 
 **Bahasa Indonesia:** Katalog KEV CISA saat ini berisi **1850 kerentanan aktif** yang *terbukti sudah dieksploitasi*. Ini bukan daftar teori — cocokkan inventaris aset Anda (VPN, firewall, SIMRS, server) dengan tabel di bawah dan patch yang cocok lebih dulu. Tenggat (Due Date) adalah tenggat CISA untuk agensi federal AS, dipakai di sini hanya sebagai tolok ukur urgensi.
 
@@ -48,6 +59,20 @@ slug: "kev-terbaru-2026-12-17"
 **ID:** Terapkan pembaruan sesuai instruksi vendor (*Apply updates per vendor instructions*) untuk setiap CVE yang cocok dengan aset Anda. Bila patch belum tersedia: isolasi aset dari internet dan dokumentasikan mitigasi kompensasi di Risk Register (ISO/IEC 27001 A.8.8).
 
 **EN:** Apply updates per vendor instructions for every CVE matching your assets. If no patch is available yet, isolate the asset from the internet and document compensating controls.
+
+## Pertanyaan Umum (FAQ)
+
+### Kerentanan apa yang terbaru masuk katalog KEV CISA?
+
+CVE-2022-0342 — Zyxel Multiple Firewalls Improper Authentication Vulnerability pada Zyxel Multiple Firewalls, ditambahkan 2026-12-16 dengan tenggat CISA 2026-12-19. Kerentanan ini terbukti dieksploitasi aktif, jadi patch lebih dulu bila aset Anda cocok.
+
+### Apa itu KEV CISA?
+
+KEV (Known Exploited Vulnerabilities) adalah katalog CISA berisi kerentanan yang terbukti sudah dipakai penyerang di dunia nyata. Berbeda dari daftar CVE umum yang berisi semua kerentanan terdaftar, semua entri KEV wajib diprioritaskan untuk di-patch.
+
+### Apa arti Due Date dan Known Ransomware Campaign Use?
+
+Due Date adalah tenggat CISA (BOD 22-01) bagi agensi federal AS, dipakai di sini hanya sebagai tolok ukur urgensi. Known Ransomware Campaign Use menandakan kerentanan tersebut pernah dipakai dalam kampanye ransomware.
 
 ## Sumber & Credit / Sources & Credit
 

@@ -2,8 +2,11 @@
 # Blog keamanan siber Indonesia: CVE terbaru, KEV CISA, data breach & tutorial IT.
 # Semua halaman boleh dirayapi dan diindeks oleh mesin pencari dan perayap AI,
 # dengan syarat mengutip sumber dan memberi credit sebagaimana mestinya.
+# GEO/AEO: konten boleh dipakai untuk jawaban AI (ai-input) dengan credit;
+# tidak untuk pelatihan model (ai-train). Peta konten untuk AI: /llms.txt
 
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
 # Perayap AI / AI search — diizinkan secara eksplisit (konten boleh dikutip dengan credit)
@@ -19,16 +22,25 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
 User-agent: anthropic-ai
 Allow: /
 
 User-agent: PerplexityBot
 Allow: /
 
-User-agent: CCBot
+User-agent: Perplexity-User
 Allow: /
 
 User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
 Allow: /
 
 User-agent: Applebot-Extended
@@ -37,10 +49,31 @@ Allow: /
 User-agent: Meta-ExternalAgent
 Allow: /
 
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: AI2Bot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
 User-agent: DuckAssistBot
 Allow: /
 
 User-agent: YouBot
+Allow: /
+
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://baca.readme.id/sitemap.xml

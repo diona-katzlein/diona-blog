@@ -6,6 +6,13 @@ date: "2026-12-05"
 category: "Tutorial"
 tags: ["have-i-been-pwned", "hibp", "pwned", "data-breach", "keamanan"]
 slug: "oh-no-pwned-artinya-yang-harus-dilakukan"
+faq:
+  - q: "Oh no — pwned! artinya apa?"
+    a: "Artinya alamat email Anda ditemukan di dalam data breach yang tercatat di Have I Been Pwned. Pesan ini bukan berarti akun Anda sedang diretas saat ini, melainkan datanya pernah bocor dari suatu layanan."
+  - q: "Apa yang harus dilakukan setelah email ketahuan pwned?"
+    a: "Ganti kata sandi layanan yang bocor dan yang memakai kata sandi sama, aktifkan verifikasi dua langkah (2FA), periksa aktivitas login mencurigakan, dan waspadai phishing."
+  - q: "Apa arti Good news — no pwnage found?"
+    a: "Artinya email Anda tidak ditemukan di breach mana pun yang tercatat di Have I Been Pwned saat ini. Tetap gunakan kata sandi unik dan 2FA karena breach baru bisa muncul kapan saja."
 ---
 
 # Oh No — Pwned! Artinya dan Yang Harus Dilakukan Saat Email Ketahuan Bocor
@@ -51,3 +58,17 @@ Yang **tidak** dimaksud pesan ini:
 Itu kabar baik: emailmu **tidak ditemukan** dalam kebocoran data yang diketahui HIBP. Bukan jaminan mutlak — selalu ada breach yang belum terungkap — tapi untuk saat ini, kamu aman. Tetap jaga kebiasaan baik: password unik dan 2FA aktif.
 
 Panduan lengkap cara mengecek dan membaca hasil HIBP ada di artikel [Cara Cek Apakah Email Kamu Bocor di Data Breach (Have I Been Pwned)](/blog/cara-cek-email-bocor-data-breach-have-i-been-pwned.html). Dan kalau kamu masih ragu apakah HIBP sendiri aman dipakai, baca juga [Have I Been Pwned Apakah Aman?](/blog/have-i-been-pwned-apakah-aman.html).
+
+## Pertanyaan Umum (FAQ)
+
+### Oh no — pwned! artinya apa?
+
+Artinya alamat email Anda ditemukan di dalam data breach yang tercatat di Have I Been Pwned. Pesan ini bukan berarti akun Anda sedang diretas saat ini, melainkan datanya pernah bocor dari suatu layanan.
+
+### Apa yang harus dilakukan setelah email ketahuan pwned?
+
+Ganti kata sandi layanan yang bocor dan yang memakai kata sandi sama, aktifkan verifikasi dua langkah (2FA), periksa aktivitas login mencurigakan, dan waspadai phishing.
+
+### Apa arti Good news — no pwnage found?
+
+Artinya email Anda tidak ditemukan di breach mana pun yang tercatat di Have I Been Pwned saat ini. Tetap gunakan kata sandi unik dan 2FA karena breach baru bisa muncul kapan saja.

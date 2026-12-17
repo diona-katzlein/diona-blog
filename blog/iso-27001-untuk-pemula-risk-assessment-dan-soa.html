@@ -33,6 +33,7 @@
 
   <!-- Canonical URL (Dynamic fallback) -->
   <link id="canonicalLink" rel="canonical" href="https://baca.readme.id/blog/iso-27001-untuk-pemula-risk-assessment-dan-soa.html" />
+  <link rel="alternate" type="text/plain" title="llms.txt" href="../llms.txt" />
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="../assets/css/style.css?v=1.0.4" />
@@ -44,31 +45,116 @@
   <!-- JSON-LD Structured Data Container (Injected via article.js) -->
   <script id="structuredData" type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "headline": "ISO/IEC 27001 untuk Pemula: Cara Menyusun Risk Assessment dan Statement of Applicability",
-  "description": "Panduan ISO/IEC 27001:2022 untuk pemula: langkah risk assessment, matriks likelihood x impact, empat opsi treatment, dan cara menyusun Statement of Applicability.",
-  "image": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg",
-  "datePublished": "2026-11-15",
-  "dateModified": "2026-11-15",
-  "inLanguage": "id-ID",
-  "articleSection": "Tata Kelola",
-  "keywords": "iso-27001, risk-assessment, soa, isms, tata-kelola, kepatuhan",
-  "author": {
-    "@type": "Person",
-    "name": "Alya Nadzira Arta Anas"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Isekai ID",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg"
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://baca.readme.id/blog/iso-27001-untuk-pemula-risk-assessment-dan-soa.html#article",
+      "headline": "ISO/IEC 27001 untuk Pemula: Cara Menyusun Risk Assessment dan Statement of Applicability",
+      "description": "Panduan ISO/IEC 27001:2022 untuk pemula: langkah risk assessment, matriks likelihood x impact, empat opsi treatment, dan cara menyusun Statement of Applicability.",
+      "image": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg",
+      "datePublished": "2026-11-15",
+      "dateModified": "2026-11-15",
+      "inLanguage": "id-ID",
+      "articleSection": "Tata Kelola",
+      "keywords": "iso-27001, risk-assessment, soa, isms, tata-kelola, kepatuhan",
+      "wordCount": 921,
+      "author": {
+        "@type": "Person",
+        "name": "Alya Nadzira Arta Anas",
+        "url": "https://baca.readme.id/tentang/",
+        "sameAs": [
+          "https://www.instagram.com/alyathetwins"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Isekai ID",
+        "url": "https://baca.readme.id/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg"
+        },
+        "sameAs": [
+          "https://www.instagram.com/alyathetwins",
+          "https://www.instagram.com/olyathetwins",
+          "https://github.com/diona-katzlein/diona-blog"
+        ]
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://baca.readme.id/blog/iso-27001-untuk-pemula-risk-assessment-dan-soa.html"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#articleTitle",
+          "#articleMeta"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://baca.readme.id/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://baca.readme.id/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ISO/IEC 27001 untuk Pemula: Cara Menyusun Risk Assessment dan Statement of Applicability",
+          "item": "https://baca.readme.id/blog/iso-27001-untuk-pemula-risk-assessment-dan-soa.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://baca.readme.id/blog/iso-27001-untuk-pemula-risk-assessment-dan-soa.html#faq",
+      "inLanguage": "id-ID",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa itu ISO/IEC 27001?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ISO/IEC 27001 adalah standar internasional Sistem Manajemen Keamanan Informasi (SMKI/ISMS). Versi 2022 mengatur bagaimana organisasi menilai risiko keamanan informasi dan memilih kontrol pengamanannya secara terstruktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa itu Statement of Applicability (SoA)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SoA adalah dokumen yang menyatakan kontrol Annex A mana saja yang diterapkan organisasi dan alasannya, termasuk kontrol yang tidak diterapkan beserta justifikasinya. SoA adalah dokumen wajib dalam sertifikasi ISO/IEC 27001."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara menilai risiko keamanan informasi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Inventarisasi aset informasi, identifikasi ancaman dan kerentanannya, lalu nilai likelihood dan impact-nya dengan matriks 5x5. Hasilnya menentukan prioritas penanganan risiko."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa saja opsi risk treatment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Empat opsi: mitigate (kurangi dengan kontrol), accept (terima risikonya), transfer (alihkan, misalnya ke asuransi atau pihak ketiga), dan avoid (hindari aktivitas penyebab risiko)."
+          }
+        }
+      ]
     }
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://baca.readme.id/blog/iso-27001-untuk-pemula-risk-assessment-dan-soa.html"
-  }
+  ]
 }</script>
 </head>
 <body>
@@ -134,7 +220,7 @@
         <header class="article-header">
           <div id="articleTags" class="tags"><span class="tag">#iso-27001</span><span class="tag">#risk-assessment</span><span class="tag">#soa</span><span class="tag">#isms</span><span class="tag">#tata-kelola</span><span class="tag">#kepatuhan</span></div>
           <h1 id="articleTitle">ISO/IEC 27001 untuk Pemula: Cara Menyusun Risk Assessment dan Statement of Applicability</h1>
-          <p id="articleMeta" class="meta"><i class="fa-regular fa-calendar-days"></i> 15 Nov 2026 &nbsp;·&nbsp; <i class="fa-solid fa-folder-open"></i> Tata Kelola &nbsp;·&nbsp; <i class="fa-regular fa-clock"></i> 4 min read</p>
+          <p id="articleMeta" class="meta"><i class="fa-regular fa-calendar-days"></i> 15 Nov 2026 &nbsp;·&nbsp; <i class="fa-solid fa-folder-open"></i> Tata Kelola &nbsp;·&nbsp; <i class="fa-regular fa-clock"></i> 5 min read</p>
         </header>
         
         <!-- Article Cover Image -->

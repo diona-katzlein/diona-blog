@@ -6,6 +6,15 @@ date: "2026-11-15"
 category: "Tata Kelola"
 tags: ["iso-27001", "risk-assessment", "soa", "isms", "tata-kelola", "kepatuhan"]
 slug: "iso-27001-untuk-pemula-risk-assessment-dan-soa"
+faq:
+  - q: "Apa itu ISO/IEC 27001?"
+    a: "ISO/IEC 27001 adalah standar internasional Sistem Manajemen Keamanan Informasi (SMKI/ISMS). Versi 2022 mengatur bagaimana organisasi menilai risiko keamanan informasi dan memilih kontrol pengamanannya secara terstruktur."
+  - q: "Apa itu Statement of Applicability (SoA)?"
+    a: "SoA adalah dokumen yang menyatakan kontrol Annex A mana saja yang diterapkan organisasi dan alasannya, termasuk kontrol yang tidak diterapkan beserta justifikasinya. SoA adalah dokumen wajib dalam sertifikasi ISO/IEC 27001."
+  - q: "Bagaimana cara menilai risiko keamanan informasi?"
+    a: "Inventarisasi aset informasi, identifikasi ancaman dan kerentanannya, lalu nilai likelihood dan impact-nya dengan matriks 5x5. Hasilnya menentukan prioritas penanganan risiko."
+  - q: "Apa saja opsi risk treatment?"
+    a: "Empat opsi: mitigate (kurangi dengan kontrol), accept (terima risikonya), transfer (alihkan, misalnya ke asuransi atau pihak ketiga), dan avoid (hindari aktivitas penyebab risiko)."
 ---
 
 # ISO/IEC 27001 untuk Pemula: Cara Menyusun Risk Assessment dan Statement of Applicability
@@ -86,3 +95,21 @@ Risk assessment bukan dokumen sekali tulis. Standar menuntut peninjauan berkala 
 Mulailah dari yang kecil: satu unit kerja, satu daftar aset, sepuluh risiko teratas. ISMS yang hidup dari daftar risiko yang jujur jauh lebih berharga daripada binder tebal yang tidak pernah dibaca.
 
 Baca juga: [Mengenal Spear Phishing dan Cara Menghindarinya](/blog/mengenal-spear-phishing-cara-menghindari.html) — phishing adalah ancaman yang hampir selalu muncul di baris teratas risk assessment mana pun.
+
+## Pertanyaan Umum (FAQ)
+
+### Apa itu ISO/IEC 27001?
+
+ISO/IEC 27001 adalah standar internasional Sistem Manajemen Keamanan Informasi (SMKI/ISMS). Versi 2022 mengatur bagaimana organisasi menilai risiko keamanan informasi dan memilih kontrol pengamanannya secara terstruktur.
+
+### Apa itu Statement of Applicability (SoA)?
+
+SoA adalah dokumen yang menyatakan kontrol Annex A mana saja yang diterapkan organisasi dan alasannya, termasuk kontrol yang tidak diterapkan beserta justifikasinya. SoA adalah dokumen wajib dalam sertifikasi ISO/IEC 27001.
+
+### Bagaimana cara menilai risiko keamanan informasi?
+
+Inventarisasi aset informasi, identifikasi ancaman dan kerentanannya, lalu nilai likelihood dan impact-nya dengan matriks 5x5. Hasilnya menentukan prioritas penanganan risiko.
+
+### Apa saja opsi risk treatment?
+
+Empat opsi: mitigate (kurangi dengan kontrol), accept (terima risikonya), transfer (alihkan, misalnya ke asuransi atau pihak ketiga), dan avoid (hindari aktivitas penyebab risiko).

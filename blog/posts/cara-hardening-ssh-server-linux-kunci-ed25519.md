@@ -6,6 +6,15 @@ date: "2026-11-15"
 category: "Tutorial"
 tags: ["ssh", "hardening", "linux", "ed25519", "fail2ban", "server"]
 slug: "cara-hardening-ssh-server-linux-kunci-ed25519"
+faq:
+  - q: "Apakah aman menonaktifkan login password SSH?"
+    a: "Aman dan justru dianjurkan, asalkan login kunci Ed25519 sudah teruji berhasil di sesi terpisah sebelum password authentication dimatikan. Dengan begitu brute force password tidak lagi punya pintu masuk."
+  - q: "Apa itu kunci Ed25519 dan kenapa dipilih?"
+    a: "Ed25519 adalah algoritma kunci publik modern yang cepat, ringkas, dan kuat. Dibanding RSA lama, kuncinya jauh lebih pendek tetapi keamanannya setara atau lebih baik, sehingga jadi pilihan utama untuk SSH saat ini."
+  - q: "Apakah mengganti port SSH perlu dilakukan?"
+    a: "Opsional. Pindah port mengurangi noise log dari bot pemindai, tetapi bukan pengaman utama. Pengaman sebenarnya adalah login kunci, membatasi user, Fail2ban, dan firewall."
+  - q: "Apa fungsi Fail2ban untuk SSH?"
+    a: "Fail2ban memantau log login gagal dan otomatis memblokir alamat IP penyerang untuk sementara. Kombinasi login kunci dan Fail2ban membuat brute force SSH praktis tidak berguna."
 ---
 
 # Cara Hardening SSH di Server Linux: Nonaktifkan Login Password, Pakai Kunci Ed25519
@@ -126,3 +135,21 @@ Ganti `203.0.113.0/24` dengan jaringan Anda sendiri. Untuk akses dari mana saja 
 SSH yang sudah di-hardening bukan berarti boleh dilupakan — periksa log sesekali, perbarui paket OpenSSH saat ada patch keamanan, dan putar kunci bila laptop Anda hilang. Tapi dengan password authentication dimatikan, serangan paling umum di internet — brute force password — sudah tertutup rapat.
 
 Baca juga: [Kenalan dengan Info Stealer, Virus Pencuri Data](/blog/kenalan-info-stealer-virus-pencuri-data.html) — pencurian kredensial adalah alasan lain kenapa password saja tidak pernah cukup.
+
+## Pertanyaan Umum (FAQ)
+
+### Apakah aman menonaktifkan login password SSH?
+
+Aman dan justru dianjurkan, asalkan login kunci Ed25519 sudah teruji berhasil di sesi terpisah sebelum password authentication dimatikan. Dengan begitu brute force password tidak lagi punya pintu masuk.
+
+### Apa itu kunci Ed25519 dan kenapa dipilih?
+
+Ed25519 adalah algoritma kunci publik modern yang cepat, ringkas, dan kuat. Dibanding RSA lama, kuncinya jauh lebih pendek tetapi keamanannya setara atau lebih baik, sehingga jadi pilihan utama untuk SSH saat ini.
+
+### Apakah mengganti port SSH perlu dilakukan?
+
+Opsional. Pindah port mengurangi noise log dari bot pemindai, tetapi bukan pengaman utama. Pengaman sebenarnya adalah login kunci, membatasi user, Fail2ban, dan firewall.
+
+### Apa fungsi Fail2ban untuk SSH?
+
+Fail2ban memantau log login gagal dan otomatis memblokir alamat IP penyerang untuk sementara. Kombinasi login kunci dan Fail2ban membuat brute force SSH praktis tidak berguna.

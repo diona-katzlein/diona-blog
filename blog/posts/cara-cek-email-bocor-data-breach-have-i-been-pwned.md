@@ -6,6 +6,15 @@ date: "2026-11-15"
 category: "Tutorial"
 tags: ["data-breach", "have-i-been-pwned", "hibp", "password", "keamanan"]
 slug: "cara-cek-email-bocor-data-breach-have-i-been-pwned"
+faq:
+  - q: "Bagaimana cara mengecek apakah email saya bocor?"
+    a: "Buka haveibeenpwned.com, masukkan alamat email, dan klik pwned?. Bila email muncul di breach, situs menampilkan layanan apa saja yang bocor beserta jenis datanya."
+  - q: "Apa yang harus dilakukan bila email ketahuan bocor?"
+    a: "Segera ganti kata sandi layanan yang bocor dan layanan lain yang memakai kata sandi sama, aktifkan verifikasi dua langkah (2FA), dan waspadai phishing yang mengatasnamakan layanan tersebut."
+  - q: "Apakah Have I Been Pwned gratis?"
+    a: "Ya, pengecekan email di Have I Been Pwned gratis. Ada juga fitur notifikasi gratis agar Anda diberi tahu bila email muncul di breach baru."
+  - q: "Kenapa kebocoran email berbahaya?"
+    a: "Email dan kata sandi bocor dipakai untuk credential stuffing, yaitu mencoba login ke banyak layanan lain. Satu kebocoran bisa membuka akun lain bila kata sandinya dipakai ulang."
 ---
 
 # Cara Cek Apakah Email Kamu Bocor di Data Breach (Have I Been Pwned)
@@ -55,3 +64,21 @@ Untuk gambaran yang lebih luas tentang kebocoran data yang sedang terjadi, panta
 Data breach bukan masalah "nanti saja". Password yang bocor hari ini bisa dipakai untuk membobol akun Anda minggu depan, dan data pribadi yang bocor bisa dipakai untuk penipuan bertahun-tahun kemudian. Satu menit untuk mengecek, dan beberapa menit untuk mengganti password, jauh lebih murah daripada memulihkan akun yang sudah diambil alih.
 
 Baca juga: [Kenalan dengan Info Stealer, Virus Pencuri Data](/blog/kenalan-info-stealer-virus-pencuri-data.html) — malware yang mencuri password langsung dari perangkat Anda adalah sumber kebocoran lain yang tidak terdeteksi HIBP.
+
+## Pertanyaan Umum (FAQ)
+
+### Bagaimana cara mengecek apakah email saya bocor?
+
+Buka haveibeenpwned.com, masukkan alamat email, dan klik pwned?. Bila email muncul di breach, situs menampilkan layanan apa saja yang bocor beserta jenis datanya.
+
+### Apa yang harus dilakukan bila email ketahuan bocor?
+
+Segera ganti kata sandi layanan yang bocor dan layanan lain yang memakai kata sandi sama, aktifkan verifikasi dua langkah (2FA), dan waspadai phishing yang mengatasnamakan layanan tersebut.
+
+### Apakah Have I Been Pwned gratis?
+
+Ya, pengecekan email di Have I Been Pwned gratis. Ada juga fitur notifikasi gratis agar Anda diberi tahu bila email muncul di breach baru.
+
+### Kenapa kebocoran email berbahaya?
+
+Email dan kata sandi bocor dipakai untuk credential stuffing, yaitu mencoba login ke banyak layanan lain. Satu kebocoran bisa membuka akun lain bila kata sandinya dipakai ulang.

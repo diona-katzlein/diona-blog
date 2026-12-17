@@ -7,6 +7,13 @@ category: "Berita"
 tags: ["uin-mataram", "acquin", "akreditasi-internasional", "ai", "ar-lrx", "wahyu-ramadhan"]
 slug: "doktor-ilmu-komputer-pertama-uin-mataram-asesmen-acquin-30-prodi"
 image: "https://ntbsatu.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.00.34.jpeg"
+faq:
+  - q: "Siapa Doktor Ilmu Komputer pertama UIN Mataram?"
+    a: "Dr. Ir. Wahyu Ramadhan, S.T., M.Kom., IPM., ASEAN Eng., dosen Teknologi Informasi UIN Mataram. Ia meraih gelar doktor Ilmu Komputer dengan predikat cum laude dari Universitas Dian Nuswantoro (Udinus) Semarang."
+  - q: "Apa itu asesmen ACQUIN di UIN Mataram?"
+    a: "ACQUIN adalah lembaga akreditasi internasional dari Jerman. Pada 2-11 Desember 2026, enam asesor internasional menilai 30 program studi UIN Mataram menuju standar mutu internasional."
+  - q: "Apa topik disertasi Wahyu Ramadhan?"
+    a: "Model hibrida AR-LRX yang menggabungkan Linear Regression dan XGBoost untuk memprediksi kebutuhan obat farmasi, dibimbing Prof. Dr. Ir. Edi Noersasongko, M.Kom. beserta dua ko-promotor."
 ---
 
 # Doktor Ilmu Komputer Pertama UIN Mataram Jadi Amunisi Baru Menuju Standar Mutu Internasional
@@ -49,3 +56,17 @@ Asesmen ACQUIN terhadap 30 program studi itu sendiri masih berjalan hingga 11 De
 
 ---
 *Sumber berita: [NTBSatu](https://ntbsatu.com/advertorial/adminntbsatu/bertepatan-dengan-asesmen-acquin-30-prodi-doktor-ilmu-komputer-pertama-uin-mataram-jadi-amunisi-baru-menuju-standar-mutu-internasional/) — "Bertepatan dengan Asesmen ACQUIN 30 Prodi, Doktor Ilmu Komputer Pertama UIN Mataram Jadi Amunisi Baru Menuju Standar Mutu Internasional", 4 Desember 2026. Ditulis ulang dengan gaya Si Kembar Anas (Alya & Olya).*
+
+## Pertanyaan Umum (FAQ)
+
+### Siapa Doktor Ilmu Komputer pertama UIN Mataram?
+
+Dr. Ir. Wahyu Ramadhan, S.T., M.Kom., IPM., ASEAN Eng., dosen Teknologi Informasi UIN Mataram. Ia meraih gelar doktor Ilmu Komputer dengan predikat cum laude dari Universitas Dian Nuswantoro (Udinus) Semarang.
+
+### Apa itu asesmen ACQUIN di UIN Mataram?
+
+ACQUIN adalah lembaga akreditasi internasional dari Jerman. Pada 2-11 Desember 2026, enam asesor internasional menilai 30 program studi UIN Mataram menuju standar mutu internasional.
+
+### Apa topik disertasi Wahyu Ramadhan?
+
+Model hibrida AR-LRX yang menggabungkan Linear Regression dan XGBoost untuk memprediksi kebutuhan obat farmasi, dibimbing Prof. Dr. Ir. Edi Noersasongko, M.Kom. beserta dua ko-promotor.

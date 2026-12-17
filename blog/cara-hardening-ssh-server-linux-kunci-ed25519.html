@@ -33,6 +33,7 @@
 
   <!-- Canonical URL (Dynamic fallback) -->
   <link id="canonicalLink" rel="canonical" href="https://baca.readme.id/blog/cara-hardening-ssh-server-linux-kunci-ed25519.html" />
+  <link rel="alternate" type="text/plain" title="llms.txt" href="../llms.txt" />
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="../assets/css/style.css?v=1.0.4" />
@@ -44,31 +45,116 @@
   <!-- JSON-LD Structured Data Container (Injected via article.js) -->
   <script id="structuredData" type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "headline": "Cara Hardening SSH di Server Linux: Nonaktifkan Login Password, Pakai Kunci Ed25519",
-  "description": "Panduan hardening SSH di Debian/Ubuntu: login pakai kunci Ed25519, matikan password authentication, batasi user, dan pasang Fail2ban agar brute force langsung diblokir.",
-  "image": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg",
-  "datePublished": "2026-11-15",
-  "dateModified": "2026-11-15",
-  "inLanguage": "id-ID",
-  "articleSection": "Tutorial",
-  "keywords": "ssh, hardening, linux, ed25519, fail2ban, server",
-  "author": {
-    "@type": "Person",
-    "name": "Duscha Olya Arta Anas"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Isekai ID",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg"
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://baca.readme.id/blog/cara-hardening-ssh-server-linux-kunci-ed25519.html#article",
+      "headline": "Cara Hardening SSH di Server Linux: Nonaktifkan Login Password, Pakai Kunci Ed25519",
+      "description": "Panduan hardening SSH di Debian/Ubuntu: login pakai kunci Ed25519, matikan password authentication, batasi user, dan pasang Fail2ban agar brute force langsung diblokir.",
+      "image": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg",
+      "datePublished": "2026-11-15",
+      "dateModified": "2026-11-15",
+      "inLanguage": "id-ID",
+      "articleSection": "Tutorial",
+      "keywords": "ssh, hardening, linux, ed25519, fail2ban, server",
+      "wordCount": 705,
+      "author": {
+        "@type": "Person",
+        "name": "Duscha Olya Arta Anas",
+        "url": "https://baca.readme.id/tentang/",
+        "sameAs": [
+          "https://www.instagram.com/olyathetwins"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Isekai ID",
+        "url": "https://baca.readme.id/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg"
+        },
+        "sameAs": [
+          "https://www.instagram.com/alyathetwins",
+          "https://www.instagram.com/olyathetwins",
+          "https://github.com/diona-katzlein/diona-blog"
+        ]
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://baca.readme.id/blog/cara-hardening-ssh-server-linux-kunci-ed25519.html"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#articleTitle",
+          "#articleMeta"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://baca.readme.id/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://baca.readme.id/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cara Hardening SSH di Server Linux: Nonaktifkan Login Password, Pakai Kunci Ed25519",
+          "item": "https://baca.readme.id/blog/cara-hardening-ssh-server-linux-kunci-ed25519.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://baca.readme.id/blog/cara-hardening-ssh-server-linux-kunci-ed25519.html#faq",
+      "inLanguage": "id-ID",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah aman menonaktifkan login password SSH?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aman dan justru dianjurkan, asalkan login kunci Ed25519 sudah teruji berhasil di sesi terpisah sebelum password authentication dimatikan. Dengan begitu brute force password tidak lagi punya pintu masuk."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa itu kunci Ed25519 dan kenapa dipilih?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ed25519 adalah algoritma kunci publik modern yang cepat, ringkas, dan kuat. Dibanding RSA lama, kuncinya jauh lebih pendek tetapi keamanannya setara atau lebih baik, sehingga jadi pilihan utama untuk SSH saat ini."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah mengganti port SSH perlu dilakukan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Opsional. Pindah port mengurangi noise log dari bot pemindai, tetapi bukan pengaman utama. Pengaman sebenarnya adalah login kunci, membatasi user, Fail2ban, dan firewall."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa fungsi Fail2ban untuk SSH?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fail2ban memantau log login gagal dan otomatis memblokir alamat IP penyerang untuk sementara. Kombinasi login kunci dan Fail2ban membuat brute force SSH praktis tidak berguna."
+          }
+        }
+      ]
     }
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://baca.readme.id/blog/cara-hardening-ssh-server-linux-kunci-ed25519.html"
-  }
+  ]
 }</script>
 </head>
 <body>
@@ -134,7 +220,7 @@
         <header class="article-header">
           <div id="articleTags" class="tags"><span class="tag">#ssh</span><span class="tag">#hardening</span><span class="tag">#linux</span><span class="tag">#ed25519</span><span class="tag">#fail2ban</span><span class="tag">#server</span></div>
           <h1 id="articleTitle">Cara Hardening SSH di Server Linux: Nonaktifkan Login Password, Pakai Kunci Ed25519</h1>
-          <p id="articleMeta" class="meta"><i class="fa-regular fa-calendar-days"></i> 15 Nov 2026 &nbsp;·&nbsp; <i class="fa-solid fa-folder-open"></i> Tutorial &nbsp;·&nbsp; <i class="fa-regular fa-clock"></i> 3 min read</p>
+          <p id="articleMeta" class="meta"><i class="fa-regular fa-calendar-days"></i> 15 Nov 2026 &nbsp;·&nbsp; <i class="fa-solid fa-folder-open"></i> Tutorial &nbsp;·&nbsp; <i class="fa-regular fa-clock"></i> 4 min read</p>
         </header>
         
         <!-- Article Cover Image -->

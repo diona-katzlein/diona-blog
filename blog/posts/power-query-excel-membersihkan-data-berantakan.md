@@ -6,6 +6,15 @@ date: "2026-11-15"
 category: "Tutorial"
 tags: ["excel", "power-query", "data", "tutorial", "office"]
 slug: "power-query-excel-membersihkan-data-berantakan"
+faq:
+  - q: "Apa itu Power Query di Excel?"
+    a: "Power Query adalah fitur Excel untuk mengambil dan membersihkan data secara berulang tanpa rumus. Sekali langkah pembersihan disusun, data baru tinggal di-refresh dan hasilnya langsung rapi."
+  - q: "Bagaimana cara membersihkan data berantakan di Excel tanpa rumus?"
+    a: "Masukkan data ke Power Query, lalu gunakan menu transform: Trim untuk spasi berlebih, ubah tipe data untuk tanggal, seragamkan format nomor HP, dan Remove Duplicates untuk data ganda. Terakhir muat hasilnya ke sheet."
+  - q: "Kapan memakai Power Query dan kapan rumus biasa?"
+    a: "Power Query cocok untuk pembersihan data yang berulang dan bervolume besar. Rumus biasa lebih cocok untuk hitungan sekali jalan di dalam tabel yang sudah rapi."
+  - q: "Apakah langkah Power Query harus diulang setiap ada data baru?"
+    a: "Tidak. Langkah pembersihan tersimpan sebagai query; saat data sumber berubah, cukup klik Refresh dan seluruh langkah dijalankan ulang otomatis."
 ---
 
 # Power Query Excel: Membersihkan Data Berantakan Tanpa Rumus Rumit
@@ -66,3 +75,21 @@ Klik **Home → Close & Load**. Tabel bersih muncul di sheet baru. Dan ini bagia
 Gunakan Power Query untuk **membersihkan dan menggabungkan data** — pekerjaan yang berulang dan sumbernya berubah-ubah. Gunakan rumus (XLOOKUP, SUMIFS, dan kawan-kawan) untuk **perhitungan dan analisis** di atas data yang sudah bersih. Keduanya saling melengkapi: Power Query menyiapkan meja, rumus memasak di atasnya.
 
 Kalau pekerjaan Anda melibatkan laporan berkala — rekap bulanan, data pasien, atau laporan keuangan — luangkan satu jam mempelajari Power Query. Jam itu akan kembali berkali-kali lipat dalam bentuk sore yang tidak lagi habis untuk bersih-bersih data.
+
+## Pertanyaan Umum (FAQ)
+
+### Apa itu Power Query di Excel?
+
+Power Query adalah fitur Excel untuk mengambil dan membersihkan data secara berulang tanpa rumus. Sekali langkah pembersihan disusun, data baru tinggal di-refresh dan hasilnya langsung rapi.
+
+### Bagaimana cara membersihkan data berantakan di Excel tanpa rumus?
+
+Masukkan data ke Power Query, lalu gunakan menu transform: Trim untuk spasi berlebih, ubah tipe data untuk tanggal, seragamkan format nomor HP, dan Remove Duplicates untuk data ganda. Terakhir muat hasilnya ke sheet.
+
+### Kapan memakai Power Query dan kapan rumus biasa?
+
+Power Query cocok untuk pembersihan data yang berulang dan bervolume besar. Rumus biasa lebih cocok untuk hitungan sekali jalan di dalam tabel yang sudah rapi.
+
+### Apakah langkah Power Query harus diulang setiap ada data baru?
+
+Tidak. Langkah pembersihan tersimpan sebagai query; saat data sumber berubah, cukup klik Refresh dan seluruh langkah dijalankan ulang otomatis.

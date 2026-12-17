@@ -6,6 +6,15 @@ date: "2026-12-05"
 category: "Tutorial"
 tags: ["have-i-been-pwned", "hibp", "data-breach", "keamanan", "tutorial"]
 slug: "have-i-been-pwned-apakah-aman"
+faq:
+  - q: "Apakah Have I Been Pwned aman dipakai?"
+    a: "Ya. Have I Been Pwned adalah layanan sah yang dikelola Troy Hunt, pakar keamanan asal Australia, dan datanya dipakai Mozilla Firefox Monitor serta banyak perusahaan keamanan."
+  - q: "Apakah alamat email saya disimpan saat dicek di HIBP?"
+    a: "Menurut operatornya, alamat email yang dicari tidak disimpan. Pencarian hanya mencocokkan email Anda dengan katalog breach yang sudah ada."
+  - q: "Bagaimana cara kerja cek password bocor di HIBP?"
+    a: "Fitur Pwned Passwords memakai k-anonymity: hanya awalan hash kata sandi yang dikirim, bukan kata sandinya. Jadi kata sandi Anda tidak pernah meninggalkan perangkat secara utuh."
+  - q: "Apa batasan Have I Been Pwned?"
+    a: "HIBP hanya memuat breach yang sudah diketahui dan terverifikasi. Hasil bersih bukan jaminan email tidak pernah bocor, jadi tetap pakai kata sandi unik dan 2FA."
 ---
 
 # Have I Been Pwned Apakah Aman? Ini Penjelasan Lengkapnya
@@ -43,3 +52,21 @@ Biar ekspektasinya lurus, ini batasannya:
 Boleh — dan justru dianjurkan. Mengecek email di HIBP adalah salah satu cara paling cepat untuk tahu apakah kamu perlu mengganti password dan mengaktifkan verifikasi dua langkah. Kalau hasil cek menunjukkan emailmu bocor, ikuti panduan [Cara Cek Apakah Email Kamu Bocor di Data Breach (Have I Been Pwned)](/blog/cara-cek-email-bocor-data-breach-have-i-been-pwned.html) — di sana ada 4 langkah yang harus dilakukan setelah ketahuan bocor.
 
 Satu kalimat penutup: situs yang meminta emailmu untuk dicek memang harus dicurigai — dan HIBP adalah contoh situs yang lolos dari kecurigaan itu karena rekam jejaknya yang panjang dan transparan.
+
+## Pertanyaan Umum (FAQ)
+
+### Apakah Have I Been Pwned aman dipakai?
+
+Ya. Have I Been Pwned adalah layanan sah yang dikelola Troy Hunt, pakar keamanan asal Australia, dan datanya dipakai Mozilla Firefox Monitor serta banyak perusahaan keamanan.
+
+### Apakah alamat email saya disimpan saat dicek di HIBP?
+
+Menurut operatornya, alamat email yang dicari tidak disimpan. Pencarian hanya mencocokkan email Anda dengan katalog breach yang sudah ada.
+
+### Bagaimana cara kerja cek password bocor di HIBP?
+
+Fitur Pwned Passwords memakai k-anonymity: hanya awalan hash kata sandi yang dikirim, bukan kata sandinya. Jadi kata sandi Anda tidak pernah meninggalkan perangkat secara utuh.
+
+### Apa batasan Have I Been Pwned?
+
+HIBP hanya memuat breach yang sudah diketahui dan terverifikasi. Hasil bersih bukan jaminan email tidak pernah bocor, jadi tetap pakai kata sandi unik dan 2FA.

@@ -35,7 +35,7 @@
     "description": "Ringkasan data breach terbaru dari katalog Have I Been Pwned per 2026-12-17 dalam Bahasa Indonesia: jumlah akun terdampak, jenis data yang bocor, breach terkait Indonesia, dan berita breach — lengkap dengan credit sumber.",
     "image": "/assets/images/infostealer.png",
     "author": "Isekai ID",
-    "readingTime": "6 min read"
+    "readingTime": "7 min read"
   },
   {
     "title": "KEV Terbaru 2026-12-17: Kerentanan yang Terbukti Dieksploitasi Aktif / Latest Known Exploited Vulnerabilities",
@@ -54,7 +54,7 @@
     "description": "Daftar KEV terbaru dari katalog CISA per 2026-12-17: kerentanan yang sudah dipakai penyerang di dunia nyata, lengkap vendor, produk, tenggat CISA, dan ringkasan Bahasa Indonesia.",
     "image": "/assets/images/cpanel-vulnerability.jpg",
     "author": "Alya Nadzira Arta Anas",
-    "readingTime": "4 min read"
+    "readingTime": "5 min read"
   },
   {
     "title": "CVE Terbaru 2026-12-16: 50 Kerentanan Kritis CVSS ≥ 9.0 / Latest Critical CVEs",
@@ -700,7 +700,7 @@
     "description": "Change email artinya ganti email. Bedakan alamat Gmail yang tidak bisa diganti dengan email akun Google non-Gmail dan email pemulihan — plus cara menggantinya dengan aman.",
     "image": "/assets/images/cpanel-vulnerability.jpg",
     "author": "Alya Nadzira Arta Anas",
-    "readingTime": "3 min read"
+    "readingTime": "4 min read"
   },
   {
     "title": "CVE Terbaru 2026-12-05: 50 Kerentanan Kritis CVSS ≥ 9.0 / Latest Critical CVEs",
@@ -758,7 +758,7 @@
     "description": "UIN Mataram kini punya Doktor Ilmu Komputer pertama, Dr. Wahyu Ramadhan, tepat saat ACQUIN mengasesmen 30 prodi pada 2–11 Desember 2026. Simak riset AI AR-LRX dan rekam jejaknya.",
     "image": "https://ntbsatu.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-14.00.34.jpeg",
     "author": "Alya Nadzira Arta Anas",
-    "readingTime": "4 min read"
+    "readingTime": "5 min read"
   },
   {
     "title": "Have I Been Pwned Apakah Aman? Ini Penjelasan Lengkapnya",
@@ -815,7 +815,7 @@
     "description": "Oh no — pwned artinya emailmu ditemukan dalam kebocoran data. Ini arti lengkap pesan Have I Been Pwned itu dan 5 langkah yang harus dilakukan.",
     "image": "/assets/images/cpanel-vulnerability.jpg",
     "author": "Isekai ID",
-    "readingTime": "3 min read"
+    "readingTime": "4 min read"
   },
   {
     "title": "CVE Terbaru 2026-12-04: 50 Kerentanan Kritis CVSS ≥ 9.0 / Latest Critical CVEs",
@@ -1937,7 +1937,7 @@
     "description": "Panduan hardening SSH di Debian/Ubuntu: login pakai kunci Ed25519, matikan password authentication, batasi user, dan pasang Fail2ban agar brute force langsung diblokir.",
     "image": "/assets/images/cpanel-vulnerability.jpg",
     "author": "Duscha Olya Arta Anas",
-    "readingTime": "3 min read"
+    "readingTime": "4 min read"
   },
   {
     "title": "Cara Setting WireGuard di MikroTik untuk Akses Server Lokal dari Mana Saja",
@@ -2014,7 +2014,7 @@
     "description": "Panduan ISO/IEC 27001:2022 untuk pemula: langkah risk assessment, matriks likelihood x impact, empat opsi treatment, dan cara menyusun Statement of Applicability.",
     "image": "/assets/images/cpanel-vulnerability.jpg",
     "author": "Alya Nadzira Arta Anas",
-    "readingTime": "4 min read"
+    "readingTime": "5 min read"
   },
   {
     "title": "KEV Terbaru 2026-11-15: Kerentanan yang Terbukti Dieksploitasi Aktif / Latest Known Exploited Vulnerabilities",

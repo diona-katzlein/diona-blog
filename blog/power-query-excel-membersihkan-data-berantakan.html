@@ -33,6 +33,7 @@
 
   <!-- Canonical URL (Dynamic fallback) -->
   <link id="canonicalLink" rel="canonical" href="https://baca.readme.id/blog/power-query-excel-membersihkan-data-berantakan.html" />
+  <link rel="alternate" type="text/plain" title="llms.txt" href="../llms.txt" />
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="../assets/css/style.css?v=1.0.4" />
@@ -44,31 +45,116 @@
   <!-- JSON-LD Structured Data Container (Injected via article.js) -->
   <script id="structuredData" type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "headline": "Power Query Excel: Membersihkan Data Berantakan Tanpa Rumus Rumit",
-  "description": "Panduan Power Query di Excel: ubah data berantakan (duplikat, spasi, format tanggal campur) jadi tabel rapi yang bisa di-refresh sekali klik — tanpa rumus bersarang.",
-  "image": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg",
-  "datePublished": "2026-11-15",
-  "dateModified": "2026-11-15",
-  "inLanguage": "id-ID",
-  "articleSection": "Tutorial",
-  "keywords": "excel, power-query, data, tutorial, office",
-  "author": {
-    "@type": "Person",
-    "name": "Alya Nadzira Arta Anas"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Isekai ID",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg"
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://baca.readme.id/blog/power-query-excel-membersihkan-data-berantakan.html#article",
+      "headline": "Power Query Excel: Membersihkan Data Berantakan Tanpa Rumus Rumit",
+      "description": "Panduan Power Query di Excel: ubah data berantakan (duplikat, spasi, format tanggal campur) jadi tabel rapi yang bisa di-refresh sekali klik — tanpa rumus bersarang.",
+      "image": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg",
+      "datePublished": "2026-11-15",
+      "dateModified": "2026-11-15",
+      "inLanguage": "id-ID",
+      "articleSection": "Tutorial",
+      "keywords": "excel, power-query, data, tutorial, office",
+      "wordCount": 786,
+      "author": {
+        "@type": "Person",
+        "name": "Alya Nadzira Arta Anas",
+        "url": "https://baca.readme.id/tentang/",
+        "sameAs": [
+          "https://www.instagram.com/alyathetwins"
+        ]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Isekai ID",
+        "url": "https://baca.readme.id/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg"
+        },
+        "sameAs": [
+          "https://www.instagram.com/alyathetwins",
+          "https://www.instagram.com/olyathetwins",
+          "https://github.com/diona-katzlein/diona-blog"
+        ]
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://baca.readme.id/blog/power-query-excel-membersihkan-data-berantakan.html"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#articleTitle",
+          "#articleMeta"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://baca.readme.id/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://baca.readme.id/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Power Query Excel: Membersihkan Data Berantakan Tanpa Rumus Rumit",
+          "item": "https://baca.readme.id/blog/power-query-excel-membersihkan-data-berantakan.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://baca.readme.id/blog/power-query-excel-membersihkan-data-berantakan.html#faq",
+      "inLanguage": "id-ID",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apa itu Power Query di Excel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Power Query adalah fitur Excel untuk mengambil dan membersihkan data secara berulang tanpa rumus. Sekali langkah pembersihan disusun, data baru tinggal di-refresh dan hasilnya langsung rapi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bagaimana cara membersihkan data berantakan di Excel tanpa rumus?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Masukkan data ke Power Query, lalu gunakan menu transform: Trim untuk spasi berlebih, ubah tipe data untuk tanggal, seragamkan format nomor HP, dan Remove Duplicates untuk data ganda. Terakhir muat hasilnya ke sheet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kapan memakai Power Query dan kapan rumus biasa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Power Query cocok untuk pembersihan data yang berulang dan bervolume besar. Rumus biasa lebih cocok untuk hitungan sekali jalan di dalam tabel yang sudah rapi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah langkah Power Query harus diulang setiap ada data baru?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tidak. Langkah pembersihan tersimpan sebagai query; saat data sumber berubah, cukup klik Refresh dan seluruh langkah dijalankan ulang otomatis."
+          }
+        }
+      ]
     }
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://baca.readme.id/blog/power-query-excel-membersihkan-data-berantakan.html"
-  }
+  ]
 }</script>
 </head>
 <body>

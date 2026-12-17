@@ -33,6 +33,7 @@
 
   <!-- Canonical URL (Dynamic fallback) -->
   <link id="canonicalLink" rel="canonical" href="https://baca.readme.id/blog/oh-no-pwned-artinya-yang-harus-dilakukan.html" />
+  <link rel="alternate" type="text/plain" title="llms.txt" href="../llms.txt" />
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="../assets/css/style.css?v=1.0.4" />
@@ -44,31 +45,105 @@
   <!-- JSON-LD Structured Data Container (Injected via article.js) -->
   <script id="structuredData" type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "headline": "Oh No — Pwned! Artinya dan Yang Harus Dilakukan Saat Email Ketahuan Bocor",
-  "description": "Oh no — pwned artinya emailmu ditemukan dalam kebocoran data. Ini arti lengkap pesan Have I Been Pwned itu dan 5 langkah yang harus dilakukan.",
-  "image": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg",
-  "datePublished": "2026-12-05",
-  "dateModified": "2026-12-05",
-  "inLanguage": "id-ID",
-  "articleSection": "Tutorial",
-  "keywords": "have-i-been-pwned, hibp, pwned, data-breach, keamanan",
-  "author": {
-    "@type": "Person",
-    "name": "Isekai ID"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Isekai ID",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg"
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://baca.readme.id/blog/oh-no-pwned-artinya-yang-harus-dilakukan.html#article",
+      "headline": "Oh No — Pwned! Artinya dan Yang Harus Dilakukan Saat Email Ketahuan Bocor",
+      "description": "Oh no — pwned artinya emailmu ditemukan dalam kebocoran data. Ini arti lengkap pesan Have I Been Pwned itu dan 5 langkah yang harus dilakukan.",
+      "image": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg",
+      "datePublished": "2026-12-05",
+      "dateModified": "2026-12-05",
+      "inLanguage": "id-ID",
+      "articleSection": "Tutorial",
+      "keywords": "have-i-been-pwned, hibp, pwned, data-breach, keamanan",
+      "wordCount": 616,
+      "author": {
+        "@type": "Person",
+        "name": "Isekai ID",
+        "url": "https://baca.readme.id/tentang/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Isekai ID",
+        "url": "https://baca.readme.id/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://baca.readme.id/assets/images/cpanel-vulnerability.jpg"
+        },
+        "sameAs": [
+          "https://www.instagram.com/alyathetwins",
+          "https://www.instagram.com/olyathetwins",
+          "https://github.com/diona-katzlein/diona-blog"
+        ]
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://baca.readme.id/blog/oh-no-pwned-artinya-yang-harus-dilakukan.html"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "#articleTitle",
+          "#articleMeta"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://baca.readme.id/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://baca.readme.id/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Oh No — Pwned! Artinya dan Yang Harus Dilakukan Saat Email Ketahuan Bocor",
+          "item": "https://baca.readme.id/blog/oh-no-pwned-artinya-yang-harus-dilakukan.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://baca.readme.id/blog/oh-no-pwned-artinya-yang-harus-dilakukan.html#faq",
+      "inLanguage": "id-ID",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Oh no — pwned! artinya apa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Artinya alamat email Anda ditemukan di dalam data breach yang tercatat di Have I Been Pwned. Pesan ini bukan berarti akun Anda sedang diretas saat ini, melainkan datanya pernah bocor dari suatu layanan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa yang harus dilakukan setelah email ketahuan pwned?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ganti kata sandi layanan yang bocor dan yang memakai kata sandi sama, aktifkan verifikasi dua langkah (2FA), periksa aktivitas login mencurigakan, dan waspadai phishing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa arti Good news — no pwnage found?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Artinya email Anda tidak ditemukan di breach mana pun yang tercatat di Have I Been Pwned saat ini. Tetap gunakan kata sandi unik dan 2FA karena breach baru bisa muncul kapan saja."
+          }
+        }
+      ]
     }
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://baca.readme.id/blog/oh-no-pwned-artinya-yang-harus-dilakukan.html"
-  }
+  ]
 }</script>
 </head>
 <body>
@@ -134,7 +209,7 @@
         <header class="article-header">
           <div id="articleTags" class="tags"><span class="tag">#have-i-been-pwned</span><span class="tag">#hibp</span><span class="tag">#pwned</span><span class="tag">#data-breach</span><span class="tag">#keamanan</span></div>
           <h1 id="articleTitle">Oh No — Pwned! Artinya dan Yang Harus Dilakukan Saat Email Ketahuan Bocor</h1>
-          <p id="articleMeta" class="meta"><i class="fa-regular fa-calendar-days"></i> 5 Des 2026 &nbsp;·&nbsp; <i class="fa-solid fa-folder-open"></i> Tutorial &nbsp;·&nbsp; <i class="fa-regular fa-clock"></i> 3 min read</p>
+          <p id="articleMeta" class="meta"><i class="fa-regular fa-calendar-days"></i> 5 Des 2026 &nbsp;·&nbsp; <i class="fa-solid fa-folder-open"></i> Tutorial &nbsp;·&nbsp; <i class="fa-regular fa-clock"></i> 4 min read</p>
         </header>
         
         <!-- Article Cover Image -->

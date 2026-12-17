@@ -6,6 +6,15 @@ date: "2026-11-15"
 category: "Tutorial"
 tags: ["mikrotik", "wireguard", "vpn", "routeros", "jaringan"]
 slug: "cara-setting-wireguard-mikrotik-akses-server-lokal"
+faq:
+  - q: "Apa itu WireGuard dan kenapa dipakai di MikroTik?"
+    a: "WireGuard adalah protokol VPN modern yang ringan dan cepat, didukung RouterOS v7. Dengan WireGuard, Anda bisa mengakses server dan perangkat lokal dari mana saja seolah berada di jaringan kantor atau rumah."
+  - q: "Port berapa yang dipakai WireGuard di MikroTik?"
+    a: "Secara bawaan UDP 51820, tetapi bisa diganti. Port tersebut harus dibuka di firewall MikroTik (chain input) agar klien dari internet bisa terhubung."
+  - q: "Apakah WireGuard aman untuk akses server lokal?"
+    a: "Aman bila kunci privat tiap peer dijaga dan hanya peer terdaftar yang diizinkan. Batasi juga alamat yang boleh diakses peer lewat allowed-address agar tidak membuka seluruh jaringan."
+  - q: "Apa beda WireGuard dengan VPN lama seperti PPTP?"
+    a: "PPTP sudah usang dan enkripsinya lemah. WireGuard memakai kriptografi modern, koneksinya lebih cepat, dan konfigurasinya jauh lebih sederhana."
 ---
 
 # Cara Setting WireGuard di MikroTik untuk Akses Server Lokal dari Mana Saja
@@ -106,3 +115,21 @@ Kalau handshake tidak pernah terjadi, periksa tiga hal: port UDP 13231 sudah ter
 4. **Catat semua peer.** Simpan daftar peer dan alamatnya di dokumentasi, supaya saat ada perangkat hilang Anda tahu persis peer mana yang harus dicabut.
 
 Dengan WireGuard, server lokal Anda tetap lokal — tidak ada port layanan yang menghadap internet — tapi tetap bisa dijangkau dari mana saja, seaman berada di ruangan yang sama. Kombinasikan dengan [hardening SSH](/blog/cara-hardening-ssh-server-linux-kunci-ed25519.html) di servernya, dan akses jarak jauh Anda sudah berlapis dua.
+
+## Pertanyaan Umum (FAQ)
+
+### Apa itu WireGuard dan kenapa dipakai di MikroTik?
+
+WireGuard adalah protokol VPN modern yang ringan dan cepat, didukung RouterOS v7. Dengan WireGuard, Anda bisa mengakses server dan perangkat lokal dari mana saja seolah berada di jaringan kantor atau rumah.
+
+### Port berapa yang dipakai WireGuard di MikroTik?
+
+Secara bawaan UDP 51820, tetapi bisa diganti. Port tersebut harus dibuka di firewall MikroTik (chain input) agar klien dari internet bisa terhubung.
+
+### Apakah WireGuard aman untuk akses server lokal?
+
+Aman bila kunci privat tiap peer dijaga dan hanya peer terdaftar yang diizinkan. Batasi juga alamat yang boleh diakses peer lewat allowed-address agar tidak membuka seluruh jaringan.
+
+### Apa beda WireGuard dengan VPN lama seperti PPTP?
+
+PPTP sudah usang dan enkripsinya lemah. WireGuard memakai kriptografi modern, koneksinya lebih cepat, dan konfigurasinya jauh lebih sederhana.
