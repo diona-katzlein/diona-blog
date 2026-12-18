@@ -1,6 +1,92 @@
 {
-  "generated": "2026-12-18 18:15 WITA",
+  "generated": "2026-12-19 06:25 WITA",
   "items": [
+    {
+      "id": "CVE-2026-155121",
+      "published": "2026-12-18T15:18:32.687",
+      "lastModified": "2026-12-18T16:18:16.417",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in user and mailbox management functions. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.",
+      "references": [
+        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+      ],
+      "cve_id": "CVE-2026-155121"
+    },
+    {
+      "id": "CVE-2026-155120",
+      "published": "2026-12-18T15:18:32.517",
+      "lastModified": "2026-12-18T15:18:32.517",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
+      "description": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the integrity and availability of the system.",
+      "references": [
+        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+      ],
+      "cve_id": "CVE-2026-155120"
+    },
+    {
+      "id": "CVE-2026-128899",
+      "published": "2026-12-18T14:18:02.317",
+      "lastModified": "2026-12-18T19:17:49.477",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
+      "description": "External control of file name or path vulnerability in Secomea GateManager allows File Manipulation.\n\nThis issue affects GateManager: 11.9.626463021;0.",
+      "references": [
+        "https://www.secomea.com/support/cybersecurity-advisory/"
+      ],
+      "cve_id": "CVE-2026-128899"
+    },
+    {
+      "id": "CVE-2026-128897",
+      "published": "2026-12-18T14:18:01.980",
+      "lastModified": "2026-12-18T19:17:48.673",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "Server-Side request forgery (SSRF) vulnerability in Secomea GateManager allows Server Side Request Forgery.\n\nThis issue affects GateManager: 11.9.626463021;0.",
+      "references": [
+        "https://www.secomea.com/support/cybersecurity-advisory/"
+      ],
+      "cve_id": "CVE-2026-128897"
+    },
+    {
+      "id": "CVE-2026-155295",
+      "published": "2026-12-18T11:17:57.683",
+      "lastModified": "2026-12-18T11:17:57.960",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing authentication. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used.",
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-155295",
+        "https://vuldb.com/submit/1138248",
+        "https://vuldb.com/vuln/460950",
+        "https://vuldb.com/vuln/460950/cti",
+        "https://www.totolink.net/"
+      ],
+      "cve_id": "CVE-2026-155295"
+    },
+    {
+      "id": "CVE-2026-155294",
+      "published": "2026-12-18T11:17:57.420",
+      "lastModified": "2026-12-18T16:18:19.147",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A weakness has been identified in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This issue affects some unknown processing of the file /cgi-bin/cstecgi.cgi?t=app of the component shttpd. Executing a manipulation of the argument p can lead to authentication bypass using alternate channel. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks.",
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-155294",
+        "https://vuldb.com/submit/1138247",
+        "https://vuldb.com/vuln/460949",
+        "https://vuldb.com/vuln/460949/cti",
+        "https://www.totolink.net/"
+      ],
+      "cve_id": "CVE-2026-155294"
+    },
     {
       "id": "CVE-2026-152461",
       "published": "2026-12-18T08:17:47.840",
@@ -17,7 +103,7 @@
     {
       "id": "CVE-2026-155217",
       "published": "2026-12-18T07:17:49.213",
-      "lastModified": "2026-12-18T07:17:49.627",
+      "lastModified": "2026-12-18T21:18:17.477",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -34,7 +120,7 @@
     {
       "id": "CVE-2026-149934",
       "published": "2026-12-18T02:17:45.927",
-      "lastModified": "2026-12-18T02:17:45.927",
+      "lastModified": "2026-12-18T18:41:46.040",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -50,7 +136,7 @@
     {
       "id": "CVE-2026-149933",
       "published": "2026-12-18T02:17:45.750",
-      "lastModified": "2026-12-18T02:17:45.750",
+      "lastModified": "2026-12-18T18:41:46.040",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -66,7 +152,7 @@
     {
       "id": "CVE-2026-149932",
       "published": "2026-12-18T02:17:45.547",
-      "lastModified": "2026-12-18T02:17:45.547",
+      "lastModified": "2026-12-18T18:41:46.040",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -82,7 +168,7 @@
     {
       "id": "CVE-2026-144285",
       "published": "2026-12-18T00:17:47.107",
-      "lastModified": "2026-12-18T00:17:47.107",
+      "lastModified": "2026-12-18T18:42:06.173",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -114,7 +200,7 @@
     {
       "id": "CVE-2026-150577",
       "published": "2026-12-17T15:24:28.700",
-      "lastModified": "2026-12-17T17:12:20.267",
+      "lastModified": "2026-12-18T19:17:56.667",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
@@ -127,7 +213,7 @@
     {
       "id": "CVE-2026-150543",
       "published": "2026-12-17T15:24:25.717",
-      "lastModified": "2026-12-17T17:12:20.267",
+      "lastModified": "2026-12-18T19:17:56.350",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
@@ -188,7 +274,7 @@
     {
       "id": "CVE-2026-153405",
       "published": "2026-12-16T14:20:10.170",
-      "lastModified": "2026-12-16T14:20:10.470",
+      "lastModified": "2026-12-18T18:19:14.303",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -205,7 +291,7 @@
     {
       "id": "CVE-2026-153349",
       "published": "2026-12-16T11:18:04.760",
-      "lastModified": "2026-12-16T11:18:05.197",
+      "lastModified": "2026-12-18T18:19:14.090",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -237,7 +323,7 @@
     {
       "id": "CVE-2026-152164",
       "published": "2026-12-15T16:18:57.700",
-      "lastModified": "2026-12-15T16:18:57.930",
+      "lastModified": "2026-12-18T16:18:09.227",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -288,7 +374,7 @@
     {
       "id": "CVE-2026-152160",
       "published": "2026-12-15T15:18:17.557",
-      "lastModified": "2026-12-15T15:18:17.800",
+      "lastModified": "2026-12-18T16:18:09.003",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -403,7 +489,7 @@
     {
       "id": "CVE-2026-151621",
       "published": "2026-12-15T10:20:06.320",
-      "lastModified": "2026-12-15T10:20:06.613",
+      "lastModified": "2026-12-18T16:18:08.133",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -718,92 +804,6 @@
         "https://vuldb.com/vuln/452364/cti"
       ],
       "cve_id": "CVE-2026-147482"
-    },
-    {
-      "id": "CVE-2026-118044",
-      "published": "2026-12-09T07:19:12.947",
-      "lastModified": "2026-12-09T20:22:09.910",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
-      "description": "The Black-Desk WordPress plugin before 1.10.14 does not perform capability or nonce checks on a request handler and does not validate the database identifiers it receives before using them in schema-altering SQL statements, allowing unauthenticated attackers to delete columns from and rename arbitrary database tables, including WordPress core tables, resulting in data loss and site unavailability.",
-      "references": [
-        "https://wpscan.com/vulnerability/566360c0-665a-477f-a86e-3a5795e09fda/"
-      ],
-      "cve_id": "CVE-2026-118044"
-    },
-    {
-      "id": "CVE-2026-130526",
-      "published": "2026-12-08T19:17:52.967",
-      "lastModified": "2026-12-09T20:23:35.150",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "ColdFusion is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
-      "references": [
-        "https://www.adobe.com/trust/security/products/coldfusion/apsb26-192.html"
-      ],
-      "cve_id": "CVE-2026-130526"
-    },
-    {
-      "id": "CVE-2026-85283",
-      "published": "2026-12-08T17:17:43.103",
-      "lastModified": "2026-12-09T20:30:48.603",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, sanitizeValue in libs/core/src/value-sanitizer.ts handled an array returned by sandboxed code by calling .map() on the untrusted value with a callback from the host realm. A script could return a Proxy over an empty array, which still passes Array.isArray, whose map trap receives the host callback and reads its constructor property to obtain the host Function constructor. Because the property name can be assembled at runtime, the static rule against constructor access does not block this. A sandb",
-      "references": [
-        "https://github.com/agentfront/enclave/commit/5fcc188cbbb2c5953154eb560a508d4a8414c0f7",
-        "https://github.com/agentfront/enclave/pull/71",
-        "https://github.com/agentfront/enclave/releases/tag/v2.15.0",
-        "https://github.com/agentfront/enclave/security/advisories/GHSA-6mpw-63xj-mghh"
-      ],
-      "cve_id": "CVE-2026-85283"
-    },
-    {
-      "id": "CVE-2026-85282",
-      "published": "2026-12-08T17:17:42.923",
-      "lastModified": "2026-12-09T20:30:48.423",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, createSecureProxy in libs/core/src/double-vm/parent-vm-bootstrap.ts re-wrapped values obtained through its get trap but defined no apply trap, so the return value of a call to a wrapped function reached the sandbox without being wrapped. Calling .then() on the secure proxy returned by callTool() therefore yielded a raw host Promise. By walking the prototype chain of that object, with property names assembled at runtime to evade the static metaprogramming and constructor access rules, a sandboxed ",
-      "references": [
-        "https://github.com/agentfront/enclave/commit/5fcc188cbbb2c5953154eb560a508d4a8414c0f7",
-        "https://github.com/agentfront/enclave/pull/71",
-        "https://github.com/agentfront/enclave/releases/tag/v2.15.0",
-        "https://github.com/agentfront/enclave/security/advisories/GHSA-grmc-r8vw-226r"
-      ],
-      "cve_id": "CVE-2026-85282"
-    },
-    {
-      "id": "CVE-2026-126124",
-      "published": "2026-12-08T16:17:56.407",
-      "lastModified": "2026-12-10T22:05:11.227",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) before version 2025.3 Nov 2026 Security Patch, 2025.4 Nov 2026 Security Patch, 2026.1 Nov 2026 Security Patch, and 2026.2 Nov 2026 Security Patch allows a remote unauthenticated attacker to achieve remote code execution.",
-      "references": [
-        "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-ITSM-Multiple-CVEs"
-      ],
-      "cve_id": "CVE-2026-126124"
-    },
-    {
-      "id": "CVE-2026-120164",
-      "published": "2026-12-08T07:17:38.337",
-      "lastModified": "2026-12-14T09:17:49.427",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
-      "description": "SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that should otherwise require authentication. Successful exploitation could allow the attacker to read sensitive backend data and modify records, resulting in a high impact on confidentiality and integrity. There is no impact on availability.",
-      "references": [
-        "https://github.com/kyma-project/api-gateway/security/advisories/GHSA-5gqh-vj87-4rjh",
-        "https://me.sap.com/notes/3850693",
-        "https://url.sap/sapsecuritypatchday"
-      ],
-      "cve_id": "CVE-2026-120164"
     }
   ]
 }
