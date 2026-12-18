@@ -71,16 +71,17 @@ faq:
 
 Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs penerbit.
 
+- **DataBreaches.net** — [HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC](https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/)
+- **DataBreaches.net** — [Switzerland Indicted Two Russian Nationals in 8Base Ransomware Investigation; They Admitted to Crimes](https://databreaches.net/2026/12/17/switzerland-indicted-two-russian-nationals-in-8base-ransomware-investigation-they-admitted-to-crimes/)
 - **DataBreaches.net** — [KR: Wonju disability center hit by ransomware](https://databreaches.net/2026/12/17/kr-wonju-disability-center-hit-by-ransomware/)
 - **DataBreaches.net** — [Alberta government hit by cyberattack, personal data accessed: minister](https://databreaches.net/2026/12/17/alberta-government-hit-by-cyberattack-personal-data-accessed-minister/)
 - **DataBreaches.net** — [UK: Alconbury and Brampton Surgeries statement after data breach](https://databreaches.net/2026/12/17/uk-alconbury-and-brampton-surgeries-statement-after-data-breach/)
 - **DataBreaches.net** — [Exclusive: Two small school districts hacked and leaked; access allegedly linked to credentials found on infostealer logs](https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/)
-- **DataBreaches.net** — [Almost 150,000 hit in latest data leak through VodafoneZiggo’s vendor](https://databreaches.net/2026/12/16/almost-150000-hit-in-latest-data-leak-through-vodafoneziggos-vendor/)
+- **BleepingComputer** — [1Password links November security breach to fake job interview](https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/)
 - **BleepingComputer** — [Booking.com warns of third-party breach exposing ID verification data](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)
 - **BleepingComputer** — [Redis suffers security breach exposing customer database backups](https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/)
 - **BleepingComputer** — [NemesIIS exploitation: From reconnaissance to ransomware](https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/)
 - **BleepingComputer** — [Luxury watchmaker OMEGA discloses data breach impacting customers](https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/)
-- **BleepingComputer** — [Hostelworld data breach exposes guest bookings, contact details](https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/)
 
 ## Pertanyaan Umum (FAQ)
 

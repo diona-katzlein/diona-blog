@@ -1,6 +1,99 @@
 {
-  "generated": "2026-12-18 06:15 WITA",
+  "generated": "2026-12-18 18:15 WITA",
   "items": [
+    {
+      "id": "CVE-2026-152461",
+      "published": "2026-12-18T08:17:47.840",
+      "lastModified": "2026-12-18T08:17:47.993",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "Unrestricted Upload of File with Dangerous Type vulnerability in HustleWP Ultra Addons for Contact Form 7 Pro ultimate-addons-for-contact-form-7-pro allows Upload a Web Shell to a Web Server.This issue affects Ultra Addons for Contact Form 7 Pro: from n/a through 1.8.25.",
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/ultimate-addons-for-contact-form-7-pro/vulnerability/wordpress-ultra-addons-for-contact-form-7-pro-plugin-1-8-25-arbitrary-file-upload-vulnerability?_s_id=cve"
+      ],
+      "cve_id": "CVE-2026-152461"
+    },
+    {
+      "id": "CVE-2026-155217",
+      "published": "2026-12-18T07:17:49.213",
+      "lastModified": "2026-12-18T07:17:49.627",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A security vulnerability has been detected in Tenda HG9 and HG10 3.3.0-250113. This affects the function generic_ate of the file /bin/ate of the component ATE Factory Service. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used.",
+      "references": [
+        "https://github.com/vuln-1/vuln/blob/main/Tenda/HG10_HG9_V3.3.0-250113/report-1.md",
+        "https://vuldb.com/cve/CVE-2026-155217",
+        "https://vuldb.com/submit/1135693",
+        "https://vuldb.com/vuln/460788",
+        "https://vuldb.com/vuln/460788/cti"
+      ],
+      "cve_id": "CVE-2026-155217"
+    },
+    {
+      "id": "CVE-2026-149934",
+      "published": "2026-12-18T02:17:45.927",
+      "lastModified": "2026-12-18T02:17:45.927",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 use hard-coded credentials for Telnet and SNMP access. Telnet is enabled by default, SNMP cannot be disabled, and the factory values are reapplied on a factory reset, allowing an attacker with network access to authenticate using the known values.",
+      "references": [
+        "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
+        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json",
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+        "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware"
+      ],
+      "cve_id": "CVE-2026-149934"
+    },
+    {
+      "id": "CVE-2026-149933",
+      "published": "2026-12-18T02:17:45.750",
+      "lastModified": "2026-12-18T02:17:45.750",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to improper verification of firmware update authenticity, relying only on checksum and hash values rather than a cryptographic signature, which could allow an attacker able to reach the update function to install a modified firmware image that executes with every boot of the device.",
+      "references": [
+        "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
+        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json",
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+        "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware"
+      ],
+      "cve_id": "CVE-2026-149933"
+    },
+    {
+      "id": "CVE-2026-149932",
+      "published": "2026-12-18T02:17:45.547",
+      "lastModified": "2026-12-18T02:17:45.547",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on administrative functions, which could allow an unauthenticated network attacker to control physical relays, restart or reset the device, read stored configuration data including credentials, and perform other administrative actions without restriction, presenting a physical safety risk.",
+      "references": [
+        "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
+        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json",
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+        "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware"
+      ],
+      "cve_id": "CVE-2026-149932"
+    },
+    {
+      "id": "CVE-2026-144285",
+      "published": "2026-12-18T00:17:47.107",
+      "lastModified": "2026-12-18T00:17:47.107",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "Netis Systems MW5360 Router\n contains a hidden, undocumented function in its web management interface, which could allow an unauthenticated remote attacker to gain full administrative control of the device, execute arbitrary commands, and disrupt network connectivity.",
+      "references": [
+        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-06.json",
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+        "https://www.netis-systems.com/about/contact.html"
+      ],
+      "cve_id": "CVE-2026-144285"
+    },
     {
       "id": "CVE-2026-154860",
       "published": "2026-12-17T15:26:08.953",
@@ -711,89 +804,6 @@
         "https://url.sap/sapsecuritypatchday"
       ],
       "cve_id": "CVE-2026-120164"
-    },
-    {
-      "id": "CVE-2026-129561",
-      "published": "2026-12-08T05:18:47.260",
-      "lastModified": "2026-12-10T22:01:44.590",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "SQL Injection Vulnerability in JP1/IT Desktop Management 2.\n\nThis issue affects JP1/IT Desktop Management 2 - Manager: from 10-50 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 11-01 before 13-50-07; Job Management Partner 1/IT Desktop Management 2 - Manager: from 10-50 through 10-50-11.",
-      "references": [
-        "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1138/index.html"
-      ],
-      "cve_id": "CVE-2026-129561"
-    },
-    {
-      "id": "CVE-2026-129560",
-      "published": "2026-12-08T05:18:47.030",
-      "lastModified": "2026-12-10T22:01:44.590",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "External Control of File Name or Path Vulnerability in JP1/IT Desktop Management 2.\n\nThis issue affects JP1/IT Desktop Management 2 - Manager: from 10-50 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 11-01 before 13-50-07; Job Management Partner 1/IT Desktop Management 2 - Manager: from 10-50 through 10-50-11.",
-      "references": [
-        "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1138/index.html"
-      ],
-      "cve_id": "CVE-2026-129560"
-    },
-    {
-      "id": "CVE-2026-129559",
-      "published": "2026-12-08T05:18:46.740",
-      "lastModified": "2026-12-10T22:01:44.590",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2.\n\nThis issue affects JP1/IT Desktop Management 2 - Manager: from 10-50 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 11-01 before 13-50-07; Job Management Partner 1/IT Desktop Management 2 - Manager: from 10-50 through 10-50-11.",
-      "references": [
-        "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1138/index.html"
-      ],
-      "cve_id": "CVE-2026-129559"
-    },
-    {
-      "id": "CVE-2026-129558",
-      "published": "2026-12-08T05:18:46.263",
-      "lastModified": "2026-12-10T22:01:44.590",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L",
-      "description": "Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2.\n\nThis issue affects JP1/IT Desktop Management 2 - Manager: from 10-50 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 11-01 before 13-50-07; Job Management Partner 1/IT Desktop Management 2 - Manager: from 10-50 through 10-50-11.",
-      "references": [
-        "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1138/index.html"
-      ],
-      "cve_id": "CVE-2026-129558"
-    },
-    {
-      "id": "CVE-2026-146731",
-      "published": "2026-12-08T02:18:51.130",
-      "lastModified": "2026-12-08T13:19:12.810",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability was detected in D-Link DCS-931L 1.12.03. Affected by this issue is the function setSystemWizard of the file alphapd of the component Web interface. The manipulation of the argument BonjourName results in os command injection. The attack may be performed from remote. The exploit is now public and may be used. This vulnerability only affects products that are no longer supported by the maintainer.",
-      "references": [
-        "https://github.com/wudipjq/my_vuln/blob/main/D-Link9/vuln_180/180.md",
-        "https://vuldb.com/cve/CVE-2026-146731",
-        "https://vuldb.com/submit/1096653",
-        "https://vuldb.com/vuln/451519",
-        "https://vuldb.com/vuln/451519/cti"
-      ],
-      "cve_id": "CVE-2026-146731"
-    },
-    {
-      "id": "CVE-2026-120171",
-      "published": "2026-12-08T02:18:38.223",
-      "lastModified": "2026-12-09T20:22:58.277",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially resulting in a high impact on the Confidentiality, Integrity, and Availability of the application.",
-      "references": [
-        "https://me.sap.com/notes/3847861",
-        "https://url.sap/sapsecuritypatchday"
-      ],
-      "cve_id": "CVE-2026-120171"
     }
   ]
 }

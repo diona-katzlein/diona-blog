@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18 06:23:38 WITA",
+  "generated": "2026-12-18 18:23:38 WITA",
   "total": 1046,
   "items": [
     {
@@ -181,6 +181,16 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC",
+      "url": "https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "Switzerland Indicted Two Russian Nationals in 8Base Ransomware Investigation; They Admitted to Crimes",
+      "url": "https://databreaches.net/2026/12/17/switzerland-indicted-two-russian-nationals-in-8base-ransomware-investigation-they-admitted-to-crimes/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "KR: Wonju disability center hit by ransomware",
       "url": "https://databreaches.net/2026/12/17/kr-wonju-disability-center-hit-by-ransomware/"
     },
@@ -200,9 +210,9 @@
       "url": "https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "Almost 150,000 hit in latest data leak through VodafoneZiggo’s vendor",
-      "url": "https://databreaches.net/2026/12/16/almost-150000-hit-in-latest-data-leak-through-vodafoneziggos-vendor/"
+      "source": "BleepingComputer",
+      "title": "1Password links November security breach to fake job interview",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
     },
     {
       "source": "BleepingComputer",
@@ -223,11 +233,6 @@
       "source": "BleepingComputer",
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
       "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
     }
   ]
 }
