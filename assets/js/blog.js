@@ -1,13 +1,15 @@
-const POSTS_PER_PAGE = 6;
+const POSTS_PER_BATCH = 9;
 let allPosts = [];
-let currentPage = 1;
+let filteredPosts = [];
+let shownCount = 0;
 
 const postGrid = document.getElementById('postGrid');
-const pagination = document.getElementById('pagination');
 const searchInput = document.getElementById('searchInput');
 const categoryFilter = document.getElementById('categoryFilter');
 const tagFilter = document.getElementById('tagFilter');
 const emptyState = document.getElementById('emptyState');
+const lazySentinel = document.getElementById('lazySentinel');
+const lazyStatus = document.getElementById('lazyStatus');
 
 fetch('./posts.json')
   .then(res => res.json())
@@ -23,19 +25,27 @@ fetch('./posts.json')
 
 [searchInput, categoryFilter, tagFilter].forEach(el => {
   if (el) {
-    el.addEventListener('input', () => {
-      currentPage = 1;
-      render();
-    });
+    el.addEventListener('input', render);
   }
 });
 
+// Lazy loading: batch berikutnya dimuat otomatis saat sentinel
+// di bawah grid masuk viewport (rootMargin memberi jarak muat awal).
+if (lazySentinel && 'IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    if (entries.some(entry => entry.isIntersecting)) {
+      loadMore();
+    }
+  }, { rootMargin: '600px 0px' });
+  observer.observe(lazySentinel);
+}
+
 function populateFilters(posts){
   if (!categoryFilter || !tagFilter) return;
-  
+
   const categories = [...new Set(posts.map(p => p.category).filter(Boolean))].sort();
   const tags = [...new Set(posts.flatMap(p => p.tags || []))].sort();
-  
+
   categories.forEach(category => categoryFilter.append(new Option(category, category)));
   tags.forEach(tag => tagFilter.append(new Option(`#${tag}`, tag)));
 }
@@ -44,36 +54,53 @@ function getFilteredPosts(){
   const keyword = searchInput ? searchInput.value.toLowerCase().trim() : '';
   const category = categoryFilter ? categoryFilter.value : '';
   const tag = tagFilter ? tagFilter.value : '';
-  
+
   return allPosts.filter(post => {
     const haystack = `${post.title} ${post.excerpt} ${post.category} ${(post.tags || []).join(' ')}`.toLowerCase();
-    return (!keyword || haystack.includes(keyword)) && 
-           (!category || post.category === category) && 
+    return (!keyword || haystack.includes(keyword)) &&
+           (!category || post.category === category) &&
            (!tag || (post.tags || []).includes(tag));
   });
 }
 
 function render(){
-  const filtered = getFilteredPosts();
-  const totalPages = Math.max(1, Math.ceil(filtered.length / POSTS_PER_PAGE));
-  
-  if(currentPage > totalPages) currentPage = totalPages;
-  const start = (currentPage - 1) * POSTS_PER_PAGE;
-  const pagePosts = filtered.slice(start, start + POSTS_PER_PAGE);
-  
+  filteredPosts = getFilteredPosts();
+  shownCount = 0;
+  postGrid.innerHTML = '';
+
   if (emptyState) {
-    emptyState.hidden = filtered.length !== 0;
+    emptyState.hidden = filteredPosts.length !== 0;
   }
-  
-  if (filtered.length === 0) {
-    postGrid.innerHTML = '';
-    if (pagination) pagination.innerHTML = '';
+
+  loadMore();
+}
+
+function loadMore(){
+  if (shownCount >= filteredPosts.length) {
+    updateLazyStatus();
     return;
   }
-  
-  postGrid.innerHTML = pagePosts.map(post => {
-    const tagsHtml = (post.tags || []).map(t => `<span class="tag">#${escapeHtml(t)}</span>`).join('');
-    return `
+
+  const batch = filteredPosts.slice(shownCount, shownCount + POSTS_PER_BATCH);
+  shownCount += batch.length;
+  postGrid.insertAdjacentHTML('beforeend', batch.map(postCardHtml).join(''));
+  updateLazyStatus();
+}
+
+function updateLazyStatus(){
+  if (!lazyStatus) return;
+  if (filteredPosts.length === 0) {
+    lazyStatus.textContent = '';
+  } else if (shownCount < filteredPosts.length) {
+    lazyStatus.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> Memuat artikel lainnya…';
+  } else {
+    lazyStatus.textContent = `Semua ${filteredPosts.length} artikel sudah ditampilkan.`;
+  }
+}
+
+function postCardHtml(post){
+  const tagsHtml = (post.tags || []).map(t => `<span class="tag">#${escapeHtml(t)}</span>`).join('');
+  return `
       <article class="post-card">
         <div class="tags">
           <span class="tag" style="border-color: var(--primary-glow); color: var(--primary);">
@@ -89,72 +116,12 @@ function render(){
         </div>
       </article>
     `;
-  }).join('');
-  
-  renderPagination(totalPages);
 }
 
-function renderPagination(totalPages){
-  if (!pagination) return;
-  pagination.innerHTML = '';
-  
-  if (totalPages <= 1) return;
-
-  // Previous Button
-  const prevBtn = document.createElement('button');
-  prevBtn.innerHTML = '<i class="fa-solid fa-angle-left"></i>';
-  prevBtn.disabled = currentPage === 1;
-  prevBtn.ariaLabel = "Halaman sebelumnya";
-  prevBtn.addEventListener('click', () => {
-    if (currentPage > 1) {
-      currentPage--;
-      render();
-      scrollToGridTop();
-    }
-  });
-  pagination.appendChild(prevBtn);
-
-  // Numbered Page Buttons
-  for(let i = 1; i <= totalPages; i++){
-    const button = document.createElement('button');
-    button.textContent = i;
-    button.className = i === currentPage ? 'active' : '';
-    button.addEventListener('click', () => {
-      currentPage = i;
-      render();
-      scrollToGridTop();
-    });
-    pagination.appendChild(button);
-  }
-
-  // Next Button
-  const nextBtn = document.createElement('button');
-  nextBtn.innerHTML = '<i class="fa-solid fa-angle-right"></i>';
-  nextBtn.disabled = currentPage === totalPages;
-  nextBtn.ariaLabel = "Halaman berikutnya";
-  nextBtn.addEventListener('click', () => {
-    if (currentPage < totalPages) {
-      currentPage++;
-      render();
-      scrollToGridTop();
-    }
-  });
-  pagination.appendChild(nextBtn);
+function formatDate(date){
+  return new Intl.DateTimeFormat('id-ID', { dateStyle:'medium' }).format(new Date(date));
 }
 
-function scrollToGridTop() {
-  const scrollTarget = document.querySelector('.blog-shell');
-  if (scrollTarget) {
-    scrollTarget.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  } else {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
-}
-
-function formatDate(date){ 
-  return new Intl.DateTimeFormat('id-ID', { dateStyle:'medium' }).format(new Date(date)); 
-}
-
-function escapeHtml(value){ 
-  return String(value).replace(/[&<>'"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c])); 
+function escapeHtml(value){
+  return String(value).replace(/[&<>'"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]));
 }

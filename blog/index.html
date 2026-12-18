@@ -133,8 +133,9 @@
       <p>Artikel tidak ditemukan. Silakan gunakan kata kunci pencarian yang lain.</p>
     </div>
 
-    <!-- Pagination -->
-    <nav id="pagination" class="pagination" aria-label="Navigasi Halaman"></nav>
+    <!-- Lazy loading: artikel berikutnya dimuat saat scroll mendekati bawah -->
+    <div id="lazySentinel" aria-hidden="true"></div>
+    <p id="lazyStatus" class="lazy-status" role="status"></p>
   </main>
 
   <footer class="footer">
