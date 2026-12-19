@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-19 06:25 WITA",
+  "generated": "2026-12-19 18:14 WITA",
   "items": [
     {
       "id": "CVE-2026-155121",
       "published": "2026-12-18T15:18:32.687",
-      "lastModified": "2026-12-18T16:18:16.417",
+      "lastModified": "2026-12-18T22:32:08.437",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -17,7 +17,7 @@
     {
       "id": "CVE-2026-155120",
       "published": "2026-12-18T15:18:32.517",
-      "lastModified": "2026-12-18T15:18:32.517",
+      "lastModified": "2026-12-18T22:32:08.437",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
@@ -540,7 +540,7 @@
     {
       "id": "CVE-2026-149353",
       "published": "2026-12-15T10:19:57.950",
-      "lastModified": "2026-12-15T15:18:09.430",
+      "lastModified": "2026-12-18T23:23:48.647",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
