@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19 18:22:43 WITA",
+  "generated": "2026-12-20 06:22:45 WITA",
   "total": 1046,
   "items": [
     {
@@ -181,6 +181,16 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "Oxnard Union confirms data breach two weeks after cyberattack",
+      "url": "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "url": "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs",
       "url": "https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/"
     },
@@ -190,24 +200,9 @@
       "url": "https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "Switzerland Indicted Two Russian Nationals in 8Base Ransomware Investigation; They Admitted to Crimes",
-      "url": "https://databreaches.net/2026/12/17/switzerland-indicted-two-russian-nationals-in-8base-ransomware-investigation-they-admitted-to-crimes/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "KR: Wonju disability center hit by ransomware",
-      "url": "https://databreaches.net/2026/12/17/kr-wonju-disability-center-hit-by-ransomware/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "Alberta government hit by cyberattack, personal data accessed: minister",
-      "url": "https://databreaches.net/2026/12/17/alberta-government-hit-by-cyberattack-personal-data-accessed-minister/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "UK: Alconbury and Brampton Surgeries statement after data breach",
-      "url": "https://databreaches.net/2026/12/17/uk-alconbury-and-brampton-surgeries-statement-after-data-breach/"
+      "source": "BleepingComputer",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
     },
     {
       "source": "BleepingComputer",
@@ -238,11 +233,6 @@
       "source": "BleepingComputer",
       "title": "Redis suffers security breach exposing customer database backups",
       "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
     }
   ]
 }
