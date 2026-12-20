@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-20 06:22:45 WITA",
-  "total": 1046,
+  "generated": "2026-12-20 18:22:46 WITA",
+  "total": 1047,
   "items": [
+    {
+      "name": "Nestle",
+      "title": "Nestlé",
+      "domain": "nestle.com",
+      "added_date": "2026-12-20",
+      "pwn_count": 1048287
+    },
     {
       "name": "Fnatic",
       "title": "Fnatic",
@@ -169,16 +176,14 @@
       "domain": "medela.com",
       "added_date": "2026-09-30",
       "pwn_count": 423947
-    },
-    {
-      "name": "LimeLeads",
-      "title": "LimeLeads",
-      "domain": "limeleads.com",
-      "added_date": "2026-09-22",
-      "pwn_count": 17838396
     }
   ],
   "news": [
+    {
+      "source": "DataBreaches.net",
+      "title": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
+      "url": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/"
+    },
     {
       "source": "DataBreaches.net",
       "title": "Oxnard Union confirms data breach two weeks after cyberattack",
@@ -193,11 +198,6 @@
       "source": "DataBreaches.net",
       "title": "AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs",
       "url": "https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC",
-      "url": "https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/"
     },
     {
       "source": "BleepingComputer",

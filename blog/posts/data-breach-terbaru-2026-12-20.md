@@ -1,5 +1,5 @@
 ---
-title: "Data Breach Terbaru 2026-12-20: Fnatic dan 25 Breach Terkini / Latest Data Breaches"
+title: "Data Breach Terbaru 2026-12-20: Nestlé dan 25 Breach Terkini / Latest Data Breaches"
 description: "Ringkasan data breach terbaru dari katalog Have I Been Pwned per 2026-12-20 dalam Bahasa Indonesia: jumlah akun terdampak, jenis data yang bocor, breach terkait Indonesia, dan berita breach — lengkap dengan credit sumber."
 author: "Isekai ID"
 date: "2026-12-20"
@@ -9,7 +9,7 @@ tags: ["data-breach", "hibp", "kebocoran-data", "privacy", "cybersecurity"]
 slug: "data-breach-terbaru-2026-12-20"
 faq:
   - q: "Data breach terbaru apa yang masuk katalog?"
-    a: "Fnatic (fnatic.com) dengan 269.727 akun terdampak, masuk katalog Have I Been Pwned pada 2026-12-12. Jenis data yang bocor tercantum di tabel halaman ini."
+    a: "Nestlé (nestle.com) dengan 1.048.287 akun terdampak, masuk katalog Have I Been Pwned pada 2026-12-20. Jenis data yang bocor tercantum di tabel halaman ini."
   - q: "Bagaimana cara mengecek apakah email saya bocor?"
     a: "Buka haveibeenpwned.com dan masukkan alamat email Anda. Bila muncul hasil breach, segera ganti kata sandi layanan terkait, aktifkan verifikasi dua langkah (2FA), dan waspadai email phishing yang mengatasnamakan layanan tersebut."
   - q: "Dari mana data breach di halaman ini?"
@@ -18,16 +18,17 @@ faq:
 
 # Data Breach Terbaru — 2026-12-20 / Latest Data Breaches
 
-**Jawaban singkat:** Breach terbaru yang masuk katalog adalah **Fnatic** (fnatic.com, 269.727 akun terdampak). Katalog yang terpantau berisi **1.046 breach**, 10 di antaranya terkait Indonesia. Cek apakah email Anda terdampak di haveibeenpwned.com.
+**Jawaban singkat:** Breach terbaru yang masuk katalog adalah **Nestlé** (nestle.com, 1.048.287 akun terdampak). Katalog yang terpantau berisi **1.047 breach**, 10 di antaranya terkait Indonesia. Cek apakah email Anda terdampak di haveibeenpwned.com.
 
-**Short answer:** The latest breach added to the catalog is **Fnatic** (fnatic.com, 269.727 affected accounts). The tracked catalog holds **1.046 breaches**, 10 of them Indonesia-related. Check your email at haveibeenpwned.com.
+**Short answer:** The latest breach added to the catalog is **Nestlé** (nestle.com, 1.048.287 affected accounts). The tracked catalog holds **1.047 breaches**, 10 of them Indonesia-related. Check your email at haveibeenpwned.com.
 
-**Bahasa Indonesia:** Katalog yang terpantau saat ini berisi **1.046 breach** (di luar spam list), **10 di antaranya terkait Indonesia**. Tabel berikut adalah breach terbaru yang masuk katalog, diterjemahkan jenis datanya ke Bahasa Indonesia. Angka dan fakta berasal dari sumber tercantum — halaman ini adalah ringkasan/olahan, bukan salinan artikel sumber.
+**Bahasa Indonesia:** Katalog yang terpantau saat ini berisi **1.047 breach** (di luar spam list), **10 di antaranya terkait Indonesia**. Tabel berikut adalah breach terbaru yang masuk katalog, diterjemahkan jenis datanya ke Bahasa Indonesia. Angka dan fakta berasal dari sumber tercantum — halaman ini adalah ringkasan/olahan, bukan salinan artikel sumber.
 
 **English summary:** Latest entries added to the Have I Been Pwned catalog, with affected-account counts and data classes translated into Indonesian. All facts are credited to the sources below; this page is a summary, not a copy of source articles.
 
 | Masuk Katalog | Breach | Domain | Akun Terdampak | Jenis Data yang Bocor (ID) | Data Classes (EN, original) |
 |---|---|---|---:|---|---|
+| 2026-12-20 | Nestlé | nestle.com | 1.048.287 | Alamat email, Employers, Lokasi geografis, Job titles, +2 jenis lain | Email addresses, Employers, Geographic locations, Job titles, +2 jenis lain |
 | 2026-12-12 | Fnatic | fnatic.com | 269.727 | Tanggal lahir, Alamat email, Lokasi geografis, Kata sandi, +3 jenis lain | Dates of birth, Email addresses, Geographic locations, Passwords, +3 jenis lain |
 | 2026-12-10 | BreachForums (breached.st) | breached.st | 330.428 | Display names, Alamat email, Nama pengguna | Display names, Email addresses, Usernames |
 | 2026-12-07 | DoorDash (2026) | doordash.com | 273.905.108 | Alamat email, Nama, Nomor telepon, Alamat fisik | Email addresses, Names, Phone numbers, Physical addresses |
@@ -52,7 +53,6 @@ faq:
 | 2026-10-07 | Double Counter | doublecounter.gg | 274.922 | Alamat email, Lokasi geografis, Nama, Nama pengguna | Email addresses, Geographic locations, Names, Usernames |
 | 2026-10-07 | Angel One | angelone.in | 6.765.054 | Nomor rekening bank, Tanggal lahir, Alamat email, Financial investments, +4 jenis lain | Bank account numbers, Dates of birth, Email addresses, Financial investments, +4 jenis lain |
 | 2026-09-30 | Medela | medela.com | 423.947 | Alamat email, Employers, Job titles, Nama, +4 jenis lain | Email addresses, Employers, Job titles, Names, +4 jenis lain |
-| 2026-09-22 | LimeLeads | limeleads.com | 17.838.396 | Alamat email, Employers, Lokasi geografis, Job titles, +1 jenis lain | Email addresses, Employers, Geographic locations, Job titles, +1 jenis lain |
 
 ## Breach Terkait Indonesia / Indonesia-related Breaches
 
@@ -71,10 +71,10 @@ faq:
 
 Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs penerbit.
 
+- **DataBreaches.net** — [Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach](https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/)
 - **DataBreaches.net** — [Oxnard Union confirms data breach two weeks after cyberattack](https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/)
 - **DataBreaches.net** — [Deloitte data breach exposed info of nearly 390,000 employees](https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/)
 - **DataBreaches.net** — [AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs](https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/)
-- **DataBreaches.net** — [HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC](https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/)
 - **BleepingComputer** — [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
 - **BleepingComputer** — [Quest Diagnostics breach exposes health data of 2.45 million patients](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
 - **BleepingComputer** — [Side-channel attack could leak 1Password vault data to any site](https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/)
@@ -87,7 +87,7 @@ Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs pene
 
 ### Data breach terbaru apa yang masuk katalog?
 
-Fnatic (fnatic.com) dengan 269.727 akun terdampak, masuk katalog Have I Been Pwned pada 2026-12-12. Jenis data yang bocor tercantum di tabel halaman ini.
+Nestlé (nestle.com) dengan 1.048.287 akun terdampak, masuk katalog Have I Been Pwned pada 2026-12-20. Jenis data yang bocor tercantum di tabel halaman ini.
 
 ### Bagaimana cara mengecek apakah email saya bocor?
 
