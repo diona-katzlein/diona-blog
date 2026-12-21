@@ -1,6 +1,40 @@
 {
-  "generated": "2026-12-21 18:14 WITA",
+  "generated": "2026-12-22 06:17 WITA",
   "items": [
+    {
+      "id": "CVE-2026-156281",
+      "published": "2026-12-21T15:38:02.987",
+      "lastModified": "2026-12-21T15:38:03.270",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unknown function of the file /usr/sbin/shttpd of the component shttpd Request Dispatcher. Executing a manipulation of the argument t/p can lead to improper authentication. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks.",
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-156281",
+        "https://vuldb.com/submit/1098800",
+        "https://vuldb.com/vuln/462119",
+        "https://vuldb.com/vuln/462119/cti",
+        "https://www.appattic.com/cyber/advisories/aa-2026-007"
+      ],
+      "cve_id": "CVE-2026-156281"
+    },
+    {
+      "id": "CVE-2026-156256",
+      "published": "2026-12-21T15:38:01.850",
+      "lastModified": "2026-12-21T15:38:02.073",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A vulnerability was detected in Linksys Velop LN1100 1.0.9.216616/1.0.1.213146/1.0.8.216033. Affected is the function sub_13778 of the file /usr/bin/btsetup of the component BLE btsetup Provisioning GATT Service. Performing a manipulation of the argument X-JNAP-Authorization results in os command injection. The attack can be initiated remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "references": [
+        "https://github.com/jackkkk0112/vuls/blob/main/Linksys/Velop_LN11_1.0.9.216616/8_ble_btsetup_preauth_injection/report-8.md",
+        "https://vuldb.com/cve/CVE-2026-156256",
+        "https://vuldb.com/submit/1112081",
+        "https://vuldb.com/vuln/462022",
+        "https://vuldb.com/vuln/462022/cti"
+      ],
+      "cve_id": "CVE-2026-156256"
+    },
     {
       "id": "CVE-2026-156245",
       "published": "2026-12-21T09:50:48.620",
@@ -88,7 +122,7 @@
     {
       "id": "CVE-2026-86036",
       "published": "2026-12-20T23:05:27.320",
-      "lastModified": "2026-12-20T23:05:27.320",
+      "lastModified": "2026-12-21T18:20:31.547",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -102,7 +136,7 @@
     {
       "id": "CVE-2026-156192",
       "published": "2026-12-20T21:17:18.820",
-      "lastModified": "2026-12-20T21:17:19.040",
+      "lastModified": "2026-12-21T18:20:12.667",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -136,7 +170,7 @@
     {
       "id": "CVE-2026-156190",
       "published": "2026-12-20T21:17:18.323",
-      "lastModified": "2026-12-20T21:17:18.543",
+      "lastModified": "2026-12-21T15:37:56.340",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -187,7 +221,7 @@
     {
       "id": "CVE-2026-155984",
       "published": "2026-12-20T21:16:28.190",
-      "lastModified": "2026-12-20T21:16:28.410",
+      "lastModified": "2026-12-21T15:36:56.560",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -203,7 +237,7 @@
     {
       "id": "CVE-2026-155983",
       "published": "2026-12-20T21:16:27.943",
-      "lastModified": "2026-12-20T21:16:28.160",
+      "lastModified": "2026-12-21T18:20:05.000",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -219,7 +253,7 @@
     {
       "id": "CVE-2026-155981",
       "published": "2026-12-20T21:16:27.433",
-      "lastModified": "2026-12-20T21:16:27.650",
+      "lastModified": "2026-12-21T15:36:55.337",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -235,7 +269,7 @@
     {
       "id": "CVE-2026-155980",
       "published": "2026-12-20T21:16:27.183",
-      "lastModified": "2026-12-20T21:16:27.403",
+      "lastModified": "2026-12-21T18:20:04.267",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -251,7 +285,7 @@
     {
       "id": "CVE-2026-115258",
       "published": "2026-12-20T20:26:19.223",
-      "lastModified": "2026-12-21T08:57:55.247",
+      "lastModified": "2026-12-21T14:23:20.603",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
@@ -762,40 +796,6 @@
         "https://vuldb.com/vuln/457484/cti"
       ],
       "cve_id": "CVE-2026-151621"
-    },
-    {
-      "id": "CVE-2026-151571",
-      "published": "2026-12-15T10:20:03.577",
-      "lastModified": "2026-12-16T21:22:06.527",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability was determined in D-Link DIR-651 1.10NA B02. This vulnerability affects unknown code of the file /mp_mode.ccp. This manipulation of the argument resetLed causes missing authorization. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized.",
-      "references": [
-        "https://github.com/limou89/vul/blob/main/D-Link_DIR-651_B02_mp_mode.ccp_Unauthenticated_Factory_Reset.md",
-        "https://vuldb.com/cve/CVE-2026-151571",
-        "https://vuldb.com/submit/1124764",
-        "https://vuldb.com/vuln/457472",
-        "https://vuldb.com/vuln/457472/cti"
-      ],
-      "cve_id": "CVE-2026-151571"
-    },
-    {
-      "id": "CVE-2026-151568",
-      "published": "2026-12-15T10:20:02.650",
-      "lastModified": "2026-12-15T16:18:52.077",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A flaw has been found in D-Link DIR-505L 1.03.B07. Affected by this vulnerability is an unknown functionality of the component HNAP Interface. Executing a manipulation can lead to incorrect authorization. The attack may be performed from remote. The exploit has been published and may be used.",
-      "references": [
-        "https://github.com/limou89/vul/blob/main/D-Link_DIR-505L_A1_HNAP1_Unauthenticated_Administrative_Actions.md",
-        "https://vuldb.com/cve/CVE-2026-151568",
-        "https://vuldb.com/submit/1124760",
-        "https://vuldb.com/vuln/457469",
-        "https://vuldb.com/vuln/457469/cti"
-      ],
-      "cve_id": "CVE-2026-151568"
     }
   ]
 }
