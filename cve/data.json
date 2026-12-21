@@ -1,6 +1,104 @@
 {
-  "generated": "2026-12-21 06:22 WITA",
+  "generated": "2026-12-21 18:14 WITA",
   "items": [
+    {
+      "id": "CVE-2026-156245",
+      "published": "2026-12-21T09:50:48.620",
+      "lastModified": "2026-12-21T09:50:48.873",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A flaw has been found in TRENDnet TEW-921DAP 2.13B02/2.18B03. This affects an unknown part of the file /www/cgi/ssi of the component Action Dispatcher. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-156245",
+        "https://vuldb.com/submit/1102179",
+        "https://vuldb.com/vuln/462014",
+        "https://vuldb.com/vuln/462014/cti"
+      ],
+      "cve_id": "CVE-2026-156245"
+    },
+    {
+      "id": "CVE-2026-156226",
+      "published": "2026-12-21T09:50:35.457",
+      "lastModified": "2026-12-21T09:50:35.683",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A flaw has been found in Netis NC63 3.0.0.3327. The affected element is the function FUN_00402f84 of the file netis.cgi. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been published and may be used.",
+      "references": [
+        "https://github.com/Zhaoyang-haha/NC63-cves/tree/main/09-base64-encoder-stack-overflow",
+        "https://vuldb.com/cve/CVE-2026-156226",
+        "https://vuldb.com/submit/1141900",
+        "https://vuldb.com/vuln/461996",
+        "https://vuldb.com/vuln/461996/cti"
+      ],
+      "cve_id": "CVE-2026-156226"
+    },
+    {
+      "id": "CVE-2026-156212",
+      "published": "2026-12-21T09:50:31.483",
+      "lastModified": "2026-12-21T09:50:31.740",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by this issue is the function setDiagnosisCfg of the file /cgi-bin/cstecgi.cgi. Performing a manipulation of the argument ip results in stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been made public and could be used.",
+      "references": [
+        "https://gist.github.com/minifish120/2c23666923e8e3aa1452ff60bdfdcc27",
+        "https://vuldb.com/cve/CVE-2026-156212",
+        "https://vuldb.com/submit/1139836",
+        "https://vuldb.com/vuln/461980",
+        "https://vuldb.com/vuln/461980/cti"
+      ],
+      "cve_id": "CVE-2026-156212"
+    },
+    {
+      "id": "CVE-2026-156211",
+      "published": "2026-12-21T09:50:31.110",
+      "lastModified": "2026-12-21T09:50:31.447",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20250515. Affected by this vulnerability is an unknown functionality of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument p leads to improper authentication. The attack may be performed from remote. The exploit has been disclosed to the public and may be used.",
+      "references": [
+        "https://github.com/Rxlls/IOT_TOTOLINK/tree/main",
+        "https://vuldb.com/cve/CVE-2026-156211",
+        "https://vuldb.com/submit/1139503",
+        "https://vuldb.com/vuln/461979",
+        "https://vuldb.com/vuln/461979/cti"
+      ],
+      "cve_id": "CVE-2026-156211"
+    },
+    {
+      "id": "CVE-2026-156196",
+      "published": "2026-12-21T09:50:28.300",
+      "lastModified": "2026-12-21T09:50:28.567",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument File leads to missing authentication. The attack can be executed remotely. The exploit has been disclosed publicly and may be used.",
+      "references": [
+        "https://github.com/vuln-1/vuln/blob/main/TOTOLINK/A720R_V4.1.5cu.532_B20210610/report-1.md",
+        "https://vuldb.com/cve/CVE-2026-156196",
+        "https://vuldb.com/submit/1135696",
+        "https://vuldb.com/vuln/461787",
+        "https://vuldb.com/vuln/461787/cti"
+      ],
+      "cve_id": "CVE-2026-156196"
+    },
+    {
+      "id": "CVE-2026-86036",
+      "published": "2026-12-20T23:05:27.320",
+      "lastModified": "2026-12-20T23:05:27.320",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "WeeChat (Wee Enhanced Environment for Chat) is a free chat client. In versions 4.3.0 through 4.9.3, WeeChat's relay password-hash handler has no case for the plain algorithm and returns its initial success result without checking a password. An unauthenticated attacker who can reach a password-protected relay using the affected authentication configuration can obtain an authenticated relay session without knowing the password. Version 4.9.4 is patched.",
+      "references": [
+        "https://github.com/weechat/weechat/releases/tag/v4.9.4",
+        "https://github.com/weechat/weechat/security/advisories/GHSA-68ff-gq39-pqjm"
+      ],
+      "cve_id": "CVE-2026-86036"
+    },
     {
       "id": "CVE-2026-156192",
       "published": "2026-12-20T21:17:18.820",
@@ -149,6 +247,19 @@
         "https://vuldb.com/vuln/461648/cti"
       ],
       "cve_id": "CVE-2026-155980"
+    },
+    {
+      "id": "CVE-2026-115258",
+      "published": "2026-12-20T20:26:19.223",
+      "lastModified": "2026-12-21T08:57:55.247",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
+      "description": "The Chat AI with Dispatcher WordPress plugin before 2.3 does not properly validate a user-supplied file path before deleting the referenced file, allowing unauthenticated users to delete arbitrary files on the server, which can lead to denial of service or, by removing core configuration files, a full site takeover. This requires the Chat AI with Dispatcher WordPress plugin before 2.3's public chat widget to be active.",
+      "references": [
+        "https://wpscan.com/vulnerability/c5cbc758-9968-43f4-9f17-989df66bbe63/"
+      ],
+      "cve_id": "CVE-2026-115258"
     },
     {
       "id": "CVE-2026-155121",
@@ -685,121 +796,6 @@
         "https://vuldb.com/vuln/457469/cti"
       ],
       "cve_id": "CVE-2026-151568"
-    },
-    {
-      "id": "CVE-2026-149353",
-      "published": "2026-12-15T10:19:57.950",
-      "lastModified": "2026-12-18T23:23:48.647",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "The alternative login for the factory reset accepts a\nfixed response outside the reset window. An unauthenticated attacker who reaches the management port deletes all management accounts, after which a default SUPER_ADMIN account applies that is identical on every device.",
-      "references": [
-        "https://turingpoint.de/en/advisories/tp-2026-179/"
-      ],
-      "cve_id": "CVE-2026-149353"
-    },
-    {
-      "id": "CVE-2026-151302",
-      "published": "2026-12-14T22:19:19.650",
-      "lastModified": "2026-12-14T22:19:19.880",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unknown processing of the component httpd. The manipulation of the argument logoUrl leads to os command injection. The attack may be initiated remotely. The exploit is publicly available and might be used.",
-      "references": [
-        "https://github.com/wangjunchao187-beep/vulnerability-report/blob/main/Tenda_W18E_V2.0_V16.01.0.23(5258)_Command_Injection_Report_EN.docx",
-        "https://vuldb.com/cve/CVE-2026-151302",
-        "https://vuldb.com/submit/1122987",
-        "https://vuldb.com/vuln/457374",
-        "https://vuldb.com/vuln/457374/cti"
-      ],
-      "cve_id": "CVE-2026-151302"
-    },
-    {
-      "id": "CVE-2026-151118",
-      "published": "2026-12-14T14:17:15.597",
-      "lastModified": "2026-12-14T18:20:05.700",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability was found in TRENDnet TEW-635BRM up to 20261115. This affects the function addPortForward/delPortForward of the file /usr/sbin/upnpd. The manipulation of the argument NewInternalClient/NewProtocol/NewRemoteHost results in os command injection. The attack can be launched remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "references": [
-        "https://github.com/ruanyi101/router-firmware-security-advisories/blob/main/tew-635brm/1.00.1c/TEW635BRM-F5/README.md",
-        "https://vuldb.com/cve/CVE-2026-151118",
-        "https://vuldb.com/submit/1097080",
-        "https://vuldb.com/vuln/457273",
-        "https://vuldb.com/vuln/457273/cti"
-      ],
-      "cve_id": "CVE-2026-151118"
-    },
-    {
-      "id": "CVE-2026-151116",
-      "published": "2026-12-14T13:17:54.030",
-      "lastModified": "2026-12-15T20:21:17.047",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A flaw has been found in TRENDnet TEW-635BRM up to 20261115. Affected by this vulnerability is an unknown functionality of the component mini_httpd. Executing a manipulation can lead to out-of-bounds write. It is possible to launch the attack remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "references": [
-        "https://github.com/ruanyi101/router-firmware-security-advisories/blob/main/tew-635brm/1.00.1c/TEW635BRM-F1/README.md",
-        "https://vuldb.com/cve/CVE-2026-151116",
-        "https://vuldb.com/submit/1097078",
-        "https://vuldb.com/vuln/457271",
-        "https://vuldb.com/vuln/457271/cti"
-      ],
-      "cve_id": "CVE-2026-151116"
-    },
-    {
-      "id": "CVE-2026-151106",
-      "published": "2026-12-14T12:17:45.853",
-      "lastModified": "2026-12-15T00:18:14.530",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A flaw has been found in BlackVue K970X Plus 1.003. This issue affects the function main of the file /res/System/www/blackvue_log.cgi of the component Boa CGI. Executing a manipulation of the argument path can lead to stack-based buffer overflow. The attack can be launched remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "references": [
-        "https://github.com/Zimo-666/cves/tree/main/blackvue-k970x-plus/02-log-cgi-query-string-overflow",
-        "https://vuldb.com/cve/CVE-2026-151106",
-        "https://vuldb.com/submit/1096313",
-        "https://vuldb.com/vuln/457253",
-        "https://vuldb.com/vuln/457253/cti"
-      ],
-      "cve_id": "CVE-2026-151106"
-    },
-    {
-      "id": "CVE-2026-151105",
-      "published": "2026-12-14T11:19:38.390",
-      "lastModified": "2026-12-15T20:21:16.630",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability was detected in Fanvil V64 up to 2.12.17.7/2.12.26.1. This vulnerability affects unknown code of the component XGUI Embedded Web Server. Performing a manipulation results in os command injection. The attack can be initiated remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "references": [
-        "https://github.com/Zimo-666/cves/tree/main/fanvil-v64/01-websocket-diagnostic-command-injection",
-        "https://vuldb.com/cve/CVE-2026-151105",
-        "https://vuldb.com/submit/1096305",
-        "https://vuldb.com/vuln/457252",
-        "https://vuldb.com/vuln/457252/cti"
-      ],
-      "cve_id": "CVE-2026-151105"
-    },
-    {
-      "id": "CVE-2026-151104",
-      "published": "2026-12-14T11:19:37.933",
-      "lastModified": "2026-12-17T16:18:35.247",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A security vulnerability has been detected in Fanvil i16S up to 2.12.19. This affects an unknown part of the file /customer/bin/I10V of the component Diagnostic Endpoint. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "references": [
-        "https://github.com/Zimo-666/cves/tree/main/fanvil-i16s/01-websocket-diagnostic-command-injection",
-        "https://vuldb.com/cve/CVE-2026-151104",
-        "https://vuldb.com/submit/1096302",
-        "https://vuldb.com/vuln/457251",
-        "https://vuldb.com/vuln/457251/cti"
-      ],
-      "cve_id": "CVE-2026-151104"
     }
   ]
 }
