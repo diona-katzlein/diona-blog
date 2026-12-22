@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22 06:22:46 WITA",
+  "generated": "2026-12-22 18:23:40 WITA",
   "total": 1047,
   "items": [
     {
@@ -206,6 +206,16 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Coinbase discloses vendor data breach exposing KYC verification info",
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
     },
@@ -228,11 +238,6 @@
       "source": "BleepingComputer",
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
       "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
     }
   ]
 }
