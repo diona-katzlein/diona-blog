@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23 06:23:40 WITA",
+  "generated": "2026-12-23 18:23:40 WITA",
   "total": 1047,
   "items": [
     {
@@ -181,6 +181,11 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "Rethinking Data Breach Notification Laws: Regulatory Expectations Must Evolve",
+      "url": "https://databreaches.net/2026/12/22/rethinking-data-breach-notification-laws-regulatory-expectations-must-evolve/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "USPS confirms cyberattack after ‘The Cabal’ claims data theft",
       "url": "https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
     },
@@ -216,6 +221,11 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
     },
@@ -238,11 +248,6 @@
       "source": "BleepingComputer",
       "title": "Coinbase discloses vendor data breach exposing KYC verification info",
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Nestlé data breach exposed information of 1 million accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
     }
   ]
 }

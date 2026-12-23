@@ -71,6 +71,7 @@ faq:
 
 Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs penerbit.
 
+- **DataBreaches.net** — [Rethinking Data Breach Notification Laws: Regulatory Expectations Must Evolve](https://databreaches.net/2026/12/22/rethinking-data-breach-notification-laws-regulatory-expectations-must-evolve/)
 - **DataBreaches.net** — [USPS confirms cyberattack after ‘The Cabal’ claims data theft](https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/)
 - **DataBreaches.net** — [UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage](https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/)
 - **DataBreaches.net** — [Yazio data breach exposes personal data of 26.5 million users](https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/)
@@ -78,11 +79,10 @@ Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs pene
 - **DataBreaches.net** — [CH: Hackers posted police and judges’ data stolen from a Swiss canton’s staff database](https://databreaches.net/2026/12/21/ch-hackers-posted-police-and-judges-data-stolen-from-a-swiss-cantons-staff-database/)
 - **DataBreaches.net** — [Attorney General James Secures $59 Million from AT&T for Failing to Protect Customers from Two Major Data Breaches](https://databreaches.net/2026/12/21/attorney-general-james-secures-59-million-from-att-for-failing-to-protect-customers-from-two-major-data-breaches/)
 - **DataBreaches.net** — [Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach](https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/)
+- **BleepingComputer** — [Insurance giant Sompo warns of breach exposing 27.6 million records](https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/)
 - **BleepingComputer** — [Hackers breach Microsoft Cloud Partner environments at Dicker Data](https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/)
 - **BleepingComputer** — [USPS confirms cyberattack after 'The Cabal' claims data theft](https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/)
 - **BleepingComputer** — [US charges ShinyHunters members with operating BreachForums hacker forum](https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/)
-- **BleepingComputer** — [Yazio data breach exposes personal data of 26.5 million users](https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/)
-- **BleepingComputer** — [Coinbase discloses vendor data breach exposing KYC verification info](https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/)
 
 ## Pertanyaan Umum (FAQ)
 
