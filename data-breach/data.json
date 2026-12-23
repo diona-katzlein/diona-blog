@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22 18:23:40 WITA",
+  "generated": "2026-12-23 06:23:40 WITA",
   "total": 1047,
   "items": [
     {
@@ -181,6 +181,26 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "USPS confirms cyberattack after ‘The Cabal’ claims data theft",
+      "url": "https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage",
+      "url": "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "AU: Queensland Health confirms data breach affecting nearly 29,000 individuals",
+      "url": "https://databreaches.net/2026/12/22/au-queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "CH: Hackers posted police and judges’ data stolen from a Swiss canton’s staff database",
       "url": "https://databreaches.net/2026/12/21/ch-hackers-posted-police-and-judges-data-stolen-from-a-swiss-cantons-staff-database/"
     },
@@ -195,18 +215,18 @@
       "url": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "Oxnard Union confirms data breach two weeks after cyberattack",
-      "url": "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "url": "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/"
+      "source": "BleepingComputer",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
     },
     {
       "source": "BleepingComputer",
-      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
       "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
     },
     {
@@ -223,21 +243,6 @@
       "source": "BleepingComputer",
       "title": "Nestlé data breach exposed information of 1 million accounts",
       "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "European railway operator Eurostar discloses data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
     }
   ]
 }
