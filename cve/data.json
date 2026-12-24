@@ -1,6 +1,23 @@
 {
-  "generated": "2026-12-24 06:22 WITA",
+  "generated": "2026-12-24 18:15 WITA",
   "items": [
+    {
+      "id": "CVE-2026-159152",
+      "published": "2026-12-24T00:19:20.973",
+      "lastModified": "2026-12-24T00:19:20.973",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can request ssh=key_priv using the fixed default account key to obtain the SSH private key and gain root on managed servers as fm_user.",
+      "references": [
+        "https://cwasecurity.com/research/facilemanager-ghsa-5v84-fh5m-7446/",
+        "https://github.com/facileManager/facileManager/blob/v6.0.10-complete/server/fm-modules/facileManager/pages/admin-servers.php#L126-L128",
+        "https://github.com/facileManager/facileManager/blob/v6.0.10-complete/server/fm-modules/facileManager/pages/admin-servers.php#L24-L42",
+        "https://github.com/facileManager/facileManager/commit/fb2c777616b1111c90c07fcfa3aeb41af6fc7c9f",
+        "https://github.com/facileManager/facileManager/releases/tag/v6.0.11-complete"
+      ],
+      "cve_id": "CVE-2026-159152"
+    },
     {
       "id": "CVE-2026-158540",
       "published": "2026-12-23T17:18:16.250",
@@ -38,7 +55,7 @@
     {
       "id": "CVE-2026-158923",
       "published": "2026-12-23T16:19:50.450",
-      "lastModified": "2026-12-23T16:19:50.450",
+      "lastModified": "2026-12-24T05:19:01.820",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -51,7 +68,7 @@
     {
       "id": "CVE-2026-158921",
       "published": "2026-12-23T16:19:50.277",
-      "lastModified": "2026-12-23T16:19:50.277",
+      "lastModified": "2026-12-24T05:19:01.640",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -64,7 +81,7 @@
     {
       "id": "CVE-2026-158912",
       "published": "2026-12-23T16:19:50.097",
-      "lastModified": "2026-12-23T16:19:50.097",
+      "lastModified": "2026-12-24T05:19:01.397",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -785,22 +802,6 @@
         "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware"
       ],
       "cve_id": "CVE-2026-149933"
-    },
-    {
-      "id": "CVE-2026-149932",
-      "published": "2026-12-18T02:17:45.547",
-      "lastModified": "2026-12-18T18:41:46.040",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on administrative functions, which could allow an unauthenticated network attacker to control physical relays, restart or reset the device, read stored configuration data including credentials, and perform other administrative actions without restriction, presenting a physical safety risk.",
-      "references": [
-        "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
-        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-        "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware"
-      ],
-      "cve_id": "CVE-2026-149932"
     }
   ]
 }
