@@ -1,6 +1,113 @@
 {
-  "generated": "2026-12-23 18:22 WITA",
+  "generated": "2026-12-24 06:22 WITA",
   "items": [
+    {
+      "id": "CVE-2026-158540",
+      "published": "2026-12-23T17:18:16.250",
+      "lastModified": "2026-12-23T17:18:16.487",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public and could be used.",
+      "references": [
+        "https://github.com/raisecnull/Security-Research/blob/main/TENDA-AC8/setWizard-BOF.md",
+        "https://vuldb.com/cve/CVE-2026-158540",
+        "https://vuldb.com/submit/1144188",
+        "https://vuldb.com/vuln/464266",
+        "https://vuldb.com/vuln/464266/cti"
+      ],
+      "cve_id": "CVE-2026-158540"
+    },
+    {
+      "id": "CVE-2026-158539",
+      "published": "2026-12-23T17:18:15.987",
+      "lastModified": "2026-12-23T17:18:16.217",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
+      "references": [
+        "https://github.com/limou89/vul/blob/main/D-Link_DIR-823X_backup_settings.sh_restore_settings.cgi_upgrade_firmware.cgi_Authentication_Bypass.md",
+        "https://vuldb.com/cve/CVE-2026-158539",
+        "https://vuldb.com/submit/1144095",
+        "https://vuldb.com/vuln/464265",
+        "https://vuldb.com/vuln/464265/cti"
+      ],
+      "cve_id": "CVE-2026-158539"
+    },
+    {
+      "id": "CVE-2026-158923",
+      "published": "2026-12-23T16:19:50.450",
+      "lastModified": "2026-12-23T16:19:50.450",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A command injection vulnerability, MTLVULN-1667, has been identified in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to improper certificate validation. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands within the context of the system.",
+      "references": [
+        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0005"
+      ],
+      "cve_id": "CVE-2026-158923"
+    },
+    {
+      "id": "CVE-2026-158921",
+      "published": "2026-12-23T16:19:50.277",
+      "lastModified": "2026-12-23T16:19:50.277",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A command injection vulnerability, MTLVULN-1666, has been identified in the Feedback Module of the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands within the context of the system.",
+      "references": [
+        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0005"
+      ],
+      "cve_id": "CVE-2026-158921"
+    },
+    {
+      "id": "CVE-2026-158912",
+      "published": "2026-12-23T16:19:50.097",
+      "lastModified": "2026-12-23T16:19:50.097",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A command injection vulnerability, MTLVULN-1631, has been identified in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands within the context of the system.",
+      "references": [
+        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0005"
+      ],
+      "cve_id": "CVE-2026-158912"
+    },
+    {
+      "id": "CVE-2026-158537",
+      "published": "2026-12-23T16:19:49.053",
+      "lastModified": "2026-12-23T16:19:49.277",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in improper authentication. The attack can be launched remotely. The exploit is now public and may be used.",
+      "references": [
+        "https://github.com/dujiaode/Tenda/tree/main/fh1201/v1.2.0.19_946/FH1201-F18",
+        "https://vuldb.com/cve/CVE-2026-158537",
+        "https://vuldb.com/submit/1143948",
+        "https://vuldb.com/vuln/464263",
+        "https://vuldb.com/vuln/464263/cti"
+      ],
+      "cve_id": "CVE-2026-158537"
+    },
+    {
+      "id": "CVE-2026-158535",
+      "published": "2026-12-23T14:19:43.660",
+      "lastModified": "2026-12-23T14:19:43.947",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead to missing authentication. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks.",
+      "references": [
+        "https://gist.github.com/wyxstarry/0316e3cc68609015726e905ca721296b",
+        "https://vuldb.com/cve/CVE-2026-158535",
+        "https://vuldb.com/submit/1143773",
+        "https://vuldb.com/vuln/464261",
+        "https://vuldb.com/vuln/464261/cti"
+      ],
+      "cve_id": "CVE-2026-158535"
+    },
     {
       "id": "CVE-2026-102738",
       "published": "2026-12-22T21:18:02.463",
@@ -86,7 +193,7 @@
     {
       "id": "CVE-2026-156901",
       "published": "2026-12-22T15:18:35.953",
-      "lastModified": "2026-12-22T15:18:36.190",
+      "lastModified": "2026-12-23T17:18:13.670",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -120,7 +227,7 @@
     {
       "id": "CVE-2026-156833",
       "published": "2026-12-22T10:18:02.317",
-      "lastModified": "2026-12-22T10:18:02.550",
+      "lastModified": "2026-12-23T17:18:12.337",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -188,7 +295,7 @@
     {
       "id": "CVE-2026-156589",
       "published": "2026-12-22T01:18:08.760",
-      "lastModified": "2026-12-22T01:18:09.083",
+      "lastModified": "2026-12-23T17:18:08.363",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -222,7 +329,7 @@
     {
       "id": "CVE-2026-156587",
       "published": "2026-12-22T01:18:08.230",
-      "lastModified": "2026-12-22T01:18:08.457",
+      "lastModified": "2026-12-23T17:18:08.150",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -694,109 +801,6 @@
         "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware"
       ],
       "cve_id": "CVE-2026-149932"
-    },
-    {
-      "id": "CVE-2026-144285",
-      "published": "2026-12-18T00:17:47.107",
-      "lastModified": "2026-12-18T18:42:06.173",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "Netis Systems MW5360 Router\n contains a hidden, undocumented function in its web management interface, which could allow an unauthenticated remote attacker to gain full administrative control of the device, execute arbitrary commands, and disrupt network connectivity.",
-      "references": [
-        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-06.json",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-        "https://www.netis-systems.com/about/contact.html"
-      ],
-      "cve_id": "CVE-2026-144285"
-    },
-    {
-      "id": "CVE-2026-138442",
-      "published": "2026-12-17T20:18:10.357",
-      "lastModified": "2026-12-23T05:19:46.783",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched rel",
-      "references": [
-        "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
-        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-138442"
-      ],
-      "cve_id": "CVE-2026-138442"
-    },
-    {
-      "id": "CVE-2026-154860",
-      "published": "2026-12-17T15:26:08.953",
-      "lastModified": "2026-12-17T15:26:09.207",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability was found in BiJetSoft BIOS Report 6.1 B20240815/7.0 B20260212. Impacted is an unknown function of the file bios/platform/common/f/u.class of the component Authentication Remember-Me Cookie Handler. The manipulation results in use of hard-coded cryptographic key\r . The attack may be performed from remote. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "references": [
-        "https://gist.github.com/king1998hw/0c2b3d92bd7ee889190b920ea0a69a38",
-        "https://vuldb.com/cve/CVE-2026-154860",
-        "https://vuldb.com/submit/1097239",
-        "https://vuldb.com/vuln/460279",
-        "https://vuldb.com/vuln/460279/cti"
-      ],
-      "cve_id": "CVE-2026-154860"
-    },
-    {
-      "id": "CVE-2026-150577",
-      "published": "2026-12-17T15:24:28.700",
-      "lastModified": "2026-12-18T19:17:56.667",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
-      "description": "Apache Traffic Server treats a request with two Transfer-Encoding: chunked field lines as bodyless, so the body is parsed as further requests on the same connection.\n\n\n\nThis issue affects Apache Traffic Server: from 9.2.15 through 9.2.16, from 10.1.4 through 10.1.5, from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
-      "references": [
-        "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3"
-      ],
-      "cve_id": "CVE-2026-150577"
-    },
-    {
-      "id": "CVE-2026-150543",
-      "published": "2026-12-17T15:24:25.717",
-      "lastModified": "2026-12-18T19:17:56.350",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
-      "description": "Apache Traffic Server skips IP-based remap ACL rules, allowing access to protected resources, when proxy.config.acl.subjects selects PLUGIN and no plugin has set a verified client address.\n\n\n\nThis issue affects Apache Traffic Server: from 10.2.0 through 10.2.1.\n\n\n\nUsers are recommended to upgrade to version 10.2.2, which fix the issue.",
-      "references": [
-        "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3"
-      ],
-      "cve_id": "CVE-2026-150543"
-    },
-    {
-      "id": "CVE-2026-154160",
-      "published": "2026-12-16T23:17:49.007",
-      "lastModified": "2026-12-17T17:20:32.717",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability was identified in D-Link DIR-615 5.11RU. This vulnerability affects the function FUN_0042cf54 of the file /sbin/httpd of the component HTTP Request Handler. The manipulation of the argument SOAPAction leads to buffer overflow. The attack is possible to be carried out remotely. The exploit is publicly available and might be used.",
-      "references": [
-        "https://github.com/i-QvQ-i/first-OvO/issues/20",
-        "https://vuldb.com/cve/CVE-2026-154160",
-        "https://vuldb.com/submit/1130872",
-        "https://vuldb.com/vuln/459408",
-        "https://vuldb.com/vuln/459408/cti"
-      ],
-      "cve_id": "CVE-2026-154160"
-    },
-    {
-      "id": "CVE-2026-131524",
-      "published": "2026-12-16T17:17:53.093",
-      "lastModified": "2026-12-17T15:22:34.477",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resu",
-      "references": [
-        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
-        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131524"
-      ],
-      "cve_id": "CVE-2026-131524"
     }
   ]
 }

@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-23 18:23:40 WITA",
-  "total": 1047,
+  "generated": "2026-12-24 06:23:40 WITA",
+  "total": 1048,
   "items": [
+    {
+      "name": "StanleyBlackAndDecker",
+      "title": "Stanley Black & Decker",
+      "domain": "stanleyblackanddecker.com",
+      "added_date": "2026-12-23",
+      "pwn_count": 4571203
+    },
     {
       "name": "Nestle",
       "title": "Nestlé",
@@ -169,16 +176,19 @@
       "domain": "angelone.in",
       "added_date": "2026-10-07",
       "pwn_count": 6765054
-    },
-    {
-      "name": "Medela",
-      "title": "Medela",
-      "domain": "medela.com",
-      "added_date": "2026-09-30",
-      "pwn_count": 423947
     }
   ],
   "news": [
+    {
+      "source": "DataBreaches.net",
+      "title": "CloudSEK allegedly hit by cyberattack, WhiteArmor hackers claim data theft",
+      "url": "https://databreaches.net/2026/12/23/cloudsek-allegedly-hit-by-cyberattack-whitearmor-hackers-claim-data-theft/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "Sompo Japan warns of potential data breach affecting 27.6 million customer records",
+      "url": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/"
+    },
     {
       "source": "DataBreaches.net",
       "title": "Rethinking Data Breach Notification Laws: Regulatory Expectations Must Evolve",
@@ -190,34 +200,29 @@
       "url": "https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage",
-      "url": "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/"
+      "source": "BleepingComputer",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "url": "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/"
+      "source": "BleepingComputer",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "AU: Queensland Health confirms data breach affecting nearly 29,000 individuals",
-      "url": "https://databreaches.net/2026/12/22/au-queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/"
+      "source": "BleepingComputer",
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "CH: Hackers posted police and judges’ data stolen from a Swiss canton’s staff database",
-      "url": "https://databreaches.net/2026/12/21/ch-hackers-posted-police-and-judges-data-stolen-from-a-swiss-cantons-staff-database/"
+      "source": "BleepingComputer",
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "Attorney General James Secures $59 Million from AT&T for Failing to Protect Customers from Two Major Data Breaches",
-      "url": "https://databreaches.net/2026/12/21/attorney-general-james-secures-59-million-from-att-for-failing-to-protect-customers-from-two-major-data-breaches/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
-      "url": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/"
+      "source": "BleepingComputer",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
     },
     {
       "source": "BleepingComputer",
@@ -233,21 +238,6 @@
       "source": "BleepingComputer",
       "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
       "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
     }
   ]
 }
