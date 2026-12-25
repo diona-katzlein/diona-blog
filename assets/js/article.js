@@ -71,7 +71,7 @@ fetch('./posts.json')
 // Setup dynamic SEO & GEO Meta tags
 function setMeta(post){
   const pageTitle = `${post.title} - Isekai Blog`;
-  const postUrl = `https://baca.readme.id/blog/article.html?slug=${encodeURIComponent(post.slug)}`;
+  const postUrl = `https://baca.readme.id/blog/${encodeURIComponent(post.slug)}.html`;
   const description = post.description || post.excerpt || post.title;
   
   // Format absolute image URL for Facebook, WhatsApp, Telegram shares
