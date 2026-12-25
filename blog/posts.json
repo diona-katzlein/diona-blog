@@ -57,6 +57,43 @@
     "readingTime": "5 min read"
   },
   {
+    "title": "Hardening MikroTik untuk Jaringan Rumahan: Ceklist Kecil yang Berdampak Besar",
+    "slug": "mikrotik-hardening-ceklist-kecil-untuk-jaringan-rumahan",
+    "file": "mikrotik-hardening-ceklist-kecil-untuk-jaringan-rumahan.md",
+    "date": "2026-12-25",
+    "category": "Tutorial",
+    "tags": [
+      "mikrotik",
+      "routeros",
+      "hardening",
+      "jaringan",
+      "tutorial"
+    ],
+    "excerpt": "Router MikroTik di rumah tidak perlu konfigurasi rumit untuk jadi jauh lebih aman: backup dulu, update RouterOS, matikan layanan yang tidak perlu, kunci akses manajemen dari internet, dan rapikan Wi-Fi. Ini ceklist kecilnya, berurutan dan aman dikerjakan sendiri.",
+    "description": "Router MikroTik di rumah tidak perlu konfigurasi rumit untuk jadi jauh lebih aman: backup dulu, update RouterOS, matikan layanan yang tidak perlu, kunci akses manajemen dari internet, dan rapikan Wi-Fi. Ini ceklist kecilnya, berurutan dan aman dikerjakan sendiri.",
+    "image": "/assets/images/cpanel-vulnerability.jpg",
+    "author": "Duscha Olya Arta Anas",
+    "readingTime": "5 min read"
+  },
+  {
+    "title": "Panduan Google Dorking dengan Mesra dan Legal: Periksa Jejak Digitalmu Sendiri",
+    "slug": "panduan-google-dorking-dengan-mesra-dan-legal",
+    "file": "panduan-google-dorking-dengan-mesra-dan-legal.md",
+    "date": "2026-12-25",
+    "category": "Digital Safety",
+    "tags": [
+      "google-dorking",
+      "osint",
+      "privasi",
+      "digital-safety"
+    ],
+    "excerpt": "Google dorking adalah memakai operator pencarian lanjutan untuk menemukan halaman yang terindeks mesin pencari. Dipakai pada aset sendiri atau dengan izin tertulis, cara ini legal dan berguna untuk menemukan dokumen yang tak sengaja terekspos, lalu memperbaikinya.",
+    "description": "Google dorking adalah memakai operator pencarian lanjutan untuk menemukan halaman yang terindeks mesin pencari. Dipakai pada aset sendiri atau dengan izin tertulis, cara ini legal dan berguna untuk menemukan dokumen yang tak sengaja terekspos, lalu memperbaikinya.",
+    "image": "/assets/images/cpanel-vulnerability.jpg",
+    "author": "Alya Nadzira Arta Anas",
+    "readingTime": "5 min read"
+  },
+  {
     "title": "Panduan KeePassXC: Password Manager Gratis dengan Database Lokal Terenkripsi",
     "slug": "panduan-keepassxc-password-manager",
     "file": "panduan-keepassxc-password-manager.md",
@@ -145,6 +182,25 @@
     "description": "Tim non-IT bisa dilatih mengenali phishing dengan cara sederhana: kenali tujuh tanda bahaya, verifikasi lewat jalur lain sebelum bertindak, dan bangun budaya lapor cepat tanpa menyalahkan. Panduan praktis untuk manajer, HR, dan pimpinan tim.",
     "image": "/assets/images/cpanel-vulnerability.jpg",
     "author": "Alya Nadzira Arta Anas",
+    "readingTime": "6 min read"
+  },
+  {
+    "title": "Proxmox Backup Server: Kapan Layak Dipakai, Cara Kerja Dedup, Enkripsi, dan Verifikasi",
+    "slug": "proxmox-backup-server-memilih-dedup-encryption-verification",
+    "file": "proxmox-backup-server-memilih-dedup-encryption-verification.md",
+    "date": "2026-12-25",
+    "category": "Tutorial",
+    "tags": [
+      "proxmox",
+      "proxmox-backup-server",
+      "backup",
+      "virtualisasi",
+      "tutorial"
+    ],
+    "excerpt": "Proxmox Backup Server layak dipakai bila kamu membackup banyak VM dan container secara berkala. Tiga fitur penentunya adalah deduplikasi, enkripsi sisi klien, dan verifikasi integritas — ini cara kerjanya dan cara memulainya dengan aman.",
+    "description": "Proxmox Backup Server layak dipakai bila kamu membackup banyak VM dan container secara berkala. Tiga fitur penentunya adalah deduplikasi, enkripsi sisi klien, dan verifikasi integritas — ini cara kerjanya dan cara memulainya dengan aman.",
+    "image": "/assets/images/cpanel-vulnerability.jpg",
+    "author": "Duscha Olya Arta Anas",
     "readingTime": "6 min read"
   },
   {

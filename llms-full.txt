@@ -1327,6 +1327,202 @@ yang sensitif.
 ---
 
 ---
+title: "Hardening MikroTik untuk Jaringan Rumahan: Ceklist Kecil yang Berdampak Besar"
+description: "Router MikroTik di rumah tidak perlu konfigurasi rumit untuk jadi jauh lebih aman: backup dulu, update RouterOS, matikan layanan yang tidak perlu, kunci akses manajemen dari internet, dan rapikan Wi-Fi. Ini ceklist kecilnya, berurutan dan aman dikerjakan sendiri."
+author: "Duscha Olya Arta Anas"
+date: "2026-12-25"
+category: "Tutorial"
+tags: ["mikrotik", "routeros", "hardening", "jaringan", "tutorial"]
+slug: "mikrotik-hardening-ceklist-kecil-untuk-jaringan-rumahan"
+faq:
+  - q: "Apa langkah hardening MikroTik pertama yang harus dilakukan?"
+    a: "Backup konfigurasi dulu, lalu update RouterOS ke versi stabil terbaru. Backup membuatmu bisa kembali ke kondisi semula bila ada langkah yang keliru, dan update menutup celah keamanan yang sudah diketahui."
+  - q: "Apakah Winbox dan SSH MikroTik boleh dibuka dari internet?"
+    a: "Sebaiknya tidak. Akses manajemen seperti Winbox, SSH, dan WebFig idealnya hanya bisa dijangkau dari jaringan lokal atau lewat VPN. Membukanya langsung ke internet membuat router jadi sasaran percobaan login otomatis."
+  - q: "Apakah mengganti port Winbox atau SSH membuat router aman?"
+    a: "Tidak secara mendasar. Port yang tidak standar hanya mengurangi kebisingan dari pemindaian otomatis, bukan menggantikan password kuat, pembatasan akses, dan firewall. Anggap itu lapisan tambahan kecil, bukan benteng utama."
+  - q: "Layanan apa saja yang sebaiknya dimatikan di MikroTik rumahan?"
+    a: "Umumnya telnet, FTP, API, dan bandwidth-test bila tidak dipakai, serta akses www atau WebFig dari sisi WAN. Prinsipnya sederhana: layanan yang tidak digunakan sebaiknya tidak berjalan."
+---
+
+# Hardening MikroTik untuk Jaringan Rumahan: Ceklist Kecil yang Berdampak Besar
+
+Router MikroTik di rumah, kos, atau UMKM kecil tidak butuh konfigurasi kelas data center untuk jadi jauh lebih aman. Yang paling berdampak justru ceklist kecil: **backup konfigurasi, update RouterOS, ganti kredensial admin, matikan layanan yang tidak perlu, jangan expose akses manajemen ke internet, rapikan firewall dasar dan Wi-Fi.** Enam hal itu menutup sebagian besar pintu yang paling sering dicoba dari luar.
+
+Kerjakan berurutan saat kamu di rumah dan terhubung ke jaringan lokal, bukan dari jauh, supaya tidak mengunci diri sendiri di tengah jalan.
+
+## 1. Backup Konfigurasi Dulu, Sebelum Mengubah Apa Pun
+
+Ini langkah yang paling sering dilewati dan paling menyesal belakangan. MikroTik punya dua bentuk backup yang saling melengkapi:
+
+- **File backup** (`.backup`): salinan konfigurasi untuk dipulihkan ke perangkat yang sama. Buat lewat menu **Files > Backup** di Winbox, atau perintah:
+
+```
+/system backup save name=sebelum-hardening
+```
+
+- **Export** (`.rsc`): konfigurasi dalam bentuk teks perintah RouterOS, enak dibaca, dibandingkan, dan dipindah ke perangkat lain:
+
+```
+/export file=sebelum-hardening
+```
+
+Unduh kedua file dari menu **Files** ke komputer atau HP. Jangan hanya menyimpannya di router: bila router di-reset, file di dalamnya ikut hilang.
+
+## 2. Update RouterOS dan Firmware
+
+Celah keamanan yang sudah dipublikasikan biasanya sudah ada perbaikannya di versi yang lebih baru. Periksa lewat **System > Packages > Check For Updates**, pilih channel **stable**, lalu unduh dan pasang. Router akan reboot, jadi lakukan saat jaringan tidak sedang dipakai untuk hal penting.
+
+Setelah itu perbarui firmware lewat **System > Routerboard > Upgrade** bila tersedia, lalu reboot lagi. Bila perangkat sudah tidak menerima update, pertimbangkan penggantian.
+
+## 3. Ganti Password Admin dan Buat User Sendiri
+
+Password bawaan atau password yang sama dengan Wi-Fi adalah undangan terbuka. Buat user baru dengan nama kamu sendiri dan hak penuh, beri password panjang yang unik, lalu uji login dengan user baru itu sebelum menyentuh user lama. Di Winbox: **System > Users > +**, atau lewat terminal:
+
+```
+/user add name=adminrumah group=full password="frasa-sandi-panjang-yang-unik"
+```
+
+Setelah user baru terbukti bisa masuk, nonaktifkan user bawaan `admin` bila tidak dipakai lagi. Simpan password di password manager, bukan catatan tempel di router.
+
+## 4. Matikan Layanan yang Tidak Perlu
+
+Setiap layanan yang berjalan adalah pintu yang harus dijaga. Untuk pemakaian rumahan, beberapa layanan bawaan hampir tidak pernah dibutuhkan. Periksa di **IP > Services**, atau lewat terminal:
+
+```
+/ip service disable telnet,ftp,api,api-ssl
+```
+
+Telnet dan FTP tanpa enkripsi, API jarang dibutuhkan di rumah, dan bandwidth-test sebaiknya mati bila tidak menguji. Bila tidak memakai WebFig, matikan juga `www` dan `www-ssl`; bila dipakai, batasi hanya dari jaringan lokal, jangan pernah dari WAN.
+
+Untuk layanan yang tetap dipakai, misalnya Winbox dan SSH, isi kolom **Available From** dengan subnet jaringan lokalmu saja, contohnya `192.168.88.0/24`, sesuaikan dengan alamat LAN yang kamu pakai. Dengan begitu, walau ada yang mencoba dari internet, layanan manajemen itu tidak menjawab.
+
+## 5. Firewall Dasar: Manajemen Tidak Boleh Terlihat dari Internet
+
+Konfigurasi bawaan MikroTik untuk rumahan sebenarnya sudah punya firewall dasar yang masuk akal, asal tidak diutak-atik sembarangan. Prinsip yang perlu kamu pastikan:
+
+- Trafik masuk ke router dari WAN (**chain input**) pada dasarnya ditolak, kecuali yang merupakan balasan dari koneksi yang dimulai dari dalam (**established/related**) dan layanan yang memang sengaja kamu buka.
+- Tidak ada aturan yang membuka Winbox, SSH, atau WebFig ke internet. Bila butuh akses dari luar rumah, gunakan VPN seperti WireGuard, bukan membuka port manajemen. Panduan memasangnya ada di artikel [cara setting WireGuard di MikroTik untuk akses server lokal](https://baca.readme.id/blog/cara-setting-wireguard-mikrotik-akses-server-lokal.html).
+- **Port forwarding** hanya untuk layanan yang benar-benar perlu dijangkau dari luar, diarahkan ke perangkat yang tepat, dan dimatikan lagi bila sudah tidak dipakai. Setiap forwarding adalah pintu masuk ke jaringan rumahmu.
+- **UPnP** sebaiknya mati di jaringan rumahan, kecuali ada kebutuhan spesifik. UPnP membiarkan aplikasi di dalam jaringan membuka port sendiri tanpa kamu sadari.
+
+Bila kamu ingin melangkah lebih jauh, firewall MikroTik juga bisa dipakai untuk memblokir domain berbahaya di level jaringan, seperti dibahas di artikel [cara blokir domain C2 ClickFix dengan MikroTik](https://baca.readme.id/blog/cara-blokir-c2-domain-clickfix-mikrotik.html).
+
+## 6. DNS: Jangan Jadi Open Resolver
+
+Router yang menjawab DNS dari internet bisa disalahgunakan membanjiri pihak lain. Pastikan **Allow Remote Requests** di **IP > DNS** hanya melayani jaringan lokal dan firewall menolak permintaan DNS dari WAN.
+
+Periksa juga DNS upstream: alamat asing yang tidak dikenal bisa jadi tanda konfigurasi diubah pihak lain. Kembalikan ke DNS pilihanmu dan ganti password admin.
+
+## 7. Wi-Fi: Passphrase Kuat, WPS Mati, Tamu Terpisah
+
+Wi-Fi adalah pintu masuk fisik ke jaringan rumah, jadi perlakukan sama seriusnya:
+
+- Gunakan **WPA2** atau **WPA3** bila perangkat mendukung, dengan passphrase panjang yang tidak mudah ditebak dan berbeda dari password admin router.
+- Matikan **WPS**, karena kemudahan menyambung dengan PIN atau tombol itu juga kemudahan bagi orang yang tidak berhak.
+- Bila router mendukung, buat **SSID tamu** terpisah untuk pengunjung dan perangkat IoT seperti kamera atau smart TV, supaya mereka tidak satu jaringan dengan laptop dan penyimpanan datamu.
+
+Setelah passphrase diganti, semua perangkat menyambung ulang; kerjakan saat koneksi tidak sedang kritis.
+
+## 8. Ganti Port Bukan Keamanan Utama
+
+Mengubah port Winbox atau SSH hanya mengurangi kebisingan pemindaian otomatis; pemindai serius tetap menemukannya. Pertahanan utamanya tetap pembatasan akses LAN/VPN, password kuat, layanan tak perlu mati, dan firewall rapi. Prinsip sama berlaku di server: [hardening SSH Linux dengan kunci Ed25519](https://baca.readme.id/blog/cara-hardening-ssh-server-linux-kunci-ed25519.html).
+
+## 9. Logging dan Jadwal Cek Berkala
+
+Di **System > Logging**, aturan bawaan sudah mencatat kejadian penting; periksa log saat ada yang terasa janggal, misalnya percobaan login gagal berulang.
+
+Sebulan sekali luangkan lima menit memeriksa update, daftar user, dan memastikan tidak ada layanan atau port forwarding asing. Hardening adalah kebiasaan, bukan pekerjaan sekali selesai.
+
+## 10. Uji dari Luar, pada Jaringan Sendiri
+
+Terakhir, verifikasi dari sudut pandang internet: dari data seluler HP, periksa apakah port manajemen routermu terlihat terbuka. Yang diharapkan: tidak ada Winbox, SSH, WebFig, atau DNS yang menjawab dari luar. Uji hanya jaringan milikmu sendiri.
+
+Bila masih ada yang terbuka, periksa aturan layanan/firewall yang membukanya, tutup, lalu uji lagi. Ingat urutan emasnya: backup dulu, ubah satu hal, uji, baru lanjut.
+
+---
+
+---
+title: "Panduan Google Dorking dengan Mesra dan Legal: Periksa Jejak Digitalmu Sendiri"
+description: "Google dorking adalah memakai operator pencarian lanjutan untuk menemukan halaman yang terindeks mesin pencari. Dipakai pada aset sendiri atau dengan izin tertulis, cara ini legal dan berguna untuk menemukan dokumen yang tak sengaja terekspos, lalu memperbaikinya."
+author: "Alya Nadzira Arta Anas"
+date: "2026-12-25"
+category: "Digital Safety"
+tags: ["google-dorking", "osint", "privasi", "digital-safety"]
+slug: "panduan-google-dorking-dengan-mesra-dan-legal"
+faq:
+  - q: "Apakah Google dorking itu legal?"
+    a: "Memakai operator pencarian Google pada dasarnya legal karena hanya menyaring hasil yang sudah terindeks publik. Yang menentukan legal atau tidak adalah tujuannya: memeriksa aset sendiri atau aset yang kamu punya izin tertulis untuk diaudit itu sah, sedangkan mengakses data orang lain yang bukan hakmu tetap tidak boleh, walau tautannya muncul di hasil pencarian."
+  - q: "Apa saja operator pencarian dasar yang perlu diketahui?"
+    a: "Yang paling sering dipakai adalah site: untuk membatasi ke satu domain, filetype: untuk jenis berkas tertentu, intitle: dan inurl: untuk kata di judul atau alamat halaman, tanda kutip untuk frasa persis, dan tanda minus untuk mengecualikan kata. Kombinasi sederhana dari operator ini sudah cukup untuk audit jejak digital sendiri."
+  - q: "Apa yang harus dilakukan bila menemukan dokumen internal terindeks Google?"
+    a: "Batasi dulu aksesnya di server (jangan hanya mengandalkan robots.txt), lalu minta penghapusan dari indeks lewat Google Search Console bila domain itu milikmu. Bila dokumen memuat kredensial atau data sensitif, anggap sudah terekspos: ganti kata sandi terkait, cabut kunci akses, dan periksa log akses."
+  - q: "Apakah robots.txt cukup untuk menyembunyikan halaman sensitif?"
+    a: "Tidak. robots.txt hanya imbauan sopan untuk perayap yang patuh, bukan pengaman. Halaman yang dilarang di robots.txt masih bisa terindeks sebagai tautan, dan isinya tetap bisa dibuka siapa pun yang tahu alamatnya. Halaman sensitif harus dilindungi autentikasi atau dibatasi aksesnya di server."
+---
+# Panduan Google Dorking dengan Mesra dan Legal: Periksa Jejak Digitalmu Sendiri
+
+Google dorking terdengar seperti istilah dunia peretasan, padahal isinya sederhana: memakai operator pencarian lanjutan agar hasil Google lebih presisi. Dipakai untuk memeriksa aset sendiri — domain pribadi, situs organisasi, atau jejak namamu sendiri — cara ini legal, sopan, dan justru membantu menemukan dokumen yang tak sengaja terindeks sebelum disalahgunakan orang lain. Kuncinya ada pada niat dan izin: audit diri sendiri itu mesra, mengintip milik orang lain itu bukan.
+
+Artikel ini membahas operator dasar dengan contoh yang aman, apa saja yang layak dicari saat mengaudit diri, batas legal dan etisnya, serta langkah perbaikan bila kamu menemukan eksposur.
+
+## Operator Dasar yang Perlu Kamu Kenal
+
+Google memahami sejumlah operator yang ditulis langsung di kotak pencarian. Enam ini sudah mencakup hampir semua kebutuhan audit diri:
+
+- **`site:`** membatasi hasil ke satu domain. Contoh: `site:domainkamu.id` menampilkan halaman domainmu yang terindeks. Ini titik awal audit yang paling jujur: kamu melihat persis apa yang dilihat publik.
+- **`filetype:`** menyaring jenis berkas. Contoh: `site:domainkamu.id filetype:pdf` menampilkan dokumen PDF di domainmu yang terindeks — berguna untuk memastikan tidak ada laporan internal yang ikut terbit.
+- **`intitle:`** mencari kata di judul halaman. Contoh: `site:domainkamu.id intitle:"index of"` membantu menemukan daftar direktori yang terbuka, yang biasanya tidak dimaksudkan untuk publik.
+- **`inurl:`** mencari kata di alamat halaman. Contoh: `site:domainkamu.id inurl:login` memperlihatkan halaman masuk yang terindeks, sehingga kamu bisa menilai apakah halaman itu memang perlu tampil di pencarian.
+- **Tanda kutip** mencari frasa persis. Contoh: `"nama lengkapmu"` atau `"alamat emailmu"` memperlihatkan di mana namamu disebut, termasuk salinan dokumen lama yang mungkin sudah kamu lupakan.
+- **Tanda minus** mengecualikan kata. Contoh: `site:domainkamu.id -blog` menyingkirkan hasil dari bagian blog agar fokus ke halaman lain yang jarang kamu periksa.
+
+Ganti `domainkamu.id` dengan domain milikmu sendiri. Kombinasi dua atau tiga operator biasanya sudah cukup; query yang terlalu rumit justru mudah melewatkan hasil penting.
+
+## Apa yang Dicari Saat Mengaudit Diri
+
+Saat memeriksa domain sendiri, ada beberapa kategori temuan yang layak diperhatikan:
+
+1. **Dokumen internal yang terindeks.** PDF laporan, spreadsheet, atau berkas presentasi yang seharusnya hanya untuk kalangan sendiri, tetapi tersimpan di folder publik situs.
+2. **Halaman login dan admin yang terekspos.** Halaman masuk panel admin yang terindeks bukan bencana, tetapi mempermudah orang asing menemukan pintunya. Idealnya halaman seperti ini tidak perlu muncul di pencarian.
+3. **Daftar direktori terbuka.** Halaman "index of" yang menampilkan isi folder server, sehingga siapa pun bisa menelusuri berkas di dalamnya.
+4. **Berkas cadangan dan konfigurasi.** Salinan cadangan situs atau berkas pengaturan yang tertinggal di direktori publik. Kategori ini cukup kamu kenali namanya; bila menemukannya di domainmu, segera pindahkan dari area publik.
+5. **Jejak nama dan email pribadi.** Sebutan nama, alamat email, atau nomor telepon di situs lama, forum, atau dokumen yang pernah kamu unggah bertahun-tahun lalu.
+
+Bila audit diri menemukan hal-hal di atas, itu bukan aib — itu temuan yang berhasil kamu tangkap lebih dulu. Melengkapinya, kamu juga bisa [memeriksa apakah email dan datamu pernah bocor](https://baca.readme.id/blog/panduan-lengkap-cek-kebocoran-data-sendiri.html) lewat layanan cek kebocoran, karena jejak yang terindeks dan data yang bocor adalah dua sisi dari paparan yang sama.
+
+## Batas Legal dan Etisnya
+
+Di sinilah kata "mesra" bekerja. Operator pencarian itu sendiri netral, tetapi penggunaannya punya batas yang tegas:
+
+- **Hanya aset sendiri atau izin tertulis.** Periksa domain, situs, dan nama yang memang milikmu, atau aset organisasi yang secara resmi menugaskanmu mengauditnya. Izin lisan yang samar tidak cukup untuk aset orang lain.
+- **Terindeks bukan berarti boleh diakses.** Bila kamu menemukan dokumen milik pihak lain yang tampaknya tidak sengaja terekspos, jangan membuka, mengunduh, atau menyebarkannya. Keberadaannya di hasil pencarian tidak mengubah kepemilikannya.
+- **Laporkan, jangan manfaatkan.** Temuan di aset pihak lain sebaiknya disampaikan dengan sopan kepada pemiliknya melalui kanal resmi, tanpa ancaman dan tanpa meminta imbalan. Itu etika dasar komunitas keamanan.
+- **Jangan memburu kredensial.** Mencari kata sandi, kunci akses, atau basis data milik siapa pun — termasuk yang katanya "sudah publik" — bukan audit, melainkan upaya mengakses yang bukan hakmu.
+
+Dengan batas ini, dorking berubah dari istilah yang menakutkan menjadi kebiasaan perawatan digital yang sehat, sejalan dengan [melatih tim mengenali phishing](https://baca.readme.id/blog/panduan-phishing-awareness-untuk-tim-non-it.html): sama-sama soal melihat diri sendiri dari sudut pandang penyerang, lalu menutup celahnya dengan tenang.
+
+## Langkah Perbaikan Bila Menemukan Eksposur
+
+Menemukan masalah adalah separuh pekerjaan; separuhnya lagi memperbaikinya dengan urutan yang benar:
+
+1. **Batasi akses di server terlebih dahulu.** Pindahkan berkas dari direktori publik, pasang autentikasi, atau batasi berdasarkan alamat IP. Jangan mengandalkan `robots.txt` — berkas itu hanya imbauan untuk perayap yang patuh, bukan kunci pintu. Halaman yang dilarang di robots.txt bahkan masih bisa terindeks sebagai tautan kosong.
+2. **Minta penghapusan dari indeks.** Bila domain itu milikmu dan terdaftar di Google Search Console, gunakan fitur penghapusan URL agar hasil pencarian dibersihkan lebih cepat, sambil memastikan sumbernya sudah tidak bisa diakses publik.
+3. **Rotasi kredensial bila ada yang terekspos.** Jika dokumen yang terindeks memuat kata sandi, token, atau kunci akses, anggap semuanya sudah diketahui publik: ganti, cabut yang lama, dan aktifkan verifikasi dua langkah di akun terkait.
+4. **Periksa log akses.** Lihat apakah berkas itu pernah diunduh pihak tak dikenal. Catatan ini membantu memutuskan apakah perlu pemberitahuan lebih luas, misalnya kepada pengguna yang datanya ikut terekspos.
+5. **Cari akar masalahnya.** Eksposur biasanya lahir dari proses: berkas diunggah ke folder yang salah, situs uji coba yang lupa dimatikan, atau cadangan yang ditaruh di tempat publik. Perbaiki prosesnya agar tidak berulang.
+
+Kewaspadaan yang sama berlaku untuk tautan mencurigakan yang mengatasnamakan temuan keamanan; pelajari juga [cara mengenali scam dan phishing](https://baca.readme.id/blog/waspada-scam-phishing-social-engineering.html) agar niat baikmu memperbaiki eksposur tidak dimanfaatkan penipu.
+
+## Jadikan Kebiasaan Berkala
+
+Audit jejak digital tidak perlu rumit atau sering-sering. Jadwalkan pemeriksaan ringan, misalnya setiap tiga bulan: jalankan query `site:` untuk domainmu, periksa berkas PDF dan halaman login yang terindeks, lalu cari namamu dalam tanda kutip. Catat hasilnya singkat saja — tanggal, temuan, tindak lanjut — agar perubahan dari waktu ke waktu terlihat.
+
+Dengan cara yang mesra ini, Google dorking bukan lagi trik gelap, melainkan cermin: kamu melihat apa yang dunia lihat tentangmu, lalu memutuskan dengan sadar apa yang memang pantas tampil dan apa yang harus pulang ke balik pintu yang terkunci.
+
+---
+
+---
 title: "Panduan KeePassXC: Password Manager Gratis dengan Database Lokal Terenkripsi"
 description: "KeePassXC adalah password manager gratis dan open source yang menyimpan semua kata sandi dalam satu file database terenkripsi di perangkat kamu sendiri, tanpa akun cloud. Panduan ini membahas cara membuat database, mengatur master passphrase, sampai backup yang aman."
 author: "Duscha Olya Arta Anas"
@@ -1799,6 +1995,105 @@ Simulasi phishing — mengirim pesan uji ke karyawan — juga bisa menjadi alat 
 Tim meniru perilaku pimpinannya. Bila pimpinan sendiri selalu memverifikasi permintaan transfer, tidak pernah meminta OTP lewat chat, dan berterima kasih kepada karyawan yang melapor, kebiasaan aman akan menyebar dengan sendirinya. Sebaliknya, budaya "yang penting cepat" tanpa verifikasi adalah celah yang paling disukai pelaku.
 
 Mulailah bulan ini dengan satu sesi 15 menit: kenalkan tujuh tanda bahaya dan aturan verifikasi lewat jalur lain. Sampaikan dengan tenang — tujuannya bukan membuat tim curiga pada semua pesan, melainkan percaya diri berhenti sejenak, memeriksa, dan melapor. Itulah inti phishing awareness yang sesungguhnya.
+
+---
+
+---
+title: "Proxmox Backup Server: Kapan Layak Dipakai, Cara Kerja Dedup, Enkripsi, dan Verifikasi"
+description: "Proxmox Backup Server layak dipakai bila kamu membackup banyak VM dan container secara berkala. Tiga fitur penentunya adalah deduplikasi, enkripsi sisi klien, dan verifikasi integritas — ini cara kerjanya dan cara memulainya dengan aman."
+author: "Duscha Olya Arta Anas"
+date: "2026-12-25"
+category: "Tutorial"
+tags: ["proxmox", "proxmox-backup-server", "backup", "virtualisasi", "tutorial"]
+slug: "proxmox-backup-server-memilih-dedup-encryption-verification"
+faq:
+  - q: "Apa beda Proxmox Backup Server dengan vzdump biasa?"
+    a: "vzdump menulis arsip backup utuh ke storage tujuan, misalnya NFS atau disk lokal. Proxmox Backup Server (PBS) adalah server backup khusus yang menyimpan backup sebagai potongan data (chunk) terdeduplikasi, mendukung enkripsi sisi klien, dan bisa memverifikasi integritas backup secara terjadwal."
+  - q: "Apakah backup di Proxmox Backup Server terenkripsi?"
+    a: "Bisa, dengan enkripsi sisi klien: data dienkripsi di sisi Proxmox VE sebelum dikirim, sehingga server PBS hanya menyimpan data terenkripsi. Konsekuensinya, kunci enkripsi dipegang pengguna — bila kunci hilang, backup tidak bisa dibaca lagi, jadi kunci wajib disimpan terpisah dari server backup."
+  - q: "Bisakah Proxmox Backup Server dipasang di host yang sama dengan Proxmox VE?"
+    a: "Secara teknis bisa untuk belajar, tetapi tidak disarankan untuk backup sungguhan. Bila host atau disk yang sama rusak, VM dan backup-nya hilang bersamaan. PBS sebaiknya berjalan di mesin atau storage terpisah dari host Proxmox VE."
+  - q: "Seberapa sering verifikasi backup PBS perlu dijalankan?"
+    a: "Jadwalkan verify job secara berkala, misalnya mingguan, agar kerusakan data (bit rot) terdeteksi sebelum backup dibutuhkan. Lengkapi dengan prune untuk retensi, garbage collection untuk membersihkan chunk yang tidak terpakai, dan uji restore berkala."
+---
+
+# Proxmox Backup Server: Kapan Layak Dipakai, Cara Kerja Dedup, Enkripsi, dan Verifikasi
+
+Proxmox Backup Server (PBS) layak dipakai bila kamu membackup banyak VM dan container secara berkala dan ingin retensi panjang tanpa ruang penyimpanan membengkak. Tiga fitur penentunya adalah **deduplikasi** yang menghemat ruang, **enkripsi sisi klien** yang menjaga isi backup tetap privat, dan **verifikasi integritas** yang memastikan backup benar-benar bisa dipulihkan. Bila kamu hanya punya satu-dua VM dan backup sesekali, vzdump ke storage biasa mungkin sudah cukup.
+
+Artikel ini membahas cara kerja ketiganya, syarat penempatan yang benar, dan alur memulai yang aman. Kalau kamu masih mencampuradukkan snapshot dan backup, baca dulu [snapshot vs backup di Proxmox](https://baca.readme.id/blog/proxmox-snapshot-vs-backup-yang-sering-salah.html) — snapshot bukan pengganti keduanya.
+
+## Apa Itu PBS, dan Bedanya dengan vzdump
+
+vzdump adalah alat backup bawaan Proxmox VE. Hasilnya berupa arsip backup utuh per VM atau container yang ditulis ke storage tujuan: disk lokal, NFS, SMB, atau storage lain yang terdaftar di PVE. Sederhana dan cukup untuk banyak kebutuhan, tetapi setiap backup pada dasarnya salinan penuh, sehingga retensi panjang cepat memakan ruang.
+
+PBS adalah server backup khusus dari ekosistem Proxmox yang memang dirancang sebagai tujuan backup PVE. Alih-alih menerima arsip utuh, PBS menerima data backup dalam bentuk potongan-potongan kecil bernama chunk, menyimpannya di datastore, dan mengelola retensi, verifikasi, serta pembersihan ruang secara terpusat. Dari sisi PVE, PBS ditambahkan sebagai storage, lalu jadwal backup dibuat seperti biasa.
+
+## Deduplikasi: Kenapa Retensi Panjang Jadi Masuk Akal
+
+Inti penghematan PBS ada pada deduplikasi berbasis chunk. Data backup dipecah menjadi potongan-potongan, dan setiap potongan hanya disimpan sekali. Bila backup hari ini dan kemarin sebagian besar isinya sama — dan pada VM yang berjalan normal memang begitu — potongan yang tidak berubah tidak ditulis ulang; PBS cukup mencatat bahwa backup baru merujuk potongan yang sama.
+
+Dampak praktisnya dua. Pertama, backup berikutnya jauh lebih ringan ditulis karena hanya potongan yang berubah yang benar-benar dikirim dan disimpan. Kedua, menyimpan banyak titik retensi — harian, mingguan, bulanan — tidak lagi berarti mengalikan ukuran VM sebanyak titik tersebut. Inilah yang membuat strategi retensi berlapis realistis di homelab maupun kantor kecil.
+
+Perlu dicatat, deduplikasi bukan kompresi ajaib untuk semua data. Data yang sudah terenkripsi atau terkompresi dari sananya, misalnya arsip media di dalam VM, memang tidak banyak menyusut. Keuntungan terbesar terasa pada banyak VM dengan sistem operasi dan aplikasi yang mirip.
+
+## Enkripsi Sisi Klien: Kunci di Tanganmu, Risiko Juga
+
+PBS mendukung enkripsi sisi klien. Artinya, data dienkripsi di sisi Proxmox VE sebelum dikirim ke PBS, dan PBS hanya menyimpan hasil enkripsinya. Bahkan bila seseorang mengakses datastore PBS, isi backup tidak bisa dibaca tanpa kunci.
+
+Konsekuensinya harus dipahami sejak awal: **kunci enkripsi dipegang pengguna, dan kunci hilang berarti backup tidak terbaca** — tidak ada tombol reset, tidak ada pihak yang bisa membukakannya untukmu. Karena itu:
+
+- Simpan salinan kunci di tempat terpisah dari PBS dan dari host PVE, misalnya password manager dan salinan luring yang aman.
+- Uji restore dengan kunci tersebut sebelum mengandalkan backup terenkripsi untuk data penting.
+- Perlakukan kunci seperti kata sandi utama: siapa pun yang memegangnya bisa membaca backup.
+
+Enkripsi terutama penting bila datastore berada di lokasi yang tidak sepenuhnya kamu kendalikan, misalnya server sewaan atau storage bersama. Untuk PBS di jaringan lokal sendiri, enkripsi tetap nilai tambah, asal pengelolaan kuncinya disiplin.
+
+## Verifikasi, Prune, dan Garbage Collection
+
+Backup yang tidak pernah diperiksa hanyalah harapan. PBS menyediakan tiga pekerjaan pemeliharaan yang sebaiknya semuanya terjadwal:
+
+- **Verify job** memeriksa integritas chunk di datastore, sehingga kerusakan data yang diam-diam terjadi (bit rot) terdeteksi lebih awal, bukan saat restore darurat.
+- **Prune** menerapkan kebijakan retensi: berapa backup harian, mingguan, dan bulanan yang dipertahankan per VM atau container. Backup di luar kebijakan ditandai untuk dihapus.
+- **Garbage collection (GC)** membersihkan chunk yang sudah tidak dirujuk backup mana pun setelah prune, sehingga ruang benar-benar kembali.
+
+Urutan sehatnya: backup terjadwal dari PVE, prune sesuai retensi, GC berkala untuk merebut kembali ruang, dan verify berkala untuk memastikan yang tersisa masih utuh. Semua ini bisa dijadwalkan dari antarmuka PBS, jadi tidak ada alasan membiarkannya manual.
+
+## Syarat dan Penempatan yang Benar
+
+Aturan terpenting: **PBS jangan tinggal di disk atau host yang sama dengan VM yang dibackup.** Bila host PVE atau disknya mati, backup ikut hilang — persis kegagalan yang ingin dicegah backup. Penempatan yang masuk akal:
+
+- Mesin terpisah, bisa server lama, mini PC, atau VM di host lain, dengan datastore di disk yang sehat.
+- Jaringan yang cukup cepat antara PVE dan PBS, karena backup pertama selalu mengirim data penuh; backup berikutnya ringan berkat deduplikasi.
+- Akses PBS dibatasi: akun khusus untuk PVE, kata sandi kuat, dan bila memungkinkan akses administrasi hanya dari jaringan manajemen. Prinsip yang sama seperti [hardening SSH server Linux](https://baca.readme.id/blog/cara-hardening-ssh-server-linux-kunci-ed25519.html) berlaku di sini: layanan backup adalah target bernilai tinggi bagi penyerang, karena menguasainya berarti bisa menghapus jalan pulangmu saat insiden.
+
+Untuk belajar, PBS boleh saja dipasang sebagai VM di host yang sama. Untuk backup sungguhan, pisahkan.
+
+## Alur Memulai yang Aman
+
+1. **Pasang PBS** di mesin terpisah, lalu buat datastore pada disk tujuan backup.
+2. **Buat akun/token khusus** di PBS untuk dipakai PVE, jangan memakai akun administrator untuk backup harian.
+3. **Hubungkan PVE ke PBS** dengan menambahkan PBS sebagai storage, lalu uji koneksinya.
+4. **Buat jadwal backup** untuk VM dan container penting, mulai dari yang paling kritis. Aktifkan enkripsi bila memang dibutuhkan, dan langsung amankan kuncinya di tempat terpisah.
+5. **Atur retensi (prune)** sejak awal, misalnya kombinasi harian dan mingguan sesuai ruang yang tersedia.
+6. **Jadwalkan verify dan garbage collection** secara berkala di PBS.
+7. **Uji restore**: pulihkan satu file dari backup (file-level restore) dan satu VM penuh ke lokasi uji. Backup dianggap ada hanya setelah restore terbukti jalan.
+
+Dokumentasi resmi PBS di [pbs.proxmox.com/docs](https://pbs.proxmox.com/docs/) adalah rujukan utama untuk detail pemasangan dan konfigurasi.
+
+## Kapan vzdump Sederhana Sudah Cukup
+
+PBS bukan kewajiban. vzdump ke storage terpisah sudah memadai bila VM kamu sedikit, jadwal backup jarang, retensi pendek, dan ruang penyimpanan bukan masalah. PBS mulai terasa manfaatnya ketika jumlah VM bertambah, retensi ingin panjang, atau kamu ingin verifikasi integritas dan enkripsi yang terkelola rapi. Memaksakan PBS tanpa disiplin kunci dan uji restore justru menambah kompleksitas tanpa menambah keamanan.
+
+## Kesalahan Umum yang Perlu Dihindari
+
+- **Datastore di disk yang sama dengan VM.** Satu kegagalan disk menghapus semuanya sekaligus.
+- **Enkripsi aktif, kunci tidak diamankan.** Backup terenkripsi tanpa kunci sama saja tidak punya backup.
+- **Retensi tanpa prune dan GC.** Datastore penuh perlahan sampai backup gagal ditulis.
+- **Tidak pernah verify dan uji restore.** Kerusakan baru ketahuan saat darurat, ketika sudah terlambat.
+- **Akun administrator dipakai untuk semua.** Bila kredensial PVE bocor, penyerang bisa menghapus backup dari PBS.
+
+Kesimpulannya, PBS adalah pilihan tepat bila backup Proxmox-mu sudah menjadi rutinitas banyak VM: deduplikasi membuat retensi panjang terjangkau, enkripsi sisi klien menjaga privasi isi backup, dan verifikasi terjadwal memastikan backup layak dipulihkan. Syaratnya tiga dan tidak bisa ditawar: tempatkan terpisah dari host PVE, amankan kunci enkripsi, dan buktikan dengan uji restore.
 
 ---
 

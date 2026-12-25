@@ -6,7 +6,7 @@
   <atom:link href="https://baca.readme.id/rss.xml" rel="self" type="application/rss+xml" />
   <description>Blog keamanan siber Indonesia: CVE terbaru, KEV CISA, data breach, tutorial IT — diperbarui dua kali sehari.</description>
   <language>id-ID</language>
-  <lastBuildDate>Fri, 25 Dec 2026 12:51:43 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 12:58:02 GMT</lastBuildDate>
   <ttl>720</ttl>
 
   <item>
@@ -34,6 +34,24 @@
     <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     <category>KEV</category>
     <description>Daftar KEV terbaru dari katalog CISA per 2026-12-25: kerentanan yang sudah dipakai penyerang di dunia nyata, lengkap vendor, produk, tenggat CISA, dan ringkasan Bahasa Indonesia.</description>
+  </item>
+
+  <item>
+    <title>Hardening MikroTik untuk Jaringan Rumahan: Ceklist Kecil yang Berdampak Besar</title>
+    <link>https://baca.readme.id/blog/mikrotik-hardening-ceklist-kecil-untuk-jaringan-rumahan.html</link>
+    <guid>https://baca.readme.id/blog/mikrotik-hardening-ceklist-kecil-untuk-jaringan-rumahan.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Tutorial</category>
+    <description>Router MikroTik di rumah tidak perlu konfigurasi rumit untuk jadi jauh lebih aman: backup dulu, update RouterOS, matikan layanan yang tidak perlu, kunci akses manajemen dari internet, dan rapikan Wi-Fi. Ini ceklist kecilnya, berurutan dan aman dikerjakan sendiri.</description>
+  </item>
+
+  <item>
+    <title>Panduan Google Dorking dengan Mesra dan Legal: Periksa Jejak Digitalmu Sendiri</title>
+    <link>https://baca.readme.id/blog/panduan-google-dorking-dengan-mesra-dan-legal.html</link>
+    <guid>https://baca.readme.id/blog/panduan-google-dorking-dengan-mesra-dan-legal.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Digital Safety</category>
+    <description>Google dorking adalah memakai operator pencarian lanjutan untuk menemukan halaman yang terindeks mesin pencari. Dipakai pada aset sendiri atau dengan izin tertulis, cara ini legal dan berguna untuk menemukan dokumen yang tak sengaja terekspos, lalu memperbaikinya.</description>
   </item>
 
   <item>
@@ -79,6 +97,15 @@
     <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     <category>Digital Safety</category>
     <description>Tim non-IT bisa dilatih mengenali phishing dengan cara sederhana: kenali tujuh tanda bahaya, verifikasi lewat jalur lain sebelum bertindak, dan bangun budaya lapor cepat tanpa menyalahkan. Panduan praktis untuk manajer, HR, dan pimpinan tim.</description>
+  </item>
+
+  <item>
+    <title>Proxmox Backup Server: Kapan Layak Dipakai, Cara Kerja Dedup, Enkripsi, dan Verifikasi</title>
+    <link>https://baca.readme.id/blog/proxmox-backup-server-memilih-dedup-encryption-verification.html</link>
+    <guid>https://baca.readme.id/blog/proxmox-backup-server-memilih-dedup-encryption-verification.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Tutorial</category>
+    <description>Proxmox Backup Server layak dipakai bila kamu membackup banyak VM dan container secara berkala. Tiga fitur penentunya adalah deduplikasi, enkripsi sisi klien, dan verifikasi integritas — ini cara kerjanya dan cara memulainya dengan aman.</description>
   </item>
 
   <item>
