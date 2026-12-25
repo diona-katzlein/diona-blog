@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-24 18:23:40 WITA",
-  "total": 1048,
+  "generated": "2026-12-25 06:23:40 WITA",
+  "total": 1049,
   "items": [
+    {
+      "name": "CCIJP",
+      "title": "CCIJP",
+      "domain": "ccijp.fr",
+      "added_date": "2026-12-24",
+      "pwn_count": 84944
+    },
     {
       "name": "StanleyBlackAndDecker",
       "title": "Stanley Black & Decker",
@@ -169,13 +176,6 @@
       "domain": "doublecounter.gg",
       "added_date": "2026-10-07",
       "pwn_count": 274922
-    },
-    {
-      "name": "AngelOne",
-      "title": "Angel One",
-      "domain": "angelone.in",
-      "added_date": "2026-10-07",
-      "pwn_count": 6765054
     }
   ],
   "news": [
@@ -190,14 +190,14 @@
       "url": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "Rethinking Data Breach Notification Laws: Regulatory Expectations Must Evolve",
-      "url": "https://databreaches.net/2026/12/22/rethinking-data-breach-notification-laws-regulatory-expectations-must-evolve/"
+      "source": "BleepingComputer",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "USPS confirms cyberattack after ‘The Cabal’ claims data theft",
-      "url": "https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+      "source": "BleepingComputer",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
     },
     {
       "source": "BleepingComputer",
@@ -228,16 +228,6 @@
       "source": "BleepingComputer",
       "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
       "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
     }
   ]
 }

@@ -1,6 +1,23 @@
 {
-  "generated": "2026-12-24 18:15 WITA",
+  "generated": "2026-12-25 06:22 WITA",
   "items": [
+    {
+      "id": "CVE-2026-159443",
+      "published": "2026-12-24T14:19:41.143",
+      "lastModified": "2026-12-24T14:19:41.143",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default account key with addserial and update_from_client to read password hashes and SSH private keys via buildconf.php and activate unapproved servers.",
+      "references": [
+        "https://cwasecurity.com/research/facilemanager-ghsa-5qxh-hgqp-268p/",
+        "https://github.com/facileManager/facileManager/blob/v6.0.10-complete/server/fm-modules/facileManager/pages/admin-servers.php#L25-L63",
+        "https://github.com/facileManager/facileManager/blob/v6.0.10-complete/server/fm-modules/fmDNS/classes/class_servers.php#L275-L311",
+        "https://github.com/facileManager/facileManager/commit/57e43f91ce3bd6d29495e61176c72c9887f1ea6d",
+        "https://github.com/facileManager/facileManager/releases/tag/v6.0.11-complete"
+      ],
+      "cve_id": "CVE-2026-159443"
+    },
     {
       "id": "CVE-2026-159152",
       "published": "2026-12-24T00:19:20.973",
@@ -94,7 +111,7 @@
     {
       "id": "CVE-2026-158537",
       "published": "2026-12-23T16:19:49.053",
-      "lastModified": "2026-12-23T16:19:49.277",
+      "lastModified": "2026-12-24T20:19:28.897",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -128,7 +145,7 @@
     {
       "id": "CVE-2026-102738",
       "published": "2026-12-22T21:18:02.463",
-      "lastModified": "2026-12-22T21:58:10.757",
+      "lastModified": "2026-12-24T20:19:24.073",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
@@ -786,22 +803,6 @@
         "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware"
       ],
       "cve_id": "CVE-2026-149934"
-    },
-    {
-      "id": "CVE-2026-149933",
-      "published": "2026-12-18T02:17:45.750",
-      "lastModified": "2026-12-18T18:41:46.040",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to improper verification of firmware update authenticity, relying only on checksum and hash values rather than a cryptographic signature, which could allow an attacker able to reach the update function to install a modified firmware image that executes with every boot of the device.",
-      "references": [
-        "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
-        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-        "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware"
-      ],
-      "cve_id": "CVE-2026-149933"
     }
   ]
 }
