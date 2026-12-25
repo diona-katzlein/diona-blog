@@ -112,6 +112,61 @@
     "readingTime": "6 min read"
   },
   {
+    "title": "Panduan Menulis Kebijakan Keamanan Informasi: Singkat, Disetujui Pimpinan, dan Bisa Dijalankan",
+    "slug": "panduan-menulis-kebijakan-keamanan-informasi",
+    "file": "panduan-menulis-kebijakan-keamanan-informasi.md",
+    "date": "2026-12-25",
+    "category": "Tata Kelola",
+    "tags": [
+      "kebijakan-keamanan-informasi",
+      "iso-27001",
+      "tata-kelola",
+      "kepatuhan"
+    ],
+    "excerpt": "Kebijakan keamanan informasi yang baik itu singkat, disetujui pimpinan, dan bisa dijalankan staf sehari-hari — bukan dokumen tebal untuk laci. Panduan ini membahas struktur, langkah menyusun, dan kerangka contoh yang bisa ditiru UMKM, kantor, sekolah, maupun rumah sakit.",
+    "description": "Kebijakan keamanan informasi yang baik itu singkat, disetujui pimpinan, dan bisa dijalankan staf sehari-hari — bukan dokumen tebal untuk laci. Panduan ini membahas struktur, langkah menyusun, dan kerangka contoh yang bisa ditiru UMKM, kantor, sekolah, maupun rumah sakit.",
+    "image": "/assets/images/cpanel-vulnerability.jpg",
+    "author": "Alya Nadzira Arta Anas",
+    "readingTime": "6 min read"
+  },
+  {
+    "title": "Panduan Phishing Awareness untuk Tim Non-IT: Latih Tim Mengenali Penipuan Tanpa Menakut-nakuti",
+    "slug": "panduan-phishing-awareness-untuk-tim-non-it",
+    "file": "panduan-phishing-awareness-untuk-tim-non-it.md",
+    "date": "2026-12-25",
+    "category": "Digital Safety",
+    "tags": [
+      "phishing",
+      "awareness",
+      "keamanan",
+      "digital-safety"
+    ],
+    "excerpt": "Tim non-IT bisa dilatih mengenali phishing dengan cara sederhana: kenali tujuh tanda bahaya, verifikasi lewat jalur lain sebelum bertindak, dan bangun budaya lapor cepat tanpa menyalahkan. Panduan praktis untuk manajer, HR, dan pimpinan tim.",
+    "description": "Tim non-IT bisa dilatih mengenali phishing dengan cara sederhana: kenali tujuh tanda bahaya, verifikasi lewat jalur lain sebelum bertindak, dan bangun budaya lapor cepat tanpa menyalahkan. Panduan praktis untuk manajer, HR, dan pimpinan tim.",
+    "image": "/assets/images/cpanel-vulnerability.jpg",
+    "author": "Alya Nadzira Arta Anas",
+    "readingTime": "6 min read"
+  },
+  {
+    "title": "Snapshot vs Backup di Proxmox: Kesalahan yang Paling Sering Terjadi",
+    "slug": "proxmox-snapshot-vs-backup-yang-sering-salah",
+    "file": "proxmox-snapshot-vs-backup-yang-sering-salah.md",
+    "date": "2026-12-25",
+    "category": "Tutorial",
+    "tags": [
+      "proxmox",
+      "backup",
+      "snapshot",
+      "virtualisasi",
+      "tutorial"
+    ],
+    "excerpt": "Snapshot di Proxmox VE bukan backup: snapshot hidup di storage yang sama dan bergantung pada disk induk, sedangkan backup adalah salinan mandiri yang bisa dipulihkan walau host atau storage mati. Ini perbedaan, tabel perbandingan, dan alur aman sebelum upgrade.",
+    "description": "Snapshot di Proxmox VE bukan backup: snapshot hidup di storage yang sama dan bergantung pada disk induk, sedangkan backup adalah salinan mandiri yang bisa dipulihkan walau host atau storage mati. Ini perbedaan, tabel perbandingan, dan alur aman sebelum upgrade.",
+    "image": "/assets/images/cpanel-vulnerability.jpg",
+    "author": "Duscha Olya Arta Anas",
+    "readingTime": "5 min read"
+  },
+  {
     "title": "CVE Terbaru 2026-12-24: 50 Kerentanan Kritis CVSS ≥ 9.0 / Latest Critical CVEs",
     "slug": "cve-terbaru-2026-12-24",
     "file": "cve-terbaru-2026-12-24.md",

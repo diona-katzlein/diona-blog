@@ -6,7 +6,7 @@
   <atom:link href="https://baca.readme.id/rss.xml" rel="self" type="application/rss+xml" />
   <description>Blog keamanan siber Indonesia: CVE terbaru, KEV CISA, data breach, tutorial IT — diperbarui dua kali sehari.</description>
   <language>id-ID</language>
-  <lastBuildDate>Fri, 25 Dec 2026 12:46:29 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 12:49:53 GMT</lastBuildDate>
   <ttl>720</ttl>
 
   <item>
@@ -61,6 +61,33 @@
     <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     <category>Digital Safety</category>
     <description>Password manager keluarga yang cocok bergantung pada kebutuhan: layanan cloud paling mudah untuk berbagi dan pemulihan, KeePassXC memberi kontrol penuh, dan bawaan browser atau HP cukup untuk kebutuhan sederhana. Panduan ini membantu memilih tanpa membuat anggota keluarga kewalahan.</description>
+  </item>
+
+  <item>
+    <title>Panduan Menulis Kebijakan Keamanan Informasi: Singkat, Disetujui Pimpinan, dan Bisa Dijalankan</title>
+    <link>https://baca.readme.id/blog/panduan-menulis-kebijakan-keamanan-informasi.html</link>
+    <guid>https://baca.readme.id/blog/panduan-menulis-kebijakan-keamanan-informasi.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Tata Kelola</category>
+    <description>Kebijakan keamanan informasi yang baik itu singkat, disetujui pimpinan, dan bisa dijalankan staf sehari-hari — bukan dokumen tebal untuk laci. Panduan ini membahas struktur, langkah menyusun, dan kerangka contoh yang bisa ditiru UMKM, kantor, sekolah, maupun rumah sakit.</description>
+  </item>
+
+  <item>
+    <title>Panduan Phishing Awareness untuk Tim Non-IT: Latih Tim Mengenali Penipuan Tanpa Menakut-nakuti</title>
+    <link>https://baca.readme.id/blog/panduan-phishing-awareness-untuk-tim-non-it.html</link>
+    <guid>https://baca.readme.id/blog/panduan-phishing-awareness-untuk-tim-non-it.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Digital Safety</category>
+    <description>Tim non-IT bisa dilatih mengenali phishing dengan cara sederhana: kenali tujuh tanda bahaya, verifikasi lewat jalur lain sebelum bertindak, dan bangun budaya lapor cepat tanpa menyalahkan. Panduan praktis untuk manajer, HR, dan pimpinan tim.</description>
+  </item>
+
+  <item>
+    <title>Snapshot vs Backup di Proxmox: Kesalahan yang Paling Sering Terjadi</title>
+    <link>https://baca.readme.id/blog/proxmox-snapshot-vs-backup-yang-sering-salah.html</link>
+    <guid>https://baca.readme.id/blog/proxmox-snapshot-vs-backup-yang-sering-salah.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Tutorial</category>
+    <description>Snapshot di Proxmox VE bukan backup: snapshot hidup di storage yang sama dan bergantung pada disk induk, sedangkan backup adalah salinan mandiri yang bisa dipulihkan walau host atau storage mati. Ini perbedaan, tabel perbandingan, dan alur aman sebelum upgrade.</description>
   </item>
 
   <item>
