@@ -57,6 +57,61 @@
     "readingTime": "5 min read"
   },
   {
+    "title": "Panduan KeePassXC: Password Manager Gratis dengan Database Lokal Terenkripsi",
+    "slug": "panduan-keepassxc-password-manager",
+    "file": "panduan-keepassxc-password-manager.md",
+    "date": "2026-12-25",
+    "category": "Tutorial",
+    "tags": [
+      "keepassxc",
+      "password-manager",
+      "keamanan",
+      "tutorial"
+    ],
+    "excerpt": "KeePassXC adalah password manager gratis dan open source yang menyimpan semua kata sandi dalam satu file database terenkripsi di perangkat kamu sendiri, tanpa akun cloud. Panduan ini membahas cara membuat database, mengatur master passphrase, sampai backup yang aman.",
+    "description": "KeePassXC adalah password manager gratis dan open source yang menyimpan semua kata sandi dalam satu file database terenkripsi di perangkat kamu sendiri, tanpa akun cloud. Panduan ini membahas cara membuat database, mengatur master passphrase, sampai backup yang aman.",
+    "image": "/assets/images/cpanel-vulnerability.jpg",
+    "author": "Duscha Olya Arta Anas",
+    "readingTime": "5 min read"
+  },
+  {
+    "title": "Panduan Lengkap Cek Kebocoran Data Sendiri: Email, Nomor HP, Password, dan Username",
+    "slug": "panduan-lengkap-cek-kebocoran-data-sendiri",
+    "file": "panduan-lengkap-cek-kebocoran-data-sendiri.md",
+    "date": "2026-12-25",
+    "category": "Tutorial",
+    "tags": [
+      "data-breach",
+      "kebocoran-data",
+      "have-i-been-pwned",
+      "keamanan",
+      "tutorial"
+    ],
+    "excerpt": "Cara cek kebocoran data sendiri secara aman: periksa email di Have I Been Pwned, cek password lewat Pwned Passwords dengan k-anonymity, kenali batas cek nomor HP dan username, lalu amankan akun bila ditemukan bocor.",
+    "description": "Cara cek kebocoran data sendiri secara aman: periksa email di Have I Been Pwned, cek password lewat Pwned Passwords dengan k-anonymity, kenali batas cek nomor HP dan username, lalu amankan akun bila ditemukan bocor.",
+    "image": "/assets/images/cpanel-vulnerability.jpg",
+    "author": "Isekai ID",
+    "readingTime": "6 min read"
+  },
+  {
+    "title": "Panduan Memilih Password Manager untuk Keluarga: Aman Tanpa Ribet",
+    "slug": "panduan-memilih-password-manager-untuk-keluarga",
+    "file": "panduan-memilih-password-manager-untuk-keluarga.md",
+    "date": "2026-12-25",
+    "category": "Digital Safety",
+    "tags": [
+      "password-manager",
+      "keluarga",
+      "keamanan",
+      "digital-safety"
+    ],
+    "excerpt": "Password manager keluarga yang cocok bergantung pada kebutuhan: layanan cloud paling mudah untuk berbagi dan pemulihan, KeePassXC memberi kontrol penuh, dan bawaan browser atau HP cukup untuk kebutuhan sederhana. Panduan ini membantu memilih tanpa membuat anggota keluarga kewalahan.",
+    "description": "Password manager keluarga yang cocok bergantung pada kebutuhan: layanan cloud paling mudah untuk berbagi dan pemulihan, KeePassXC memberi kontrol penuh, dan bawaan browser atau HP cukup untuk kebutuhan sederhana. Panduan ini membantu memilih tanpa membuat anggota keluarga kewalahan.",
+    "image": "/assets/images/cpanel-vulnerability.jpg",
+    "author": "Alya Nadzira Arta Anas",
+    "readingTime": "6 min read"
+  },
+  {
     "title": "CVE Terbaru 2026-12-24: 50 Kerentanan Kritis CVSS ≥ 9.0 / Latest Critical CVEs",
     "slug": "cve-terbaru-2026-12-24",
     "file": "cve-terbaru-2026-12-24.md",

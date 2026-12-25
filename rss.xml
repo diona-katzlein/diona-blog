@@ -6,7 +6,7 @@
   <atom:link href="https://baca.readme.id/rss.xml" rel="self" type="application/rss+xml" />
   <description>Blog keamanan siber Indonesia: CVE terbaru, KEV CISA, data breach, tutorial IT — diperbarui dua kali sehari.</description>
   <language>id-ID</language>
-  <lastBuildDate>Fri, 25 Dec 2026 10:29:16 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 12:37:26 GMT</lastBuildDate>
   <ttl>720</ttl>
 
   <item>
@@ -34,6 +34,33 @@
     <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
     <category>KEV</category>
     <description>Daftar KEV terbaru dari katalog CISA per 2026-12-25: kerentanan yang sudah dipakai penyerang di dunia nyata, lengkap vendor, produk, tenggat CISA, dan ringkasan Bahasa Indonesia.</description>
+  </item>
+
+  <item>
+    <title>Panduan KeePassXC: Password Manager Gratis dengan Database Lokal Terenkripsi</title>
+    <link>https://baca.readme.id/blog/panduan-keepassxc-password-manager.html</link>
+    <guid>https://baca.readme.id/blog/panduan-keepassxc-password-manager.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Tutorial</category>
+    <description>KeePassXC adalah password manager gratis dan open source yang menyimpan semua kata sandi dalam satu file database terenkripsi di perangkat kamu sendiri, tanpa akun cloud. Panduan ini membahas cara membuat database, mengatur master passphrase, sampai backup yang aman.</description>
+  </item>
+
+  <item>
+    <title>Panduan Lengkap Cek Kebocoran Data Sendiri: Email, Nomor HP, Password, dan Username</title>
+    <link>https://baca.readme.id/blog/panduan-lengkap-cek-kebocoran-data-sendiri.html</link>
+    <guid>https://baca.readme.id/blog/panduan-lengkap-cek-kebocoran-data-sendiri.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Tutorial</category>
+    <description>Cara cek kebocoran data sendiri secara aman: periksa email di Have I Been Pwned, cek password lewat Pwned Passwords dengan k-anonymity, kenali batas cek nomor HP dan username, lalu amankan akun bila ditemukan bocor.</description>
+  </item>
+
+  <item>
+    <title>Panduan Memilih Password Manager untuk Keluarga: Aman Tanpa Ribet</title>
+    <link>https://baca.readme.id/blog/panduan-memilih-password-manager-untuk-keluarga.html</link>
+    <guid>https://baca.readme.id/blog/panduan-memilih-password-manager-untuk-keluarga.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Digital Safety</category>
+    <description>Password manager keluarga yang cocok bergantung pada kebutuhan: layanan cloud paling mudah untuk berbagi dan pemulihan, KeePassXC memberi kontrol penuh, dan bawaan browser atau HP cukup untuk kebutuhan sederhana. Panduan ini membantu memilih tanpa membuat anggota keluarga kewalahan.</description>
   </item>
 
   <item>
