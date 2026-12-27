@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26 18:23:40 WITA",
+  "generated": "2026-12-27 06:23:40 WITA",
   "total": 1049,
   "items": [
     {
@@ -181,6 +181,16 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
+      "url": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "The 2026 Public Breach Census",
+      "url": "https://databreaches.net/2026/12/26/the-2026-public-breach-census/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
       "url": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/"
     },
@@ -218,11 +228,6 @@
       "source": "BleepingComputer",
       "title": "Game marketplace itch.io discloses data breach affecting early users",
       "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
     }
   ]
 }
