@@ -1,6 +1,57 @@
 {
-  "generated": "2026-12-27 18:22 WITA",
+  "generated": "2026-12-28 06:22 WITA",
   "items": [
+    {
+      "id": "CVE-2026-160317",
+      "published": "2026-12-27T22:19:00.697",
+      "lastModified": "2026-12-27T22:19:00.920",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Remote exploitation of the attack is possible. Upgrading to version 2.30.14 is able to address this issue. It is advisable to upgrade the affected component.",
+      "references": [
+        "https://download.tek.com/document/TEK-PSA-004-122026.pdf?_gl=1*317v9o*_gcl_au*MTQxNDA3NTU4NC4xNzkwMDg3NzM5LjI4OTc2NzkwNi4xNzk3Mjc1MzA1LjE3OTcyNzUzMDQ.*_ga*OTIyNTU2NDY5LjE3NTAyODI4ODg.*_ga_1HMYS1JH9M*czE3OTczNzc1ODEkbzM2MyRnMSR0MTc5NzM3ODUzNyRqMjAkbDAkaDAk",
+        "https://vuldb.com/cve/CVE-2026-160317",
+        "https://vuldb.com/submit/1167428",
+        "https://vuldb.com/vuln/465586",
+        "https://vuldb.com/vuln/465586/cti"
+      ],
+      "cve_id": "CVE-2026-160317"
+    },
+    {
+      "id": "CVE-2026-160180",
+      "published": "2026-12-27T14:19:39.937",
+      "lastModified": "2026-12-27T14:19:40.160",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component mod_session. Such manipulation leads to improper authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+      "references": [
+        "https://github.com/Zimo-666/cves/tree/main/linksys-e5600/01-session-exception-path-auth-bypass",
+        "https://vuldb.com/cve/CVE-2026-160180",
+        "https://vuldb.com/submit/1162565",
+        "https://vuldb.com/vuln/465495",
+        "https://vuldb.com/vuln/465495/cti"
+      ],
+      "cve_id": "CVE-2026-160180"
+    },
+    {
+      "id": "CVE-2026-160176",
+      "published": "2026-12-27T13:18:01.753",
+      "lastModified": "2026-12-27T13:18:01.973",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A vulnerability was found in D-Link DCS-6501LH 3.03.02. This affects the function mydlink_set_hostname of the component aoni_ipc. Performing a manipulation results in os command injection. It is possible to initiate the attack remotely. The exploit has been made public and could be used.",
+      "references": [
+        "https://github.com/dujiaode/D-Link/tree/main/dcs-6501lh/v3.03.02/DCS6501LH-F9",
+        "https://vuldb.com/cve/CVE-2026-160176",
+        "https://vuldb.com/submit/1162485",
+        "https://vuldb.com/vuln/465490",
+        "https://vuldb.com/vuln/465490/cti"
+      ],
+      "cve_id": "CVE-2026-160176"
+    },
     {
       "id": "CVE-2026-159443",
       "published": "2026-12-24T14:19:41.143",
@@ -757,52 +808,6 @@
         "https://www.totolink.net/"
       ],
       "cve_id": "CVE-2026-155294"
-    },
-    {
-      "id": "CVE-2026-152461",
-      "published": "2026-12-18T08:17:47.840",
-      "lastModified": "2026-12-20T21:14:02.883",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "Unrestricted Upload of File with Dangerous Type vulnerability in HustleWP Ultra Addons for Contact Form 7 Pro ultimate-addons-for-contact-form-7-pro allows Upload a Web Shell to a Web Server.This issue affects Ultra Addons for Contact Form 7 Pro: from n/a through 1.8.25.",
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/ultimate-addons-for-contact-form-7-pro/vulnerability/wordpress-ultra-addons-for-contact-form-7-pro-plugin-1-8-25-arbitrary-file-upload-vulnerability?_s_id=cve"
-      ],
-      "cve_id": "CVE-2026-152461"
-    },
-    {
-      "id": "CVE-2026-155217",
-      "published": "2026-12-18T07:17:49.213",
-      "lastModified": "2026-12-18T21:18:17.477",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A security vulnerability has been detected in Tenda HG9 and HG10 3.3.0-250113. This affects the function generic_ate of the file /bin/ate of the component ATE Factory Service. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used.",
-      "references": [
-        "https://github.com/vuln-1/vuln/blob/main/Tenda/HG10_HG9_V3.3.0-250113/report-1.md",
-        "https://vuldb.com/cve/CVE-2026-155217",
-        "https://vuldb.com/submit/1135693",
-        "https://vuldb.com/vuln/460788",
-        "https://vuldb.com/vuln/460788/cti"
-      ],
-      "cve_id": "CVE-2026-155217"
-    },
-    {
-      "id": "CVE-2026-149934",
-      "published": "2026-12-18T02:17:45.927",
-      "lastModified": "2026-12-18T18:41:46.040",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 use hard-coded credentials for Telnet and SNMP access. Telnet is enabled by default, SNMP cannot be disabled, and the factory values are reapplied on a factory reset, allowing an attacker with network access to authenticate using the known values.",
-      "references": [
-        "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
-        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-        "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware"
-      ],
-      "cve_id": "CVE-2026-149934"
     }
   ]
 }

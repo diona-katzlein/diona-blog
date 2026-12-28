@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27 18:23:40 WITA",
+  "generated": "2026-12-28 06:23:40 WITA",
   "total": 1049,
   "items": [
     {
@@ -181,6 +181,16 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "FreakHosting LTD security breach: entire customer database copied",
+      "url": "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "Research data at several Chinese universities lost forever to ransomware, emergency campus notice says",
+      "url": "https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
       "url": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/"
     },
@@ -190,14 +200,14 @@
       "url": "https://databreaches.net/2026/12/26/the-2026-public-breach-census/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
-      "url": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/"
+      "source": "BleepingComputer",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "South Korea says cyberattack may have exposed data of 860,000 travelers",
-      "url": "https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/"
+      "source": "BleepingComputer",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
     },
     {
       "source": "BleepingComputer",
@@ -223,11 +233,6 @@
       "source": "BleepingComputer",
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
       "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
     }
   ]
 }
