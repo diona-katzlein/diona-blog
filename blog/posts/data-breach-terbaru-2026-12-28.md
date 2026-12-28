@@ -71,7 +71,7 @@ faq:
 
 Judul asli ditampilkan apa adanya; buka link untuk artikel lengkap di situs penerbit.
 
-- **DataBreaches.net** — [FreakHosting LTD security breach: entire customer database copied](https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/)
+- **DataBreaches.net** — [FreakHosting LTD security breach: entire customer database copied (1)](https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/)
 - **DataBreaches.net** — [Research data at several Chinese universities lost forever to ransomware, emergency campus notice says](https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/)
 - **DataBreaches.net** — [JPN: My Number data from 300,000 accounts possibly leaked in cyberattack](https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/)
 - **DataBreaches.net** — [The 2026 Public Breach Census](https://databreaches.net/2026/12/26/the-2026-public-breach-census/)
