@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29 06:23:40 WITA",
+  "generated": "2026-12-29 18:23:40 WITA",
   "total": 1051,
   "items": [
     {
@@ -201,6 +201,16 @@
     },
     {
       "source": "BleepingComputer",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+    },
+    {
+      "source": "BleepingComputer",
       "title": "Blackboard confirms security breach behind global LMS outage",
       "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
     },
@@ -218,16 +228,6 @@
       "source": "BleepingComputer",
       "title": "Rogers warns of data breach impacting internet and TV customers",
       "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
     }
   ]
 }
