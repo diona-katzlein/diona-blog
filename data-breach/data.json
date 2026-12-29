@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29 18:23:40 WITA",
+  "generated": "2026-12-30 06:23:40 WITA",
   "total": 1051,
   "items": [
     {
@@ -181,6 +181,21 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "HK: Matilda hospital hit by data breach, investigation under way",
+      "url": "https://databreaches.net/2026/12/29/hk-matilda-hospital-hit-by-data-breach-investigation-under-way/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "Action for AIDS Singapore warns of data breach; Test results, sexual history offered for sale online",
+      "url": "https://databreaches.net/2026/12/29/action-for-aids-singapore-warns-of-data-breach-test-results-sexual-history-offered-for-sale-online/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "SG: About 494,000 Singapore Pools users’ data compromised in cybersecurity incident",
+      "url": "https://databreaches.net/2026/12/29/sg-about-494000-singapore-pools-users-data-compromised-in-cybersecurity-incident/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families",
       "url": "https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/"
     },
@@ -195,9 +210,14 @@
       "url": "https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
-      "url": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/"
+      "source": "BleepingComputer",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
     },
     {
       "source": "BleepingComputer",
@@ -218,16 +238,6 @@
       "source": "BleepingComputer",
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
       "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
     }
   ]
 }
