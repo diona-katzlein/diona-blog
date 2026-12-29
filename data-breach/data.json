@@ -1,7 +1,21 @@
 {
-  "generated": "2026-12-28 18:23:40 WITA",
-  "total": 1049,
+  "generated": "2026-12-29 06:23:40 WITA",
+  "total": 1051,
   "items": [
+    {
+      "name": "LeakedCx",
+      "title": "Leaked.cx",
+      "domain": "leaked.cx",
+      "added_date": "2026-12-28",
+      "pwn_count": 327296
+    },
+    {
+      "name": "MR",
+      "title": "Mouvement Réformateur",
+      "domain": "mr.be",
+      "added_date": "2026-12-28",
+      "pwn_count": 57678
+    },
     {
       "name": "CCIJP",
       "title": "CCIJP",
@@ -162,23 +176,14 @@
       "domain": "neogen.com",
       "added_date": "2026-10-09",
       "pwn_count": 435963
-    },
-    {
-      "name": "CyrusOne",
-      "title": "CyrusOne",
-      "domain": "cyrusone.com",
-      "added_date": "2026-10-07",
-      "pwn_count": 373460
-    },
-    {
-      "name": "DoubleCounter",
-      "title": "Double Counter",
-      "domain": "doublecounter.gg",
-      "added_date": "2026-10-07",
-      "pwn_count": 274922
     }
   ],
   "news": [
+    {
+      "source": "DataBreaches.net",
+      "title": "National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families",
+      "url": "https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/"
+    },
     {
       "source": "DataBreaches.net",
       "title": "FreakHosting LTD security breach: entire customer database copied (1)",
@@ -195,9 +200,14 @@
       "url": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "The 2026 Public Breach Census",
-      "url": "https://databreaches.net/2026/12/26/the-2026-public-breach-census/"
+      "source": "BleepingComputer",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
     },
     {
       "source": "BleepingComputer",
@@ -218,21 +228,6 @@
       "source": "BleepingComputer",
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
       "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
     }
   ]
 }
