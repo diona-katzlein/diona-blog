@@ -1,6 +1,91 @@
 {
-  "generated": "2026-12-30 06:17 WITA",
+  "generated": "2026-12-30 18:22 WITA",
   "items": [
+    {
+      "id": "CVE-2026-162122",
+      "published": "2026-12-30T10:18:09.480",
+      "lastModified": "2026-12-30T10:18:09.707",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. This affects the function obc_system of the file src/system/cmdOBC.c of the component OBC Command Handler. Such manipulation leads to os command injection. The attack can be launched remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "references": [
+        "https://github.com/Axelioc/CVE/blob/main/SUCHAI/suchai-fsw/obc_system/obc_system.md",
+        "https://vuldb.com/cve/CVE-2026-162122",
+        "https://vuldb.com/submit/1140712",
+        "https://vuldb.com/vuln/467223",
+        "https://vuldb.com/vuln/467223/cti"
+      ],
+      "cve_id": "CVE-2026-162122"
+    },
+    {
+      "id": "CVE-2026-162121",
+      "published": "2026-12-30T10:18:09.207",
+      "lastModified": "2026-12-30T10:18:09.443",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A weakness has been identified in Mercury MAC1200R 2.0_150228/2.0_161124. The impacted element is an unknown function of the file /bin/ated. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "references": [
+        "https://gist.github.com/aaaakkun/0b757621a24fb677d9b4652e213dad89",
+        "https://vuldb.com/cve/CVE-2026-162121",
+        "https://vuldb.com/submit/1140130",
+        "https://vuldb.com/vuln/467222",
+        "https://vuldb.com/vuln/467222/cti"
+      ],
+      "cve_id": "CVE-2026-162121"
+    },
+    {
+      "id": "CVE-2026-161581",
+      "published": "2026-12-30T00:19:15.360",
+      "lastModified": "2026-12-30T00:19:15.610",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to incorrect authorization. Remote exploitation of the attack is possible. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "references": [
+        "https://github.com/xiaobai718-ab/CVE-2026-161581",
+        "https://vuldb.com/cve/CVE-2026-161581",
+        "https://vuldb.com/submit/1131084",
+        "https://vuldb.com/vuln/466626",
+        "https://vuldb.com/vuln/466626/cti"
+      ],
+      "cve_id": "CVE-2026-161581"
+    },
+    {
+      "id": "CVE-2026-161538",
+      "published": "2026-12-30T00:19:14.583",
+      "lastModified": "2026-12-30T00:19:14.810",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded credentials. The attack can be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "references": [
+        "https://github.com/DavCloudz/cve/blob/main/Star%20Micronics/TSP100-default-credentials.md",
+        "https://vuldb.com/cve/CVE-2026-161538",
+        "https://vuldb.com/submit/1130813",
+        "https://vuldb.com/vuln/466622",
+        "https://vuldb.com/vuln/466622/cti"
+      ],
+      "cve_id": "CVE-2026-161538"
+    },
+    {
+      "id": "CVE-2026-161531",
+      "published": "2026-12-29T23:18:09.977",
+      "lastModified": "2026-12-29T23:18:10.220",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. TRENDnet confirmed that the TEW-673GRU has been EOL since 2012 and that there is no way for them to check whether such a vulnerability exists or any method for them to patch the potential vulnerability, confirming that no fix is planned for this product. This vulnerability only affects products that",
+      "references": [
+        "https://github.com/limou89/vul/blob/main/TRENDnet_TEW-673GRU_HNAP1_Authentication_Bypass.md",
+        "https://vuldb.com/cve/CVE-2026-161531",
+        "https://vuldb.com/submit/1126291",
+        "https://vuldb.com/vuln/466616",
+        "https://vuldb.com/vuln/466616/cti"
+      ],
+      "cve_id": "CVE-2026-161531"
+    },
     {
       "id": "CVE-2026-160603",
       "published": "2026-12-28T07:18:29.130",
@@ -741,77 +826,6 @@
         "https://vuldb.com/vuln/461651/cti"
       ],
       "cve_id": "CVE-2026-155983"
-    },
-    {
-      "id": "CVE-2026-155981",
-      "published": "2026-12-20T21:16:27.433",
-      "lastModified": "2026-12-21T15:36:55.337",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability was identified in TRENDnet TEW-921DAP up to 2.13B02. Affected by this vulnerability is the function download_pic of the file /www/json/get_func.lua. Such manipulation of the argument url leads to os command injection. The attack may be performed from remote. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "references": [
-        "https://vuldb.com/cve/CVE-2026-155981",
-        "https://vuldb.com/submit/1101390",
-        "https://vuldb.com/vuln/461649",
-        "https://vuldb.com/vuln/461649/cti"
-      ],
-      "cve_id": "CVE-2026-155981"
-    },
-    {
-      "id": "CVE-2026-155980",
-      "published": "2026-12-20T21:16:27.183",
-      "lastModified": "2026-12-21T18:20:04.267",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the function handle_request of the file /www/json/ezmesh_connect.lua. This manipulation of the argument dpp_info causes os command injection. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "references": [
-        "https://vuldb.com/cve/CVE-2026-155980",
-        "https://vuldb.com/submit/1101386",
-        "https://vuldb.com/vuln/461648",
-        "https://vuldb.com/vuln/461648/cti"
-      ],
-      "cve_id": "CVE-2026-155980"
-    },
-    {
-      "id": "CVE-2026-115258",
-      "published": "2026-12-20T20:26:19.223",
-      "lastModified": "2026-12-21T14:23:20.603",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
-      "description": "The Chat AI with Dispatcher WordPress plugin before 2.3 does not properly validate a user-supplied file path before deleting the referenced file, allowing unauthenticated users to delete arbitrary files on the server, which can lead to denial of service or, by removing core configuration files, a full site takeover. This requires the Chat AI with Dispatcher WordPress plugin before 2.3's public chat widget to be active.",
-      "references": [
-        "https://wpscan.com/vulnerability/c5cbc758-9968-43f4-9f17-989df66bbe63/"
-      ],
-      "cve_id": "CVE-2026-115258"
-    },
-    {
-      "id": "CVE-2026-155121",
-      "published": "2026-12-18T15:18:32.687",
-      "lastModified": "2026-12-18T22:32:08.437",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in user and mailbox management functions. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.",
-      "references": [
-        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
-      ],
-      "cve_id": "CVE-2026-155121"
-    },
-    {
-      "id": "CVE-2026-155120",
-      "published": "2026-12-18T15:18:32.517",
-      "lastModified": "2026-12-18T22:32:08.437",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
-      "description": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the integrity and availability of the system.",
-      "references": [
-        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
-      ],
-      "cve_id": "CVE-2026-155120"
     }
   ]
 }
