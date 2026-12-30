@@ -1,6 +1,40 @@
 {
-  "generated": "2026-12-30 18:22 WITA",
+  "generated": "2026-12-31 06:22 WITA",
   "items": [
+    {
+      "id": "CVE-2026-162129",
+      "published": "2026-12-30T12:19:21.480",
+      "lastModified": "2026-12-30T19:18:34.077",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A security flaw has been discovered in Vantiva SBG10 9.1.103AA72. This issue affects the function cmWEB_ValidCredential in the library libarris_web.so of the component CM Web UI credential handler. Performing a manipulation of the argument credential results in stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor explains: \"The cited SURFboard device is no longer supported or in production and is not sold through our authorized retail channels. Units may still be available through third-",
+      "references": [
+        "https://gist.github.com/yerodin/ce99cc7a235ff86a94b0c57bbaf475ea",
+        "https://vuldb.com/cve/CVE-2026-162129",
+        "https://vuldb.com/submit/1141476",
+        "https://vuldb.com/vuln/467230",
+        "https://vuldb.com/vuln/467230/cti"
+      ],
+      "cve_id": "CVE-2026-162129"
+    },
+    {
+      "id": "CVE-2026-162124",
+      "published": "2026-12-30T11:18:02.397",
+      "lastModified": "2026-12-30T16:19:14.907",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A flaw has been found in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. Affected is the function tm_merge_file of the file src/system/cmdTM.c. Executing a manipulation of the argument file_name can lead to os command injection. The attack may be launched remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "references": [
+        "https://github.com/Axelioc/CVE/blob/main/SUCHAI/suchai-fsw/tm_merge_file/tm_merge_file.md",
+        "https://vuldb.com/cve/CVE-2026-162124",
+        "https://vuldb.com/submit/1140880",
+        "https://vuldb.com/vuln/467225",
+        "https://vuldb.com/vuln/467225/cti"
+      ],
+      "cve_id": "CVE-2026-162124"
+    },
     {
       "id": "CVE-2026-162122",
       "published": "2026-12-30T10:18:09.480",
@@ -21,7 +55,7 @@
     {
       "id": "CVE-2026-162121",
       "published": "2026-12-30T10:18:09.207",
-      "lastModified": "2026-12-30T10:18:09.443",
+      "lastModified": "2026-12-30T16:19:14.683",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -157,7 +191,7 @@
     {
       "id": "CVE-2026-160180",
       "published": "2026-12-27T14:19:39.937",
-      "lastModified": "2026-12-27T14:19:40.160",
+      "lastModified": "2026-12-30T19:18:14.200",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -238,7 +272,7 @@
     {
       "id": "CVE-2026-158540",
       "published": "2026-12-23T17:18:16.250",
-      "lastModified": "2026-12-23T17:18:16.487",
+      "lastModified": "2026-12-30T19:18:09.200",
       "cvss_score": 10.0,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
@@ -794,38 +828,6 @@
         "https://vuldb.com/vuln/461658/cti"
       ],
       "cve_id": "CVE-2026-155989"
-    },
-    {
-      "id": "CVE-2026-155984",
-      "published": "2026-12-20T21:16:28.190",
-      "lastModified": "2026-12-21T15:36:56.560",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A security vulnerability has been detected in TRENDnet TEW-921DAP 2.18B03. This vulnerability affects unknown code of the file /www/cgi/ssi. The manipulation leads to missing authentication. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "references": [
-        "https://vuldb.com/cve/CVE-2026-155984",
-        "https://vuldb.com/submit/1102177",
-        "https://vuldb.com/vuln/461652",
-        "https://vuldb.com/vuln/461652/cti"
-      ],
-      "cve_id": "CVE-2026-155984"
-    },
-    {
-      "id": "CVE-2026-155983",
-      "published": "2026-12-20T21:16:27.943",
-      "lastModified": "2026-12-21T18:20:05.000",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A weakness has been identified in TRENDnet TEW-921DAP up to 2.18B03. This affects the function cloud_user_list_add of the file /www/json/get_func.lua of the component JSON Dispatcher. Executing a manipulation of the argument captive_portal.config.cloud_user_list_add can lead to missing authentication. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "references": [
-        "https://vuldb.com/cve/CVE-2026-155983",
-        "https://vuldb.com/submit/1102175",
-        "https://vuldb.com/vuln/461651",
-        "https://vuldb.com/vuln/461651/cti"
-      ],
-      "cve_id": "CVE-2026-155983"
     }
   ]
 }

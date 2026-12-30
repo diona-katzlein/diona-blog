@@ -1,7 +1,14 @@
 {
-  "generated": "2026-12-30 18:23:40 WITA",
-  "total": 1051,
+  "generated": "2026-12-31 06:23:40 WITA",
+  "total": 1052,
   "items": [
+    {
+      "name": "Vail",
+      "title": "Vail Resorts",
+      "domain": "vail.com",
+      "added_date": "2026-12-30",
+      "pwn_count": 8945406
+    },
     {
       "name": "LeakedCx",
       "title": "Leaked.cx",
@@ -169,16 +176,14 @@
       "domain": "sharecare.com",
       "added_date": "2026-10-12",
       "pwn_count": 318185
-    },
-    {
-      "name": "Neogen",
-      "title": "Neogen",
-      "domain": "neogen.com",
-      "added_date": "2026-10-09",
-      "pwn_count": 435963
     }
   ],
   "news": [
+    {
+      "source": "DataBreaches.net",
+      "title": "SYNLAB hacked: medical, banking data and Social Security numbers stolen",
+      "url": "https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/"
+    },
     {
       "source": "DataBreaches.net",
       "title": "HK: Matilda hospital hit by data breach, investigation under way",
@@ -200,14 +205,9 @@
       "url": "https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "FreakHosting LTD security breach: entire customer database copied (1)",
-      "url": "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "Research data at several Chinese universities lost forever to ransomware, emergency campus notice says",
-      "url": "https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/"
+      "source": "BleepingComputer",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
     },
     {
       "source": "BleepingComputer",
@@ -218,26 +218,6 @@
       "source": "BleepingComputer",
       "title": "Red Hat takes Ansible Galaxy offline following security breach",
       "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
     }
   ]
 }
