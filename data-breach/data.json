@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31 18:23:40 WITA",
+  "generated": "2027-01-01 06:23:40 WITA",
   "total": 1052,
   "items": [
     {
@@ -181,43 +181,43 @@
   "news": [
     {
       "source": "DataBreaches.net",
+      "title": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "Update your Claude install to kill Anthropic’s data theft",
+      "url": "https://databreaches.net/2026/12/31/update-your-claude-install-to-kill-anthropics-data-theft/"
+    },
+    {
+      "source": "DataBreaches.net",
+      "title": "Attorney General James Secures $1.2 Million from PowerSchool after 2024 Data Breach",
+      "url": "https://databreaches.net/2026/12/31/attorney-general-james-secures-1-2-million-from-powerschool-after-2024-data-breach/"
+    },
+    {
+      "source": "DataBreaches.net",
       "title": "SYNLAB hacked: medical, banking data and Social Security numbers stolen",
       "url": "https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "HK: Matilda hospital hit by data breach, investigation under way",
-      "url": "https://databreaches.net/2026/12/29/hk-matilda-hospital-hit-by-data-breach-investigation-under-way/"
+      "source": "BleepingComputer",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "Action for AIDS Singapore warns of data breach; Test results, sexual history offered for sale online",
-      "url": "https://databreaches.net/2026/12/29/action-for-aids-singapore-warns-of-data-breach-test-results-sexual-history-offered-for-sale-online/"
+      "source": "BleepingComputer",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
     },
     {
-      "source": "DataBreaches.net",
-      "title": "SG: About 494,000 Singapore Pools users’ data compromised in cybersecurity incident",
-      "url": "https://databreaches.net/2026/12/29/sg-about-494000-singapore-pools-users-data-compromised-in-cybersecurity-incident/"
-    },
-    {
-      "source": "DataBreaches.net",
-      "title": "National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families",
-      "url": "https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/"
+      "source": "BleepingComputer",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
     },
     {
       "source": "BleepingComputer",
       "title": "Apache Software Foundation discloses breach, resets credentials",
       "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
     }
   ]
 }
