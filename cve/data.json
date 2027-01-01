@@ -1,6 +1,23 @@
 {
-  "generated": "2027-01-01 06:22 WITA",
+  "generated": "2027-01-01 18:17 WITA",
   "items": [
+    {
+      "id": "CVE-2026-162960",
+      "published": "2026-12-31T23:18:16.320",
+      "lastModified": "2026-12-31T23:18:16.543",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the function systemCommand/pingstart in the library mod_form.so. The manipulation of the argument command/ping_times/ping_size leads to os command injection. Remote exploitation of the attack is possible. The exploit has been disclosed publicly and may be used.",
+      "references": [
+        "https://github.com/0d000721999/evc1/issues/5",
+        "https://vuldb.com/cve/CVE-2026-162960",
+        "https://vuldb.com/submit/1174296",
+        "https://vuldb.com/vuln/468006",
+        "https://vuldb.com/vuln/468006/cti"
+      ],
+      "cve_id": "CVE-2026-162960"
+    },
     {
       "id": "CVE-2026-162740",
       "published": "2026-12-31T08:19:17.853",
@@ -811,23 +828,6 @@
         "https://vuldb.com/vuln/461785/cti"
       ],
       "cve_id": "CVE-2026-156192"
-    },
-    {
-      "id": "CVE-2026-156191",
-      "published": "2026-12-20T21:17:18.577",
-      "lastModified": "2026-12-22T14:20:00.850",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A vulnerability was identified in Symetrix Edge Audio DSP 1.26. This vulnerability affects the function IsUserAuthenticated of the component arc_mix_cgi. The manipulation of the argument Instance leads to stack-based buffer overflow. The attack may be initiated remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "references": [
-        "https://github.com/dihe123/Symetrix_Edge_CGI_Code_Audit_Analysis_Public",
-        "https://vuldb.com/cve/CVE-2026-156191",
-        "https://vuldb.com/submit/1102505",
-        "https://vuldb.com/vuln/461784",
-        "https://vuldb.com/vuln/461784/cti"
-      ],
-      "cve_id": "CVE-2026-156191"
     }
   ]
 }
