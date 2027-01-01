@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01 18:23:40 WITA",
+  "generated": "2027-01-02 06:23:39 WITA",
   "total": 1052,
   "items": [
     {
@@ -179,6 +179,11 @@
     }
   ],
   "news": [
+    {
+      "source": "DataBreaches.net",
+      "title": "Info on thousands of Sotheby’s high-wealth bidders leaked after “nothing but silence and stalling”",
+      "url": "https://databreaches.net/2027/01/01/info-on-thousands-of-sothebys-high-wealth-bidders-leaked-after-nothing-but-silence-and-stalling/"
+    },
     {
       "source": "DataBreaches.net",
       "title": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",

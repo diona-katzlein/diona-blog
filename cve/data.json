@@ -1,6 +1,23 @@
 {
-  "generated": "2027-01-01 18:17 WITA",
+  "generated": "2027-01-02 06:22 WITA",
   "items": [
+    {
+      "id": "CVE-2026-163802",
+      "published": "2027-01-01T22:19:47.653",
+      "lastModified": "2027-01-01T22:19:47.880",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "description": "A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function websKernalParameter of the file /bin/alphapd. Such manipulation of the argument Currenttime leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.",
+      "references": [
+        "https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/d-link/dcs-932l/1.14.04/DCS932L-F1",
+        "https://raw.githubusercontent.com/ruanyi101/router-firmware-security-advisories/main/d-link/dcs-932l/1.14.04/DCS932L-F1/poc-request.txt",
+        "https://vuldb.com/cve/CVE-2026-163802",
+        "https://vuldb.com/submit/1174793",
+        "https://vuldb.com/vuln/468423"
+      ],
+      "cve_id": "CVE-2026-163802"
+    },
     {
       "id": "CVE-2026-162960",
       "published": "2026-12-31T23:18:16.320",
@@ -811,23 +828,6 @@
         "https://github.com/weechat/weechat/security/advisories/GHSA-68ff-gq39-pqjm"
       ],
       "cve_id": "CVE-2026-86036"
-    },
-    {
-      "id": "CVE-2026-156192",
-      "published": "2026-12-20T21:17:18.820",
-      "lastModified": "2026-12-21T18:20:12.667",
-      "cvss_score": 10.0,
-      "cvss_severity": "CRITICAL",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "description": "A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects the function IsUserAuthenticated of the component arc_mix_cgi/arc_web_cgi/dialer_cgi. The manipulation results in improper authentication. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "references": [
-        "https://github.com/dihe123/Symetrix_Edge_CGI_Code_Audit_Analysis_Public",
-        "https://vuldb.com/cve/CVE-2026-156192",
-        "https://vuldb.com/submit/1102710",
-        "https://vuldb.com/vuln/461785",
-        "https://vuldb.com/vuln/461785/cti"
-      ],
-      "cve_id": "CVE-2026-156192"
     }
   ]
 }
